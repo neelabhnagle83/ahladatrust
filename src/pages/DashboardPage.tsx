@@ -112,21 +112,19 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
       {/* 2. Five Compact KPI Cards */}
       <div className="grid grid-cols-1 gap-[12px] sm:grid-cols-2 lg:grid-cols-5">
         {/* Card 1: Total Donations */}
-        <div className="flex h-full items-center gap-[14px] rounded-[8px] border border-[#e8e8e8] bg-white p-[12px]">
+        <div className="flex h-full items-center gap-[14px] rounded-[8px] border border-[#e8e8e8] bg-white px-[14px] py-[16px]">
           <Users
             className="size-[22px] shrink-0 text-[#b23801]"
             aria-hidden="true"
           />
-          <div className="flex min-w-0 flex-col">
-            <div className="flex flex-col gap-[4px]">
-              <span className="text-[12px] font-medium leading-[16px] text-[#5b5b5b]">
-                Total Donations
-              </span>
-              <span className="text-[18px] font-bold leading-[22px] tabular-nums text-[#181818] xl:text-[20px]">
-                ₹ {formatInr(overview.totalDonations)}
-              </span>
-            </div>
-            <div className="mt-[6px] flex items-center gap-[4px] text-[12px] leading-[16px]">
+          <div className="flex min-w-0 flex-col gap-[10px]">
+            <span className="text-[12px] font-medium leading-[16px] text-[#5b5b5b]">
+              Total Donations
+            </span>
+            <span className="text-[18px] font-bold leading-[24px] tabular-nums text-[#181818] xl:text-[20px]">
+              ₹ {formatInr(overview.totalDonations)}
+            </span>
+            <div className="flex items-center gap-[4px] text-[12px] leading-[16px]">
               <span className="inline-flex items-center gap-[2px] font-semibold tabular-nums text-[#117348]">
                 <ArrowUp className="size-[12px]" aria-hidden="true" />+
                 {overview.donationsChangePercent}%
@@ -137,21 +135,19 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
         </div>
 
         {/* Card 2: Total Expenses */}
-        <div className="flex h-full items-center gap-[14px] rounded-[8px] border border-[#e8e8e8] bg-white p-[12px]">
+        <div className="flex h-full items-center gap-[14px] rounded-[8px] border border-[#e8e8e8] bg-white px-[14px] py-[16px]">
           <Coins
             className="size-[22px] shrink-0 text-[#b23801]"
             aria-hidden="true"
           />
-          <div className="flex min-w-0 flex-col">
-            <div className="flex flex-col gap-[4px]">
-              <span className="text-[12px] font-medium leading-[16px] text-[#5b5b5b]">
-                Total Expenses
-              </span>
-              <span className="text-[18px] font-bold leading-[22px] tabular-nums text-[#181818] xl:text-[20px]">
-                ₹ {formatInr(overview.totalExpenses)}
-              </span>
-            </div>
-            <div className="mt-[6px] flex items-center gap-[4px] text-[12px] leading-[16px]">
+          <div className="flex min-w-0 flex-col gap-[10px]">
+            <span className="text-[12px] font-medium leading-[16px] text-[#5b5b5b]">
+              Total Expenses
+            </span>
+            <span className="text-[18px] font-bold leading-[24px] tabular-nums text-[#181818] xl:text-[20px]">
+              ₹ {formatInr(overview.totalExpenses)}
+            </span>
+            <div className="flex items-center gap-[4px] text-[12px] leading-[16px]">
               <span className="inline-flex items-center gap-[2px] font-semibold tabular-nums text-[#d00416]">
                 <ArrowUp className="size-[12px]" aria-hidden="true" />+
                 {overview.expensesChangePercent}%
@@ -162,48 +158,48 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
         </div>
 
         {/* Card 3: Bank Balance */}
-        <div className="flex h-full items-center gap-[14px] rounded-[8px] border border-[#e8e8e8] bg-white p-[12px]">
+        <div className="flex h-full items-center gap-[14px] rounded-[8px] border border-[#e8e8e8] bg-white px-[14px] py-[16px]">
           <Landmark
             className="size-[22px] shrink-0 text-[#b23801]"
             aria-hidden="true"
           />
-          <div className="flex min-w-0 flex-col gap-[4px]">
+          <div className="flex min-w-0 flex-col gap-[10px]">
             <span className="text-[12px] font-medium leading-[16px] text-[#5b5b5b]">
               Bank Balance
             </span>
-            <span className="text-[18px] font-bold leading-[22px] tabular-nums text-[#181818] xl:text-[20px]">
+            <span className="text-[18px] font-bold leading-[24px] tabular-nums text-[#181818] xl:text-[20px]">
               ₹ {formatInr(overview.bankBalance)}
             </span>
           </div>
         </div>
 
         {/* Card 4: Cash Balance */}
-        <div className="flex h-full items-center gap-[14px] rounded-[8px] border border-[#e8e8e8] bg-white p-[12px]">
+        <div className="flex h-full items-center gap-[14px] rounded-[8px] border border-[#e8e8e8] bg-white px-[14px] py-[16px]">
           <Wallet
             className="size-[22px] shrink-0 text-[#b23801]"
             aria-hidden="true"
           />
-          <div className="flex min-w-0 flex-col gap-[4px]">
+          <div className="flex min-w-0 flex-col gap-[10px]">
             <span className="text-[12px] font-medium leading-[16px] text-[#5b5b5b]">
               Cash Balance
             </span>
-            <span className="text-[18px] font-bold leading-[22px] tabular-nums text-[#181818] xl:text-[20px]">
+            <span className="text-[18px] font-bold leading-[24px] tabular-nums text-[#181818] xl:text-[20px]">
               ₹ {formatInr(overview.cashBalance)}
             </span>
           </div>
         </div>
 
         {/* Card 5: Total Events */}
-        <div className="flex h-full items-center gap-[14px] rounded-[8px] border border-[#e8e8e8] bg-white p-[12px]">
+        <div className="flex h-full items-center gap-[14px] rounded-[8px] border border-[#e8e8e8] bg-white px-[14px] py-[16px]">
           <Calendar
             className="size-[22px] shrink-0 text-[#b23801]"
             aria-hidden="true"
           />
-          <div className="flex min-w-0 flex-col gap-[4px]">
+          <div className="flex min-w-0 flex-col gap-[10px]">
             <span className="text-[12px] font-medium leading-[16px] text-[#5b5b5b]">
               Total Events
             </span>
-            <span className="text-[18px] font-bold leading-[22px] tabular-nums text-[#181818] xl:text-[20px]">
+            <span className="text-[18px] font-bold leading-[24px] tabular-nums text-[#181818] xl:text-[20px]">
               {overview.totalEvents}
             </span>
           </div>
