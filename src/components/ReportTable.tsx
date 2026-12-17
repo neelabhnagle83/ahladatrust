@@ -163,7 +163,7 @@ export function ReportTable<T>({
                   return (
                     <TableCell
                       key={col.key}
-                      className={`whitespace-nowrap px-[20px] py-[14px] align-middle text-[16px] font-bold leading-[22px] tabular-nums text-[#b23801] first:pl-[24px] last:pr-[24px] ${alignClass} ${col.minWidthClass ?? ''} ${stickyFooterClasses} ${getDividerClass(col)}`}
+                      className={`whitespace-nowrap px-[20px] py-[14px] align-middle text-[14px] font-bold leading-[20px] tabular-nums text-[#b23801] first:pl-[24px] last:pr-[24px] ${alignClass} ${col.minWidthClass ?? ''} ${stickyFooterClasses} ${getDividerClass(col)}`}
                     >
                       {col.renderFooter ? col.renderFooter() : ''}
                     </TableCell>
