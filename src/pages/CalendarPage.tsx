@@ -268,11 +268,11 @@ export function CalendarPage() {
       </div>
 
       {/* Main Grid: Calendar (Left) + Upcoming Events & Activities (Right) */}
-      <div className="grid grid-cols-1 items-start gap-[18px] xl:grid-cols-12">
+      <div className="grid grid-cols-1 items-start gap-[16px] xl:grid-cols-12">
         {/* Calendar Card */}
-        <section className="rounded-[8px] border border-[#e8e8e8] bg-white p-[20px] xl:col-span-8">
+        <section className="rounded-[8px] border border-[#e8e8e8] bg-white p-[12px] xl:col-span-8">
           {/* Calendar Toolbar */}
-          <div className="mb-[18px] flex flex-wrap items-center justify-between gap-[12px]">
+          <div className="mb-[12px] flex flex-wrap items-center justify-between gap-[12px]">
             <div className="flex items-center gap-[10px]">
               <button
                 type="button"
@@ -453,8 +453,8 @@ export function CalendarPage() {
         </section>
 
         {/* Right Panel: Upcoming Events & Activities */}
-        <aside className="rounded-[8px] border border-[#e8e8e8] bg-white p-[20px] xl:col-span-4">
-          <div className="mb-[16px] flex items-center justify-between gap-[10px]">
+        <aside className="rounded-[8px] border border-[#e8e8e8] bg-white p-[12px] xl:col-span-4">
+          <div className="mb-[12px] flex items-center justify-between gap-[10px]">
             <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
               Upcoming Events &amp; Activities
             </h2>
@@ -468,7 +468,7 @@ export function CalendarPage() {
             </button>
           </div>
 
-          <div className="flex flex-col gap-[10px]">
+          <div className="flex flex-col gap-[8px]">
             {upcomingEvents.map((evt) => {
               const [y, m, d] = evt.dateIso.split('-').map(Number);
               const dayStr = String(d).padStart(2, '0');
@@ -483,7 +483,7 @@ export function CalendarPage() {
                       setCursorDate(new Date(y, m - 1, d));
                     }
                   }}
-                  className="flex w-full cursor-pointer items-center gap-[12px] rounded-[8px] border border-[#e8e8e8] bg-white p-[12px] text-left transition-colors hover:bg-[#fffbfa]"
+                  className="flex w-full cursor-pointer items-center gap-[10px] rounded-[8px] border border-[#e8e8e8] bg-white p-[10px] text-left transition-colors hover:bg-[#fffbfa]"
                 >
                   <div className="flex size-[44px] shrink-0 flex-col items-center justify-center rounded-[8px] bg-[#f4f3f1]">
                     <span className="text-[14px] font-bold leading-[16px] tabular-nums text-[#181818]">
