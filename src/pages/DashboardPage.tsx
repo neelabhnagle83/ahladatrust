@@ -112,18 +112,21 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
       {/* 2. Five Compact KPI Cards */}
       <div className="grid grid-cols-1 gap-[12px] sm:grid-cols-2 lg:grid-cols-5">
         {/* Card 1: Total Donations */}
-        <div className="flex items-center gap-[12px] rounded-[8px] border border-[#e8e8e8] bg-white px-[14px] py-[14px]">
-          <div className="flex size-[36px] shrink-0 items-center justify-center rounded-[8px] bg-[#fff4ea] text-[#b23801]">
-            <Users className="size-[20px]" aria-hidden="true" />
-          </div>
-          <div className="flex min-w-0 flex-col gap-[2px]">
-            <span className="text-[12px] font-medium leading-[16px] text-[#5b5b5b]">
-              Total Donations
-            </span>
-            <span className="text-[18px] font-bold leading-[24px] tabular-nums text-[#181818] xl:text-[20px]">
-              ₹ {formatInr(overview.totalDonations)}
-            </span>
-            <div className="flex items-center gap-[4px] text-[12px] leading-[16px]">
+        <div className="flex h-full items-center gap-[14px] rounded-[8px] border border-[#e8e8e8] bg-white p-[12px]">
+          <Users
+            className="size-[22px] shrink-0 text-[#b23801]"
+            aria-hidden="true"
+          />
+          <div className="flex min-w-0 flex-col">
+            <div className="flex flex-col gap-[4px]">
+              <span className="text-[12px] font-medium leading-[16px] text-[#5b5b5b]">
+                Total Donations
+              </span>
+              <span className="text-[18px] font-bold leading-[22px] tabular-nums text-[#181818] xl:text-[20px]">
+                ₹ {formatInr(overview.totalDonations)}
+              </span>
+            </div>
+            <div className="mt-[6px] flex items-center gap-[4px] text-[12px] leading-[16px]">
               <span className="inline-flex items-center gap-[2px] font-semibold tabular-nums text-[#117348]">
                 <ArrowUp className="size-[12px]" aria-hidden="true" />+
                 {overview.donationsChangePercent}%
@@ -134,18 +137,21 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
         </div>
 
         {/* Card 2: Total Expenses */}
-        <div className="flex items-center gap-[12px] rounded-[8px] border border-[#e8e8e8] bg-white px-[14px] py-[14px]">
-          <div className="flex size-[36px] shrink-0 items-center justify-center rounded-[8px] bg-[#fff4ea] text-[#b23801]">
-            <Coins className="size-[20px]" aria-hidden="true" />
-          </div>
-          <div className="flex min-w-0 flex-col gap-[2px]">
-            <span className="text-[12px] font-medium leading-[16px] text-[#5b5b5b]">
-              Total Expenses
-            </span>
-            <span className="text-[18px] font-bold leading-[24px] tabular-nums text-[#181818] xl:text-[20px]">
-              ₹ {formatInr(overview.totalExpenses)}
-            </span>
-            <div className="flex items-center gap-[4px] text-[12px] leading-[16px]">
+        <div className="flex h-full items-center gap-[14px] rounded-[8px] border border-[#e8e8e8] bg-white p-[12px]">
+          <Coins
+            className="size-[22px] shrink-0 text-[#b23801]"
+            aria-hidden="true"
+          />
+          <div className="flex min-w-0 flex-col">
+            <div className="flex flex-col gap-[4px]">
+              <span className="text-[12px] font-medium leading-[16px] text-[#5b5b5b]">
+                Total Expenses
+              </span>
+              <span className="text-[18px] font-bold leading-[22px] tabular-nums text-[#181818] xl:text-[20px]">
+                ₹ {formatInr(overview.totalExpenses)}
+              </span>
+            </div>
+            <div className="mt-[6px] flex items-center gap-[4px] text-[12px] leading-[16px]">
               <span className="inline-flex items-center gap-[2px] font-semibold tabular-nums text-[#d00416]">
                 <ArrowUp className="size-[12px]" aria-hidden="true" />+
                 {overview.expensesChangePercent}%
@@ -156,45 +162,48 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
         </div>
 
         {/* Card 3: Bank Balance */}
-        <div className="flex items-center gap-[12px] rounded-[8px] border border-[#e8e8e8] bg-white px-[14px] py-[14px]">
-          <div className="flex size-[36px] shrink-0 items-center justify-center rounded-[8px] bg-[#fff4ea] text-[#b23801]">
-            <Landmark className="size-[20px]" aria-hidden="true" />
-          </div>
-          <div className="flex min-w-0 flex-col gap-[2px]">
+        <div className="flex h-full items-center gap-[14px] rounded-[8px] border border-[#e8e8e8] bg-white p-[12px]">
+          <Landmark
+            className="size-[22px] shrink-0 text-[#b23801]"
+            aria-hidden="true"
+          />
+          <div className="flex min-w-0 flex-col gap-[4px]">
             <span className="text-[12px] font-medium leading-[16px] text-[#5b5b5b]">
               Bank Balance
             </span>
-            <span className="text-[18px] font-bold leading-[24px] tabular-nums text-[#181818] xl:text-[20px]">
+            <span className="text-[18px] font-bold leading-[22px] tabular-nums text-[#181818] xl:text-[20px]">
               ₹ {formatInr(overview.bankBalance)}
             </span>
           </div>
         </div>
 
         {/* Card 4: Cash Balance */}
-        <div className="flex items-center gap-[12px] rounded-[8px] border border-[#e8e8e8] bg-white px-[14px] py-[14px]">
-          <div className="flex size-[36px] shrink-0 items-center justify-center rounded-[8px] bg-[#fff4ea] text-[#b23801]">
-            <Wallet className="size-[20px]" aria-hidden="true" />
-          </div>
-          <div className="flex min-w-0 flex-col gap-[2px]">
+        <div className="flex h-full items-center gap-[14px] rounded-[8px] border border-[#e8e8e8] bg-white p-[12px]">
+          <Wallet
+            className="size-[22px] shrink-0 text-[#b23801]"
+            aria-hidden="true"
+          />
+          <div className="flex min-w-0 flex-col gap-[4px]">
             <span className="text-[12px] font-medium leading-[16px] text-[#5b5b5b]">
               Cash Balance
             </span>
-            <span className="text-[18px] font-bold leading-[24px] tabular-nums text-[#181818] xl:text-[20px]">
+            <span className="text-[18px] font-bold leading-[22px] tabular-nums text-[#181818] xl:text-[20px]">
               ₹ {formatInr(overview.cashBalance)}
             </span>
           </div>
         </div>
 
         {/* Card 5: Total Events */}
-        <div className="flex items-center gap-[12px] rounded-[8px] border border-[#e8e8e8] bg-white px-[14px] py-[14px]">
-          <div className="flex size-[36px] shrink-0 items-center justify-center rounded-[8px] bg-[#fff4ea] text-[#b23801]">
-            <Calendar className="size-[20px]" aria-hidden="true" />
-          </div>
-          <div className="flex min-w-0 flex-col gap-[2px]">
+        <div className="flex h-full items-center gap-[14px] rounded-[8px] border border-[#e8e8e8] bg-white p-[12px]">
+          <Calendar
+            className="size-[22px] shrink-0 text-[#b23801]"
+            aria-hidden="true"
+          />
+          <div className="flex min-w-0 flex-col gap-[4px]">
             <span className="text-[12px] font-medium leading-[16px] text-[#5b5b5b]">
               Total Events
             </span>
-            <span className="text-[18px] font-bold leading-[24px] tabular-nums text-[#181818] xl:text-[20px]">
+            <span className="text-[18px] font-bold leading-[22px] tabular-nums text-[#181818] xl:text-[20px]">
               {overview.totalEvents}
             </span>
           </div>
@@ -204,13 +213,13 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
       {/* 3. Main Content — Two Columns */}
       <div className="grid grid-cols-1 items-stretch gap-[14px] xl:grid-cols-12">
         {/* Left Column: Donation Received by Month */}
-        <section className="flex flex-col justify-between rounded-[8px] border border-[#e8e8e8] bg-white p-[18px] xl:col-span-7">
-          <div className="mb-[12px] flex flex-wrap items-center justify-between gap-[10px]">
-            <div className="flex flex-col gap-[2px]">
-              <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+        <section className="flex flex-col justify-between rounded-[8px] border border-[#e8e8e8] bg-white p-[12px] xl:col-span-7">
+          <div className="mb-[14px] flex flex-wrap items-start justify-between gap-[10px]">
+            <div className="flex flex-col gap-[6px]">
+              <h2 className="font-heading-display text-[16px] font-semibold leading-[22px] tracking-[-0.01em] text-[#181818]">
                 Donation Received by Month
               </h2>
-              <div className="flex items-center gap-[16px]">
+              <div className="flex items-center gap-[14px]">
                 <span className="inline-flex items-center gap-[6px] text-[12px] font-medium text-[#5b5b5b]">
                   <span
                     className="inline-block size-[10px] rounded-[2px] bg-[#b23801]"
@@ -338,14 +347,14 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
         </section>
 
         {/* Right Column: Bank/Cash Balance Summary + Recent Bank Transactions */}
-        <section className="flex flex-col justify-between rounded-[8px] border border-[#e8e8e8] bg-white p-[18px] xl:col-span-5">
+        <section className="flex flex-col justify-between rounded-[8px] border border-[#e8e8e8] bg-white p-[12px] xl:col-span-5">
           {/* Top Balance Summary Strip */}
           <div className="grid grid-cols-1 gap-[10px] sm:grid-cols-2">
-            <div className="flex items-center gap-[10px] rounded-[8px] border border-[#f2e8df] bg-[#fff9f2] px-[12px] py-[12px]">
+            <div className="flex items-center gap-[10px] rounded-[8px] border border-[#f2e8df] bg-[#fff9f2] p-[10px]">
               <div className="flex size-[36px] shrink-0 items-center justify-center rounded-[8px] bg-[#fde7d9] text-[#b23801]">
                 <Landmark className="size-[18px]" aria-hidden="true" />
               </div>
-              <div className="flex min-w-0 flex-col gap-[2px]">
+              <div className="flex min-w-0 flex-col gap-[4px]">
                 <span className="text-[12px] font-medium leading-[16px] text-[#5b5b5b]">
                   Bank Balance (A/c)
                 </span>
@@ -355,11 +364,11 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
               </div>
             </div>
 
-            <div className="flex items-center gap-[10px] rounded-[8px] border border-[#f2e8df] bg-[#fff9f2] px-[12px] py-[12px]">
+            <div className="flex items-center gap-[10px] rounded-[8px] border border-[#f2e8df] bg-[#fff9f2] p-[10px]">
               <div className="flex size-[36px] shrink-0 items-center justify-center rounded-[8px] bg-[#fde7d9] text-[#b23801]">
                 <Wallet className="size-[18px]" aria-hidden="true" />
               </div>
-              <div className="flex min-w-0 flex-col gap-[2px]">
+              <div className="flex min-w-0 flex-col gap-[4px]">
                 <span className="text-[12px] font-medium leading-[16px] text-[#5b5b5b]">
                   Cash Balance
                 </span>
@@ -371,9 +380,9 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
           </div>
 
           {/* Recent Bank Transactions */}
-          <div className="mt-[16px] flex flex-1 flex-col">
+          <div className="mt-[14px] flex flex-1 flex-col">
             <div className="mb-[10px] flex items-center justify-between gap-[10px]">
-              <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+              <h2 className="font-heading-display text-[16px] font-semibold leading-[22px] tracking-[-0.01em] text-[#181818]">
                 Recent Bank Transactions
               </h2>
               <button
@@ -412,13 +421,13 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
                         key={tx.id}
                         className="border-b border-[#f0f0f0] last:border-b-0"
                       >
-                        <td className="whitespace-nowrap py-[12px] pl-[10px] pr-[8px] text-[12px] text-[#5b5b5b]">
+                        <td className="whitespace-nowrap py-[10px] pl-[10px] pr-[8px] text-[12px] text-[#5b5b5b]">
                           {tx.dateStr}
                         </td>
-                        <td className="px-[8px] py-[12px] text-[12px] font-medium text-[#181818]">
+                        <td className="px-[8px] py-[10px] text-[12px] font-medium text-[#181818]">
                           {tx.particulars}
                         </td>
-                        <td className="px-[8px] py-[12px]">
+                        <td className="px-[8px] py-[10px]">
                           <span
                             className={`inline-flex items-center rounded-[4px] px-[8px] py-[2px] text-[12px] font-medium leading-[16px] ${
                               isCredit
@@ -429,7 +438,7 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
                             {tx.type}
                           </span>
                         </td>
-                        <td className="whitespace-nowrap py-[12px] pl-[8px] pr-[10px] text-right text-[12px] font-medium tabular-nums text-[#181818]">
+                        <td className="whitespace-nowrap py-[10px] pl-[8px] pr-[10px] text-right text-[12px] font-medium tabular-nums text-[#181818]">
                           {formatAmountWithDecimals(tx.amount)}
                         </td>
                       </tr>
@@ -445,9 +454,9 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
       {/* 4. Bottom Content — Three Columns */}
       <div className="grid grid-cols-1 gap-[14px] lg:grid-cols-12">
         {/* Recent Receipts */}
-        <section className="rounded-[8px] border border-[#e8e8e8] bg-white p-[18px] lg:col-span-4">
-          <div className="mb-[12px] flex items-center justify-between gap-[10px]">
-            <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+        <section className="rounded-[8px] border border-[#e8e8e8] bg-white p-[12px] lg:col-span-4">
+          <div className="mb-[10px] flex items-center justify-between gap-[10px]">
+            <h2 className="font-heading-display text-[16px] font-semibold leading-[22px] tracking-[-0.01em] text-[#181818]">
               Recent Receipts
             </h2>
             <button
@@ -481,13 +490,13 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
                     key={row.id}
                     className="border-b border-[#f0f0f0] last:border-b-0"
                   >
-                    <td className="whitespace-nowrap py-[12px] pl-[10px] pr-[8px] text-[12px] text-[#5b5b5b]">
+                    <td className="whitespace-nowrap py-[10px] pl-[10px] pr-[8px] text-[12px] text-[#5b5b5b]">
                       {row.dateStr}
                     </td>
-                    <td className="px-[8px] py-[12px] text-[12px] font-medium text-[#181818]">
+                    <td className="px-[8px] py-[10px] text-[12px] font-medium text-[#181818]">
                       {row.from}
                     </td>
-                    <td className="whitespace-nowrap py-[12px] pl-[8px] pr-[10px] text-right text-[12px] font-medium tabular-nums text-[#181818]">
+                    <td className="whitespace-nowrap py-[10px] pl-[8px] pr-[10px] text-right text-[12px] font-medium tabular-nums text-[#181818]">
                       {formatAmountWithDecimals(row.amount)}
                     </td>
                   </tr>
@@ -498,9 +507,9 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
         </section>
 
         {/* Upcoming Events */}
-        <section className="rounded-[8px] border border-[#e8e8e8] bg-white p-[18px] lg:col-span-5">
-          <div className="mb-[12px] flex items-center justify-between gap-[10px]">
-            <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+        <section className="rounded-[8px] border border-[#e8e8e8] bg-white p-[12px] lg:col-span-5">
+          <div className="mb-[10px] flex items-center justify-between gap-[10px]">
+            <h2 className="font-heading-display text-[16px] font-semibold leading-[22px] tracking-[-0.01em] text-[#181818]">
               Upcoming Events
             </h2>
             <button
@@ -524,7 +533,7 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
                   key={evt.id}
                   type="button"
                   onClick={() => navigateTo('calendar')}
-                  className="flex w-full cursor-pointer items-center gap-[12px] rounded-[8px] border border-[#e8e8e8] bg-white px-[12px] py-[10px] text-left transition-colors hover:bg-[#fff9f2]"
+                  className="flex w-full cursor-pointer items-center gap-[12px] rounded-[8px] border border-[#e8e8e8] bg-white p-[10px] text-left transition-colors hover:bg-[#fff9f2]"
                 >
                   <div className="flex size-[42px] shrink-0 flex-col items-center justify-center rounded-[8px] bg-[#f4f3f1]">
                     <span className="text-[14px] font-bold leading-[16px] tabular-nums text-[#181818]">
@@ -535,7 +544,7 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
                     </span>
                   </div>
 
-                  <div className="flex min-w-0 flex-1 flex-col gap-[2px]">
+                  <div className="flex min-w-0 flex-1 flex-col gap-[4px]">
                     <span className="truncate text-[14px] font-semibold leading-[18px] text-[#181818]">
                       {evt.badgeLabel}
                     </span>
@@ -550,8 +559,8 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
         </section>
 
         {/* Quick Actions */}
-        <section className="rounded-[8px] border border-[#e8e8e8] bg-white p-[18px] lg:col-span-3">
-          <h2 className="font-heading-display mb-[12px] text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+        <section className="rounded-[8px] border border-[#e8e8e8] bg-white p-[12px] lg:col-span-3">
+          <h2 className="font-heading-display mb-[10px] text-[16px] font-semibold leading-[22px] tracking-[-0.01em] text-[#181818]">
             Quick Actions
           </h2>
 
@@ -559,7 +568,7 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
             <button
               type="button"
               onClick={() => navigateTo('receipts-summary')}
-              className="flex cursor-pointer flex-col items-center justify-center gap-[8px] rounded-[8px] border border-[#e8e8e8] bg-[#fffdfc] px-[10px] py-[18px] text-center transition-colors hover:border-[#b23801]/40 hover:bg-[#fff9f2]"
+              className="flex cursor-pointer flex-col items-center justify-center gap-[8px] rounded-[8px] border border-[#e8e8e8] bg-[#fffdfc] px-[10px] py-[16px] text-center transition-colors hover:border-[#b23801]/40 hover:bg-[#fff9f2]"
             >
               <FilePlus2
                 className="size-[22px] text-[#b23801]"
@@ -573,7 +582,7 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
             <button
               type="button"
               onClick={() => navigateTo('bank-transaction-summary')}
-              className="flex cursor-pointer flex-col items-center justify-center gap-[8px] rounded-[8px] border border-[#e8e8e8] bg-[#fffdfc] px-[10px] py-[18px] text-center transition-colors hover:border-[#b23801]/40 hover:bg-[#fff9f2]"
+              className="flex cursor-pointer flex-col items-center justify-center gap-[8px] rounded-[8px] border border-[#e8e8e8] bg-[#fffdfc] px-[10px] py-[16px] text-center transition-colors hover:border-[#b23801]/40 hover:bg-[#fff9f2]"
             >
               <ArrowLeftRight
                 className="size-[22px] text-[#b23801]"
@@ -587,7 +596,7 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
             <button
               type="button"
               onClick={() => navigateTo('donors-summary')}
-              className="flex cursor-pointer flex-col items-center justify-center gap-[8px] rounded-[8px] border border-[#e8e8e8] bg-[#fffdfc] px-[10px] py-[18px] text-center transition-colors hover:border-[#b23801]/40 hover:bg-[#fff9f2]"
+              className="flex cursor-pointer flex-col items-center justify-center gap-[8px] rounded-[8px] border border-[#e8e8e8] bg-[#fffdfc] px-[10px] py-[16px] text-center transition-colors hover:border-[#b23801]/40 hover:bg-[#fff9f2]"
             >
               <Users
                 className="size-[22px] text-[#b23801]"
@@ -601,7 +610,7 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
             <button
               type="button"
               onClick={() => navigateTo('calendar')}
-              className="flex cursor-pointer flex-col items-center justify-center gap-[8px] rounded-[8px] border border-[#e8e8e8] bg-[#fffdfc] px-[10px] py-[18px] text-center transition-colors hover:border-[#b23801]/40 hover:bg-[#fff9f2]"
+              className="flex cursor-pointer flex-col items-center justify-center gap-[8px] rounded-[8px] border border-[#e8e8e8] bg-[#fffdfc] px-[10px] py-[16px] text-center transition-colors hover:border-[#b23801]/40 hover:bg-[#fff9f2]"
             >
               <CalendarPlus
                 className="size-[22px] text-[#b23801]"
