@@ -80,7 +80,7 @@ export function PeriodSelect({
         aria-haspopup="listbox"
         aria-expanded={open}
         onClick={() => setOpen((prev) => !prev)}
-        className={`flex h-[40px] w-full cursor-pointer items-center justify-between gap-[10px] rounded-[8px] border bg-white px-[14px] text-left text-[13px] font-medium leading-[18px] text-[#181818] transition-colors focus:outline-none ${
+        className={`flex h-[40px] w-full cursor-pointer items-center justify-between gap-[10px] rounded-[8px] border bg-white px-[14px] text-left text-[14px] font-medium leading-[20px] text-[#181818] transition-colors focus:outline-none ${
           open
             ? 'border-[#b23801] ring-2 ring-[#b23801]/10'
             : 'border-[#e8e8e8] hover:border-[#d5d5d5]'
@@ -133,7 +133,7 @@ export function PeriodSelect({
                     onChange(option.id);
                     setOpen(false);
                   }}
-                  className={`flex w-full cursor-pointer items-center justify-between gap-[12px] rounded-[6px] px-[12px] py-[10px] text-left text-[13px] leading-[18px] transition-colors ${
+                  className={`flex w-full cursor-pointer items-center justify-between gap-[12px] rounded-[6px] px-[12px] py-[10px] text-left text-[14px] leading-[20px] transition-colors ${
                     isSelected
                       ? 'bg-[#fedfbb3d] font-semibold text-[#b23801]'
                       : 'font-normal text-[#181818] hover:bg-[#fff9f2] hover:text-[#b23801]'

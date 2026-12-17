@@ -100,7 +100,7 @@ export function ReportTable<T>({
                   <TableHead
                     key={col.key}
                     scope="col"
-                    className={`whitespace-nowrap px-[14px] py-[11px] align-middle text-[12.5px] font-semibold leading-[18px] text-[#181818] first:pl-[20px] last:pr-[20px] ${alignClass} ${col.minWidthClass ?? ''} ${stickyHeaderClasses} ${getDividerClass(col)}`}
+                    className={`whitespace-nowrap px-[14px] py-[11px] align-middle text-[12px] font-semibold leading-[16px] tracking-[0.01em] text-[#181818] first:pl-[20px] last:pr-[20px] ${alignClass} ${col.minWidthClass ?? ''} ${stickyHeaderClasses} ${getDividerClass(col)}`}
                   >
                     {col.label}
                   </TableHead>
@@ -113,7 +113,7 @@ export function ReportTable<T>({
               <TableRow>
                 <TableCell colSpan={columns.length} className="p-0">
                   <div
-                    className="sticky left-0 flex items-center justify-center px-[16px] py-[42px] text-center text-[13px] font-normal leading-[18px] text-[#6d6d6d]"
+                    className="sticky left-0 flex items-center justify-center px-[16px] py-[42px] text-center text-[14px] font-normal leading-[20px] text-[#6d6d6d]"
                     style={
                       viewportWidth && hasHorizontalScroll
                         ? { width: `${viewportWidth}px` }
@@ -140,7 +140,7 @@ export function ReportTable<T>({
                     return (
                       <TableCell
                         key={col.key}
-                        className={`${col.allowWrap ? 'whitespace-normal break-words' : 'whitespace-nowrap'} px-[14px] py-[13px] align-middle text-[13px] font-normal leading-[20px] tabular-nums text-[#2b2b2b] first:pl-[20px] last:pr-[20px] ${alignClass} ${col.minWidthClass ?? ''} ${stickyCellClasses} ${getDividerClass(col)}`}
+                        className={`${col.allowWrap ? 'whitespace-normal break-words' : 'whitespace-nowrap'} px-[14px] py-[13px] align-middle text-[14px] font-normal leading-[20px] tabular-nums text-[#2b2b2b] first:pl-[20px] last:pr-[20px] ${alignClass} ${col.minWidthClass ?? ''} ${stickyCellClasses} ${getDividerClass(col)}`}
                       >
                         {col.render ? col.render(row) : '—'}
                       </TableCell>

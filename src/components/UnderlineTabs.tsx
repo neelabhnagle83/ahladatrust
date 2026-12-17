@@ -42,7 +42,7 @@ export function UnderlineTabs<T extends string>({
               aria-selected={isSelected}
               aria-controls={`panel-${tab.id}`}
               onClick={() => onChange(tab.id)}
-              className={`cursor-pointer whitespace-nowrap border-b-2 px-[6px] pb-[14px] pt-[2px] text-[13px] leading-[18px] transition-colors focus:outline-none ${
+              className={`cursor-pointer whitespace-nowrap border-b-2 px-[6px] pb-[14px] pt-[2px] text-[14px] leading-[20px] transition-colors focus:outline-none ${
                 isSelected
                   ? 'border-[#b23801] font-semibold text-[#b23801]'
                   : 'border-transparent font-medium text-[#6d6d6d] hover:border-[#d5d5d5] hover:text-[#181818]'

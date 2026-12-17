@@ -74,7 +74,7 @@ export function Sidebar({
             isActive ? 'brightness-75 sepia saturate-200' : ''
           }`}
         />
-        <span className="whitespace-nowrap text-[14px] leading-[21px]">
+        <span className="whitespace-nowrap text-[14px] leading-[20px]">
           {item.label}
         </span>
       </button>
@@ -157,7 +157,7 @@ export function Sidebar({
                     isFinancialRecordsActive ? '' : 'grayscale opacity-75'
                   }`}
                 />
-                <span className="whitespace-nowrap text-[14px] leading-[21px]">
+                <span className="whitespace-nowrap text-[14px] leading-[20px]">
                   Financial Records
                 </span>
               </span>
@@ -183,10 +183,10 @@ export function Sidebar({
                       key={subtab.id}
                       type="button"
                       onClick={() => handleSelect(subtab.id)}
-                      className={`w-full cursor-pointer rounded-[8.571px] px-[10px] py-[9px] text-left text-[13px] leading-[18px] transition-colors ${
+                      className={`w-full cursor-pointer rounded-[8.571px] px-[10px] py-[9px] text-left text-[12px] leading-[18px] transition-colors ${
                         isSubtabActive
                           ? 'bg-[#fedfbb3d] font-semibold text-[#b23801]'
-                          : 'font-normal text-[#6d6d6d] hover:bg-[#fff9f2] hover:text-[#181818]'
+                          : 'font-medium text-[#6d6d6d] hover:bg-[#fff9f2] hover:text-[#181818]'
                       }`}
                     >
                       {subtab.label}

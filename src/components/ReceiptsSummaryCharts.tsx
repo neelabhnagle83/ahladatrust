@@ -249,7 +249,7 @@ export function RoleWiseDonutChart({
 
         {/* Overall total centered inside donut */}
         <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center text-center">
-          <span className="text-[11px] font-medium text-[#6d6d6d]">Total</span>
+          <span className="text-[12px] font-medium text-[#6d6d6d]">Total</span>
           <span className="text-[14px] font-bold tabular-nums text-[#181818]">
             ₹ {formatInr(overallTotal)}
           </span>
@@ -261,7 +261,7 @@ export function RoleWiseDonutChart({
         {rows.map((row) => (
           <div
             key={row.role}
-            className="flex items-center justify-between gap-[12px] text-[13px]"
+            className="flex items-center justify-between gap-[12px] text-[14px]"
           >
             <span className="inline-flex items-center gap-[8px] font-medium text-[#181818]">
               <span

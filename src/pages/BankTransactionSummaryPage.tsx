@@ -76,7 +76,7 @@ function PaginationBar({
   const startIndex = (currentPage - 1) * pageSize;
   return (
     <div className="flex flex-wrap items-center justify-between gap-[12px] rounded-b-[8px] border-t border-[#e8e8e8] bg-white px-[20px] py-[14px]">
-      <p className="text-[13px] font-normal text-[#6d6d6d]">
+      <p className="text-[14px] font-normal text-[#6d6d6d]">
         Showing{' '}
         <span className="font-medium text-[#181818]">
           {totalItems === 0 ? 0 : startIndex + 1} –{' '}
@@ -105,7 +105,7 @@ function PaginationBar({
               type="button"
               onClick={() => onPageChange(pageNum)}
               aria-current={isActive ? 'page' : undefined}
-              className={`flex size-[36px] cursor-pointer items-center justify-center rounded-[8px] text-[13px] font-medium transition-colors ${
+              className={`flex size-[36px] cursor-pointer items-center justify-center rounded-[8px] text-[14px] font-medium transition-colors ${
                 isActive
                   ? 'bg-[#b23801] text-white'
                   : 'border border-[#e8e8e8] bg-white text-[#181818] hover:bg-[#fff9f2]'
@@ -268,7 +268,7 @@ function LedgerTabSection({
               }}
               placeholder={searchPlaceholder}
               aria-label={searchPlaceholder}
-              className="h-[40px] w-full rounded-[8px] border border-[#e8e8e8] bg-white pl-[36px] pr-[12px] text-[13px] font-normal text-[#181818] placeholder:text-[#6d6d6d] focus:border-[#b23801] focus:outline-none"
+              className="h-[40px] w-full rounded-[8px] border border-[#e8e8e8] bg-white pl-[36px] pr-[12px] text-[14px] font-normal text-[#181818] placeholder:text-[#6d6d6d] focus:border-[#b23801] focus:outline-none"
             />
           </div>
 
@@ -662,10 +662,10 @@ export function BankTransactionSummaryPage() {
     <div className="flex w-full flex-col gap-[20px]">
       {/* Page Heading + Subtitle + As-of Date */}
       <div className="flex flex-col gap-[4px]">
-        <h1 className="font-heading-display text-[21px] font-bold leading-[27px] text-[#181818] sm:text-[22px]">
+        <h1 className="font-heading-display text-[22px] font-bold leading-[28px] tracking-[-0.015em] text-[#181818] sm:text-[24px] sm:leading-[30px]">
           Cash, Advance &amp; Penalty Charges Summary
         </h1>
-        <p className="text-[13px] font-normal leading-[19px] text-[#6d6d6d]">
+        <p className="text-[14px] font-normal leading-[20px] text-[#6d6d6d]">
           Overview of cash deposits, withdrawals, advances, returns and penalty
           charges.
         </p>
@@ -681,7 +681,7 @@ export function BankTransactionSummaryPage() {
             key={card.label}
             className="flex flex-col justify-between gap-[6px] rounded-[8px] border border-[#e8e8e8] bg-white px-[16px] py-[14px]"
           >
-            <span className="text-[12.5px] font-medium leading-[17px] text-[#6d6d6d]">
+            <span className="text-[12px] font-medium leading-[16px] text-[#6d6d6d]">
               {card.label}
             </span>
             <span className="text-[20px] font-bold leading-[26px] tabular-nums text-[#181818]">
@@ -716,7 +716,7 @@ export function BankTransactionSummaryPage() {
           >
             <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
               <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <h2 className="text-[17px] font-bold leading-[23px] text-[#181818]">
+                <h2 className="text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
                   Head-wise Summary
                 </h2>
                 <ExportMenuButton
@@ -755,7 +755,7 @@ export function BankTransactionSummaryPage() {
           >
             <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
               <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <h2 className="text-[17px] font-bold leading-[23px] text-[#181818]">
+                <h2 className="text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
                   Person-wise Advance Position
                 </h2>
                 <ExportMenuButton
@@ -894,7 +894,7 @@ export function BankTransactionSummaryPage() {
                       }}
                       placeholder="Search description or sub head..."
                       aria-label="Search penalty charges"
-                      className="h-[40px] w-full rounded-[8px] border border-[#e8e8e8] bg-white pl-[36px] pr-[12px] text-[13px] font-normal text-[#181818] placeholder:text-[#6d6d6d] focus:border-[#b23801] focus:outline-none"
+                      className="h-[40px] w-full rounded-[8px] border border-[#e8e8e8] bg-white pl-[36px] pr-[12px] text-[14px] font-normal text-[#181818] placeholder:text-[#6d6d6d] focus:border-[#b23801] focus:outline-none"
                     />
                   </div>
 
@@ -963,7 +963,7 @@ export function BankTransactionSummaryPage() {
 
             <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
               <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <h2 className="text-[17px] font-bold leading-[23px] text-[#181818]">
+                <h2 className="text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
                   Penalty Charges – Financial Year-wise
                 </h2>
                 <ExportMenuButton

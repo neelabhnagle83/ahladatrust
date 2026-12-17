@@ -394,10 +394,10 @@ export function ContributionPlanningPage() {
     <div className="flex w-full flex-col gap-[20px]">
       {/* Page Heading & Subtitle */}
       <div className="flex flex-col gap-[4px]">
-        <h1 className="font-heading-display text-[21px] font-bold leading-[27px] text-[#181818] sm:text-[22px]">
+        <h1 className="font-heading-display text-[22px] font-bold leading-[28px] tracking-[-0.015em] text-[#181818] sm:text-[24px] sm:leading-[30px]">
           Founders &amp; Managing Trustees: Contribution Planning
         </h1>
-        <p className="text-[13px] font-normal leading-[19px] text-[#6d6d6d]">
+        <p className="text-[14px] font-normal leading-[20px] text-[#6d6d6d]">
           As on 21 November 2026
         </p>
       </div>

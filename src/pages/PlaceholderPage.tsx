@@ -12,10 +12,10 @@ export function PlaceholderPage({
   return (
     <div className="flex w-full flex-col gap-[20px]">
       <div className="flex flex-col gap-[4px]">
-        <h1 className="font-heading-display text-[21px] font-bold leading-[27px] text-[#181818] sm:text-[22px]">
+        <h1 className="font-heading-display text-[22px] font-bold leading-[28px] tracking-[-0.015em] text-[#181818] sm:text-[24px] sm:leading-[30px]">
           {title}
         </h1>
-        <p className="text-[13px] font-normal leading-[19px] text-[#6d6d6d]">
+        <p className="text-[14px] font-normal leading-[20px] text-[#6d6d6d]">
           {subtitle}
         </p>
       </div>
@@ -24,7 +24,7 @@ export function PlaceholderPage({
         <span className="inline-flex items-center rounded-[16px] bg-[#fedfbb3d] px-[10px] py-[4px] text-[12px] font-semibold text-[#b23801]">
           Pending Requirements
         </span>
-        <p className="text-[13px] font-normal leading-[19px] text-[#5b5b5b]">
+        <p className="text-[14px] font-normal leading-[20px] text-[#5b5b5b]">
           {message}
         </p>
       </section>

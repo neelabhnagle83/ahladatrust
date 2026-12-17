@@ -313,7 +313,7 @@ export function MonthWiseGroupedChart({
               tickLine={false}
               interval={0}
               tickMargin={10}
-              tick={{ fill: '#5b5b5b', fontSize: 11.5, fontWeight: 500 }}
+              tick={{ fill: '#5b5b5b', fontSize: 12, fontWeight: 500 }}
             />
             <YAxis
               axisLine={false}

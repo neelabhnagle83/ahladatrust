@@ -165,7 +165,7 @@ export function DonationsByFinancialYearPage() {
           <button
             type="button"
             onClick={() => handleOpenYearDetail(row.yearId)}
-            className="cursor-pointer text-[13px] font-semibold text-[#2563eb] transition-colors hover:text-[#1d4ed8] hover:underline focus:outline-none"
+            className="cursor-pointer text-[14px] font-semibold text-[#2563eb] transition-colors hover:text-[#1d4ed8] hover:underline focus:outline-none"
           >
             View
           </button>
@@ -174,7 +174,7 @@ export function DonationsByFinancialYearPage() {
           <button
             type="button"
             onClick={() => handleOpenYearDetail('all-years')}
-            className="cursor-pointer text-[13px] font-semibold text-[#2563eb] transition-colors hover:text-[#1d4ed8] hover:underline focus:outline-none"
+            className="cursor-pointer text-[14px] font-semibold text-[#2563eb] transition-colors hover:text-[#1d4ed8] hover:underline focus:outline-none"
           >
             View
           </button>
@@ -249,10 +249,10 @@ export function DonationsByFinancialYearPage() {
     return (
       <div className="flex w-full flex-col gap-[20px]">
         <div className="flex flex-col gap-[4px]">
-          <h1 className="font-heading-display text-[21px] font-bold leading-[27px] text-[#181818] sm:text-[22px]">
+          <h1 className="font-heading-display text-[22px] font-bold leading-[28px] tracking-[-0.015em] text-[#181818] sm:text-[24px] sm:leading-[30px]">
             Donations by Financial Year
           </h1>
-          <p className="text-[13px] font-normal leading-[19px] text-[#6d6d6d]">
+          <p className="text-[14px] font-normal leading-[20px] text-[#6d6d6d]">
             Donation records organised by financial year, purpose and donor.
           </p>
         </div>
@@ -260,7 +260,7 @@ export function DonationsByFinancialYearPage() {
         <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
           <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
             <div className="flex flex-col gap-[2px]">
-              <h2 className="text-[17px] font-bold leading-[23px] text-[#181818]">
+              <h2 className="text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
                 Financial Year Summary
               </h2>
               <p className="text-[12px] font-normal leading-[18px] text-[#6d6d6d]">
@@ -300,12 +300,12 @@ export function DonationsByFinancialYearPage() {
           <button
             type="button"
             onClick={() => setSelectedYear(null)}
-            className="inline-flex w-fit cursor-pointer items-center gap-[6px] text-[13px] font-medium text-[#6d6d6d] transition-colors hover:text-[#b23801]"
+            className="inline-flex w-fit cursor-pointer items-center gap-[6px] text-[14px] font-medium text-[#6d6d6d] transition-colors hover:text-[#b23801]"
           >
-            <ArrowLeft className="size-[15px]" />
+            <ArrowLeft className="size-[16px]" />
             <span>Back</span>
           </button>
-          <h1 className="font-heading-display text-[21px] font-bold leading-[27px] text-[#181818] sm:text-[22px]">
+          <h1 className="font-heading-display text-[22px] font-bold leading-[28px] tracking-[-0.015em] text-[#181818] sm:text-[24px] sm:leading-[30px]">
             {detailPageHeading}
           </h1>
         </div>
@@ -325,7 +325,7 @@ export function DonationsByFinancialYearPage() {
       <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
         <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
           <div className="flex flex-col gap-[2px]">
-            <h2 className="text-[17px] font-bold leading-[23px] text-[#181818]">
+            <h2 className="text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
               Monthly Donations
             </h2>
             <p className="text-[12px] font-normal leading-[18px] text-[#6d6d6d]">
@@ -379,7 +379,7 @@ export function DonationsByFinancialYearPage() {
               <span className="text-[12px] font-normal text-[#6d6d6d]">
                 Bank Donations
               </span>
-              <span className="text-[15px] font-semibold tabular-nums text-[#181818]">
+              <span className="text-[16px] font-semibold tabular-nums text-[#181818]">
                 ₹ {formatInr(monthlySeries.totalBank)}
               </span>
             </div>
@@ -387,7 +387,7 @@ export function DonationsByFinancialYearPage() {
               <span className="text-[12px] font-normal text-[#6d6d6d]">
                 Cash Donations
               </span>
-              <span className="text-[15px] font-semibold tabular-nums text-[#181818]">
+              <span className="text-[16px] font-semibold tabular-nums text-[#181818]">
                 ₹ {formatInr(monthlySeries.totalCash)}
               </span>
             </div>
@@ -490,7 +490,7 @@ export function DonationsByFinancialYearPage() {
 
             {/* Pagination Bar */}
             <div className="flex flex-wrap items-center justify-between gap-[12px] rounded-b-[8px] border-t border-[#e8e8e8] bg-white px-[20px] py-[14px]">
-              <p className="text-[13px] font-normal text-[#6d6d6d]">
+              <p className="text-[14px] font-normal text-[#6d6d6d]">
                 Showing{' '}
                 <span className="font-medium text-[#181818]">
                   {totalDonorRows === 0 ? 0 : donorStartIndex + 1} –{' '}
@@ -523,7 +523,7 @@ export function DonationsByFinancialYearPage() {
                         type="button"
                         onClick={() => setDonorPage(pageNum)}
                         aria-current={isActive ? 'page' : undefined}
-                        className={`flex size-[36px] cursor-pointer items-center justify-center rounded-[8px] text-[13px] font-medium transition-colors ${
+                        className={`flex size-[36px] cursor-pointer items-center justify-center rounded-[8px] text-[14px] font-medium transition-colors ${
                           isActive
                             ? 'bg-[#b23801] text-white'
                             : 'border border-[#e8e8e8] bg-white text-[#181818] hover:bg-[#fff9f2]'
