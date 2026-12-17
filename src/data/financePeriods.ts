@@ -42,7 +42,7 @@ export const FINANCE_SUBTABS: FinanceSubtabMeta[] = [
   },
   {
     id: 'donations-by-financial-year',
-    label: 'Donations by Financial Year',
+    label: 'Donations by FY',
     description: 'Awaiting reference screenshots and report specifications.',
   },
   {
@@ -57,7 +57,7 @@ export const FINANCE_SUBTABS: FinanceSubtabMeta[] = [
   },
   {
     id: 'bank-transaction-summary',
-    label: 'Bank Transaction Summary',
+    label: 'Bank Summary',
     description: 'Awaiting reference screenshots and report specifications.',
   },
 ];
