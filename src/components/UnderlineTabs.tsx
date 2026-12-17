@@ -24,12 +24,12 @@ export function UnderlineTabs<T extends string>({
 }: UnderlineTabsProps<T>) {
   return (
     <div
-      className={`w-full overflow-x-auto overflow-y-hidden border-b border-[#e8e8e8] ${className}`}
+      className={`w-full overflow-x-auto overflow-y-hidden border-b border-[#e8e8e8] px-[20px] ${className}`}
     >
       <div
         role="tablist"
         aria-label={ariaLabel}
-        className="flex min-w-max items-center gap-[12px] sm:gap-[16px]"
+        className="flex min-w-max items-center gap-[16px] sm:gap-[20px]"
       >
         {tabs.map((tab) => {
           const isSelected = activeTab === tab.id;
@@ -42,7 +42,7 @@ export function UnderlineTabs<T extends string>({
               aria-selected={isSelected}
               aria-controls={`panel-${tab.id}`}
               onClick={() => onChange(tab.id)}
-              className={`cursor-pointer whitespace-nowrap border-b-2 px-[6px] pb-[14px] pt-[2px] text-[13px] leading-[18px] transition-colors first:pl-[20px] last:pr-[20px] focus:outline-none ${
+              className={`cursor-pointer whitespace-nowrap border-b-2 px-[6px] pb-[14px] pt-[2px] text-[13px] leading-[18px] transition-colors focus:outline-none ${
                 isSelected
                   ? 'border-[#b23801] font-semibold text-[#b23801]'
                   : 'border-transparent font-medium text-[#6d6d6d] hover:border-[#d5d5d5] hover:text-[#181818]'
