@@ -6,6 +6,7 @@ import {
   type SidebarSectionId,
 } from './data/financePeriods';
 import { BankTransactionSummaryPage } from './pages/BankTransactionSummaryPage';
+import { CalendarPage } from './pages/CalendarPage';
 import { ContributionPlanningPage } from './pages/ContributionPlanningPage';
 import { DonationsByFinancialYearPage } from './pages/DonationsByFinancialYearPage';
 import { DonorsSummaryPage } from './pages/DonorsSummaryPage';
@@ -72,6 +73,10 @@ export function App() {
 
     if (activeSection === 'bank-transaction-summary') {
       return <BankTransactionSummaryPage />;
+    }
+
+    if (activeSection === 'calendar') {
+      return <CalendarPage />;
     }
 
     const existingMeta = EXISTING_SECTION_META[activeSection];
