@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --colors-neutral-100: #ffffff;
+  --colors-neutral-200: #e8e8e8;
+  --colors-secondary-700: #6d6d6d;
+  --colors-secondary-800: #5b5b5b;
+  --colors-secondary-1200: #181818;
+  --colors-secondary-alpha-10: rgba(36, 36, 36, 0.1);
+  --colors-brand-primary: #b23801;
+  --colors-brand-soft: rgba(254, 223, 187, 0.24);
+  --colors-surface-canvas: #fffbfa;
+  --colors-surface-table-header: #fff9f2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: var(--colors-secondary-1200);
+  background-color: var(--colors-surface-canvas);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-heading-display {
+  font-family: 'Roboto Flex', 'Inter', sans-serif;
+  font-variation-settings:
+    'GRAD' 0,
+    'XOPQ' 96,
+    'XTRA' 468,
+    'YOPQ' 79,
+    'YTAS' 750,
+    'YTDE' -203,
+    'YTFI' 738,
+    'YTLC' 514,
+    'YTUC' 712,
+    'wdth' 100;
+}
