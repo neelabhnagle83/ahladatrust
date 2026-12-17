@@ -1,4 +1,4 @@
-import { ChevronDown, Landmark, X } from 'lucide-react';
+import { ChevronDown, X } from 'lucide-react';
 import calendarIcon from '../assets/calendar-icon.svg';
 import dashboardIcon from '../assets/dashboard-icon.svg';
 import documentIcon from '../assets/document-icon.svg';
@@ -20,20 +20,18 @@ interface SidebarProps {
   onCloseMobile: () => void;
 }
 
-const EXISTING_NAV_ITEMS: {
+type SimpleNavItem = {
   id: Exclude<SidebarSectionId, FinanceSubtabId>;
   label: string;
   icon: string;
-  isBrandStroke?: boolean;
-}[] = [
+};
+
+const TOP_NAV_ITEMS: SimpleNavItem[] = [
   { id: 'dashboard', label: 'Dashboard', icon: dashboardIcon },
   { id: 'content-edit', label: 'Content Edit', icon: layersIcon },
-  {
-    id: 'financial-records',
-    label: 'Financial Records',
-    icon: documentIcon,
-    isBrandStroke: true,
-  },
+];
+
+const BOTTOM_NAV_ITEMS: SimpleNavItem[] = [
   { id: 'meal-management', label: 'Meal Management', icon: mealsIcon },
   { id: 'calendar', label: 'Calendar', icon: calendarIcon },
 ];
@@ -46,13 +44,41 @@ export function Sidebar({
   onSelectSection,
   onCloseMobile,
 }: SidebarProps) {
-  const isFinanceActive = FINANCE_SUBTABS.some(
+  const isFinancialRecordsActive = FINANCE_SUBTABS.some(
     (subtab) => subtab.id === activeSection
   );
 
   const handleSelect = (section: SidebarSectionId) => {
     onSelectSection(section);
     onCloseMobile();
+  };
+
+  const renderSimpleItem = (item: SimpleNavItem) => {
+    const isActive = activeSection === item.id;
+    return (
+      <button
+        key={item.id}
+        type="button"
+        onClick={() => handleSelect(item.id)}
+        className={`flex w-full cursor-pointer items-center gap-[10px] rounded-[8.571px] px-[12px] py-[13px] text-left transition-colors ${
+          isActive
+            ? 'bg-[#fedfbb3d] font-semibold text-[#b23801]'
+            : 'font-normal text-[#6d6d6d] hover:bg-[#fff9f2] hover:text-[#181818]'
+        }`}
+      >
+        <img
+          src={item.icon}
+          alt=""
+          aria-hidden="true"
+          className={`size-[17.143px] shrink-0 ${
+            isActive ? 'brightness-75 sepia saturate-200' : ''
+          }`}
+        />
+        <span className="whitespace-nowrap text-[14px] leading-[21px]">
+          {item.label}
+        </span>
+      </button>
+    );
   };
 
   return (
@@ -108,62 +134,31 @@ export function Sidebar({
           aria-label="Admin Panel navigation"
           className="flex flex-1 flex-col gap-[8px] overflow-y-auto border-r border-[#2424241a] px-[12px] pb-[24px] pt-[16px]"
         >
-          {EXISTING_NAV_ITEMS.map((item) => {
-            const isActive = activeSection === item.id;
-            const iconClass = item.isBrandStroke
-              ? isActive
-                ? ''
-                : 'grayscale opacity-75'
-              : isActive
-                ? 'brightness-75 sepia saturate-200'
-                : '';
+          {TOP_NAV_ITEMS.map(renderSimpleItem)}
 
-            return (
-              <button
-                key={item.id}
-                type="button"
-                onClick={() => handleSelect(item.id)}
-                className={`flex w-full cursor-pointer items-center gap-[10px] rounded-[8.571px] px-[12px] py-[13px] text-left transition-colors ${
-                  isActive
-                    ? 'bg-[#fedfbb3d] font-semibold text-[#b23801]'
-                    : 'font-normal text-[#6d6d6d] hover:bg-[#fff9f2] hover:text-[#181818]'
-                }`}
-              >
-                <img
-                  src={item.icon}
-                  alt=""
-                  aria-hidden="true"
-                  className={`size-[17.143px] shrink-0 ${iconClass}`}
-                />
-                <span className="text-[14px] leading-[21px] whitespace-nowrap">
-                  {item.label}
-                </span>
-              </button>
-            );
-          })}
-
-          {/* New Finance section with 5 expandable subtabs */}
+          {/* Financial Records with 5 expandable subtabs */}
           <div className="flex flex-col gap-[6px]">
             <button
               type="button"
               onClick={onToggleFinance}
               aria-expanded={financeExpanded}
               className={`flex w-full cursor-pointer items-center justify-between rounded-[8.571px] px-[12px] py-[13px] text-left transition-colors ${
-                isFinanceActive
+                isFinancialRecordsActive
                   ? 'bg-[#fff9f2] font-semibold text-[#b23801]'
                   : 'font-normal text-[#6d6d6d] hover:bg-[#fff9f2] hover:text-[#181818]'
               }`}
             >
               <span className="flex items-center gap-[10px]">
-                <Landmark
+                <img
+                  src={documentIcon}
+                  alt=""
                   aria-hidden="true"
-                  strokeWidth={1.5}
                   className={`size-[17.143px] shrink-0 ${
-                    isFinanceActive ? 'text-[#b23801]' : 'text-[#6d6d6d]'
+                    isFinancialRecordsActive ? '' : 'grayscale opacity-75'
                   }`}
                 />
-                <span className="text-[14px] leading-[21px] whitespace-nowrap">
-                  Finance
+                <span className="whitespace-nowrap text-[14px] leading-[21px]">
+                  Financial Records
                 </span>
               </span>
               <ChevronDown
@@ -171,14 +166,14 @@ export function Sidebar({
                 strokeWidth={1.7}
                 className={`size-[15px] shrink-0 transition-transform duration-150 ${
                   financeExpanded ? 'rotate-180' : ''
-                } ${isFinanceActive ? 'text-[#b23801]' : 'text-[#6d6d6d]'}`}
+                } ${isFinancialRecordsActive ? 'text-[#b23801]' : 'text-[#6d6d6d]'}`}
               />
             </button>
 
             {financeExpanded ? (
               <div
                 role="group"
-                aria-label="Finance subtabs"
+                aria-label="Financial Records subtabs"
                 className="ml-[16px] flex flex-col gap-[4px] border-l border-[#e8e8e8] pl-[10px]"
               >
                 {FINANCE_SUBTABS.map((subtab) => {
@@ -201,6 +196,8 @@ export function Sidebar({
               </div>
             ) : null}
           </div>
+
+          {BOTTOM_NAV_ITEMS.map(renderSimpleItem)}
         </nav>
       </aside>
     </>

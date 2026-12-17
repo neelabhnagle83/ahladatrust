@@ -8,7 +8,6 @@ export type FinanceSubtabId =
 export type SidebarSectionId =
   | 'dashboard'
   | 'content-edit'
-  | 'financial-records'
   | 'meal-management'
   | 'calendar'
   | FinanceSubtabId;

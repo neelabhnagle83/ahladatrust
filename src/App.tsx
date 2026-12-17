@@ -13,26 +13,19 @@ import { PlaceholderPage } from './pages/PlaceholderPage';
 import { ReceiptsSummaryPage } from './pages/ReceiptsSummaryPage';
 
 const EXISTING_SECTION_META: Record<
-  'dashboard' | 'content-edit' | 'financial-records' | 'meal-management' | 'calendar',
+  'dashboard' | 'content-edit' | 'meal-management' | 'calendar',
   { title: string; subtitle: string; message: string }
 > = {
   dashboard: {
     title: 'Dashboard',
     subtitle: 'Overview of Aapannahastham Trust operations and key metrics.',
     message:
-      'Existing Admin Panel Dashboard section. Use Finance → Contribution Planning in the sidebar to view the new Financial Records module.',
+      'Existing Admin Panel Dashboard section. Use Financial Records → Contribution Planning in the sidebar to view the Financial Records module.',
   },
   'content-edit': {
     title: 'Content Edit',
     subtitle: 'Manage public website sections and trust announcements.',
     message: 'Existing Admin Panel Content Edit section.',
-  },
-  'financial-records': {
-    title: 'Financial Records',
-    subtitle:
-      'Track donations, expenses and fund utilization with complete transparency.',
-    message:
-      'Existing Financial Records view preserved. Open Finance → Contribution Planning in the left sidebar for Page 01 of the new Finance module.',
   },
   'meal-management': {
     title: 'Meal Management',
