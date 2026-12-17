@@ -36,6 +36,10 @@ const BOTTOM_NAV_ITEMS: SimpleNavItem[] = [
   { id: 'calendar', label: 'Calendar', icon: calendarIcon },
 ];
 
+// Exact CSS filter matching #b23801 (rgb(178, 56, 1)) on #6d6d6d SVG strokes
+const ACTIVE_BRAND_ICON_FILTER =
+  'brightness(0) saturate(100%) invert(19%) sepia(100%) saturate(2700%) hue-rotate(5deg) brightness(90%) contrast(90%)';
+
 export function Sidebar({
   activeSection,
   financeExpanded,
@@ -66,21 +70,12 @@ export function Sidebar({
             : 'font-normal text-[#6d6d6d] hover:bg-[#fff9f2] hover:text-[#181818]'
         }`}
       >
-        <span
+        <img
+          src={item.icon}
+          alt=""
           aria-hidden="true"
-          className={`size-[17.143px] shrink-0 transition-colors ${
-            isActive ? 'bg-[#b23801]' : 'bg-[#6d6d6d]'
-          }`}
-          style={{
-            WebkitMaskImage: `url(${item.icon})`,
-            maskImage: `url(${item.icon})`,
-            WebkitMaskRepeat: 'no-repeat',
-            maskRepeat: 'no-repeat',
-            WebkitMaskPosition: 'center',
-            maskPosition: 'center',
-            WebkitMaskSize: 'contain',
-            maskSize: 'contain',
-          }}
+          className="size-[17.143px] shrink-0"
+          style={isActive ? { filter: ACTIVE_BRAND_ICON_FILTER } : undefined}
         />
         <span className="whitespace-nowrap text-[14px] leading-[20px]">
           {item.label}
@@ -157,21 +152,13 @@ export function Sidebar({
               }`}
             >
               <span className="flex items-center gap-[10px]">
-                <span
+                <img
+                  src={documentIcon}
+                  alt=""
                   aria-hidden="true"
-                  className={`size-[17.143px] shrink-0 transition-colors ${
-                    isFinancialRecordsActive ? 'bg-[#b23801]' : 'bg-[#6d6d6d]'
+                  className={`size-[17.143px] shrink-0 ${
+                    isFinancialRecordsActive ? '' : 'grayscale opacity-75'
                   }`}
-                  style={{
-                    WebkitMaskImage: `url(${documentIcon})`,
-                    maskImage: `url(${documentIcon})`,
-                    WebkitMaskRepeat: 'no-repeat',
-                    maskRepeat: 'no-repeat',
-                    WebkitMaskPosition: 'center',
-                    maskPosition: 'center',
-                    WebkitMaskSize: 'contain',
-                    maskSize: 'contain',
-                  }}
                 />
                 <span className="whitespace-nowrap text-[14px] leading-[20px]">
                   Financial Records
