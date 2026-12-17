@@ -448,10 +448,10 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
         </section>
       </div>
 
-      {/* 4. Bottom Content — Three Columns (equal height matched to Quick Actions) */}
+      {/* 4. Bottom Content — Three Columns (all matched to Quick Actions' exact intrinsic height) */}
       <div className="grid grid-cols-1 gap-[14px] lg:grid-cols-12 lg:items-stretch">
         {/* Recent Receipts */}
-        <section className="flex flex-col rounded-[8px] border border-[#e8e8e8] bg-white p-[12px] lg:col-span-4 lg:h-[230px]">
+        <section className="flex flex-col rounded-[8px] border border-[#e8e8e8] bg-white p-[12px] lg:col-span-4 lg:h-0 lg:min-h-full">
           <div className="mb-[16px] flex shrink-0 items-center justify-between gap-[10px]">
             <h2 className="font-heading-display text-[16px] font-semibold leading-[22px] tracking-[-0.01em] text-[#181818]">
               Recent Receipts
@@ -504,7 +504,7 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
         </section>
 
         {/* Upcoming Events */}
-        <section className="flex flex-col rounded-[8px] border border-[#e8e8e8] bg-white p-[12px] lg:col-span-5 lg:h-[230px]">
+        <section className="flex flex-col rounded-[8px] border border-[#e8e8e8] bg-white p-[12px] lg:col-span-5 lg:h-0 lg:min-h-full">
           <div className="mb-[16px] flex shrink-0 items-center justify-between gap-[10px]">
             <h2 className="font-heading-display text-[16px] font-semibold leading-[22px] tracking-[-0.01em] text-[#181818]">
               Upcoming Events
@@ -556,12 +556,12 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
         </section>
 
         {/* Quick Actions */}
-        <section className="flex flex-col rounded-[8px] border border-[#e8e8e8] bg-white p-[12px] lg:col-span-3 lg:h-[230px]">
+        <section className="flex flex-col rounded-[8px] border border-[#e8e8e8] bg-white p-[12px] lg:col-span-3">
           <h2 className="font-heading-display mb-[16px] shrink-0 text-[16px] font-semibold leading-[22px] tracking-[-0.01em] text-[#181818]">
             Quick Actions
           </h2>
 
-          <div className="grid flex-1 grid-cols-2 gap-[10px]">
+          <div className="grid grid-cols-2 gap-[10px]">
             <button
               type="button"
               onClick={() => navigateTo('receipts-summary')}
