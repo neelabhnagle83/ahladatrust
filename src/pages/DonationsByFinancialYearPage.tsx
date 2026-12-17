@@ -110,7 +110,9 @@ export function DonationsByFinancialYearPage() {
         label: 'Financial Year',
         minWidthClass: 'min-w-[150px]',
         render: (row) => (
-          <span className="font-medium">{row.financialYear}</span>
+          <span className="font-semibold text-[#181818]">
+            {row.financialYear}
+          </span>
         ),
         renderFooter: () => allYearsRow.financialYear,
       },
@@ -136,7 +138,9 @@ export function DonationsByFinancialYearPage() {
         align: 'right',
         minWidthClass: 'min-w-[140px]',
         render: (row) => (
-          <span className="font-medium">{formatInr(row.total)}</span>
+          <span className="font-semibold text-[#181818]">
+            {formatInr(row.total)}
+          </span>
         ),
         renderFooter: () => formatInr(allYearsRow.total),
       },
@@ -196,7 +200,9 @@ export function DonationsByFinancialYearPage() {
       minWidthClass: 'w-[240px] min-w-[240px]',
       stickyClass: 'sticky left-0',
       isStickyDivider: true,
-      render: (row) => <span className="font-medium">{row.label}</span>,
+      render: (row) => (
+        <span className="font-semibold text-[#181818]">{row.label}</span>
+      ),
       renderFooter: () => 'Total',
     },
     ...FINANCIAL_MONTHS.map((m) => ({
@@ -214,7 +220,9 @@ export function DonationsByFinancialYearPage() {
       align: 'right',
       minWidthClass: 'min-w-[125px]',
       render: (row) => (
-        <span className="font-medium">{formatInr(row.total)}</span>
+        <span className="font-semibold text-[#181818]">
+          {formatInr(row.total)}
+        </span>
       ),
       renderFooter: () => formatInr(grandTotal),
     },
@@ -490,7 +498,7 @@ export function DonationsByFinancialYearPage() {
 
             {/* Pagination Bar */}
             <div className="flex flex-wrap items-center justify-between gap-[12px] rounded-b-[8px] border-t border-[#e8e8e8] bg-white px-[20px] py-[14px]">
-              <p className="text-[14px] font-normal text-[#6d6d6d]">
+              <p className="text-[12px] font-normal text-[#6d6d6d]">
                 Showing{' '}
                 <span className="font-medium text-[#181818]">
                   {totalDonorRows === 0 ? 0 : donorStartIndex + 1} –{' '}
@@ -523,7 +531,7 @@ export function DonationsByFinancialYearPage() {
                         type="button"
                         onClick={() => setDonorPage(pageNum)}
                         aria-current={isActive ? 'page' : undefined}
-                        className={`flex size-[36px] cursor-pointer items-center justify-center rounded-[8px] text-[14px] font-medium transition-colors ${
+                        className={`flex size-[34px] cursor-pointer items-center justify-center rounded-[8px] text-[12px] font-medium transition-colors ${
                           isActive
                             ? 'bg-[#b23801] text-white'
                             : 'border border-[#e8e8e8] bg-white text-[#181818] hover:bg-[#fff9f2]'

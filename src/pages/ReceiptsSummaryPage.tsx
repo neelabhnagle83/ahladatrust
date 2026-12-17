@@ -81,7 +81,7 @@ function PaginationBar({
   const startIndex = (currentPage - 1) * pageSize;
   return (
     <div className="flex flex-wrap items-center justify-between gap-[12px] rounded-b-[8px] border-t border-[#e8e8e8] bg-white px-[20px] py-[14px]">
-      <p className="text-[14px] font-normal text-[#6d6d6d]">
+      <p className="text-[12px] font-normal text-[#6d6d6d]">
         Showing{' '}
         <span className="font-medium text-[#181818]">
           {totalItems === 0 ? 0 : startIndex + 1} –{' '}
@@ -110,7 +110,7 @@ function PaginationBar({
               type="button"
               onClick={() => onPageChange(pageNum)}
               aria-current={isActive ? 'page' : undefined}
-              className={`flex size-[36px] cursor-pointer items-center justify-center rounded-[8px] text-[14px] font-medium transition-colors ${
+              className={`flex size-[34px] cursor-pointer items-center justify-center rounded-[8px] text-[12px] font-medium transition-colors ${
                 isActive
                   ? 'bg-[#b23801] text-white'
                   : 'border border-[#e8e8e8] bg-white text-[#181818] hover:bg-[#fff9f2]'
@@ -198,14 +198,20 @@ export function ReceiptsSummaryPage() {
         key: 'role',
         label: 'Role',
         minWidthClass: 'min-w-[145px]',
-        render: (row) => row.role,
+        render: (row) => (
+          <span className="text-[12px] font-medium text-[#6d6d6d]">
+            {row.role}
+          </span>
+        ),
         renderFooter: () => 'Total',
       },
       {
         key: 'name',
         label: 'Name',
         minWidthClass: 'min-w-[170px]',
-        render: (row) => <span className="font-medium">{row.name}</span>,
+        render: (row) => (
+          <span className="font-semibold text-[#181818]">{row.name}</span>
+        ),
       },
       {
         key: 'bank',
@@ -229,7 +235,9 @@ export function ReceiptsSummaryPage() {
         align: 'right',
         minWidthClass: 'min-w-[160px]',
         render: (row) => (
-          <span className="font-medium">{formatInr(row.totalReceived)}</span>
+          <span className="font-semibold text-[#181818]">
+            {formatInr(row.totalReceived)}
+          </span>
         ),
         renderFooter: () => formatInr(personWise.totals.totalReceived),
       },
@@ -245,14 +253,18 @@ export function ReceiptsSummaryPage() {
         key: 'firstDate',
         label: 'First Date',
         minWidthClass: 'min-w-[120px]',
-        render: (row) => row.firstDate,
+        render: (row) => (
+          <span className="text-[12px] text-[#6d6d6d]">{row.firstDate}</span>
+        ),
         renderFooter: () => '',
       },
       {
         key: 'lastDate',
         label: 'Last Date',
         minWidthClass: 'min-w-[120px]',
-        render: (row) => row.lastDate,
+        render: (row) => (
+          <span className="text-[12px] text-[#6d6d6d]">{row.lastDate}</span>
+        ),
         renderFooter: () => '',
       },
     ],
@@ -266,7 +278,9 @@ export function ReceiptsSummaryPage() {
         key: 'role',
         label: 'Role',
         minWidthClass: 'min-w-[155px]',
-        render: (row) => <span className="font-medium">{row.role}</span>,
+        render: (row) => (
+          <span className="font-semibold text-[#181818]">{row.role}</span>
+        ),
         renderFooter: () => 'Total',
       },
       {
@@ -291,7 +305,9 @@ export function ReceiptsSummaryPage() {
         align: 'right',
         minWidthClass: 'min-w-[155px]',
         render: (row) => (
-          <span className="font-medium">{formatInr(row.totalReceived)}</span>
+          <span className="font-semibold text-[#181818]">
+            {formatInr(row.totalReceived)}
+          </span>
         ),
         renderFooter: () => formatInr(roleWise.total.totalReceived),
       },
@@ -307,7 +323,9 @@ export function ReceiptsSummaryPage() {
         label: 'Financial Year',
         minWidthClass: 'min-w-[150px]',
         render: (row) => (
-          <span className="font-medium">{row.financialYear}</span>
+          <span className="font-semibold text-[#181818]">
+            {row.financialYear}
+          </span>
         ),
         renderFooter: () => 'Total',
       },
@@ -333,7 +351,9 @@ export function ReceiptsSummaryPage() {
         align: 'right',
         minWidthClass: 'min-w-[150px]',
         render: (row) => (
-          <span className="font-medium">{formatInr(row.total)}</span>
+          <span className="font-semibold text-[#181818]">
+            {formatInr(row.total)}
+          </span>
         ),
         renderFooter: () => formatInr(fyWise.total.total),
       },
@@ -348,14 +368,20 @@ export function ReceiptsSummaryPage() {
         key: 'role',
         label: 'Role',
         minWidthClass: 'min-w-[145px]',
-        render: (row) => row.role,
+        render: (row) => (
+          <span className="text-[12px] font-medium text-[#6d6d6d]">
+            {row.role}
+          </span>
+        ),
         renderFooter: () => 'Total',
       },
       {
         key: 'name',
         label: 'Name',
         minWidthClass: 'min-w-[165px]',
-        render: (row) => <span className="font-medium">{row.name}</span>,
+        render: (row) => (
+          <span className="font-semibold text-[#181818]">{row.name}</span>
+        ),
       },
       {
         key: 'fy2023_24',
@@ -399,7 +425,9 @@ export function ReceiptsSummaryPage() {
         align: 'right',
         minWidthClass: 'min-w-[140px]',
         render: (row) => (
-          <span className="font-medium">{formatInr(row.total)}</span>
+          <span className="font-semibold text-[#181818]">
+            {formatInr(row.total)}
+          </span>
         ),
         renderFooter: () => formatInr(personFyWise.totals.total),
       },
@@ -465,19 +493,27 @@ export function ReceiptsSummaryPage() {
         key: 'dateStr',
         label: 'Date',
         minWidthClass: 'min-w-[120px]',
-        render: (row) => row.dateStr,
+        render: (row) => (
+          <span className="text-[12px] text-[#6d6d6d]">{row.dateStr}</span>
+        ),
       },
       {
         key: 'role',
         label: 'Role',
         minWidthClass: 'min-w-[140px]',
-        render: (row) => row.role,
+        render: (row) => (
+          <span className="text-[12px] font-medium text-[#6d6d6d]">
+            {row.role}
+          </span>
+        ),
       },
       {
         key: 'name',
         label: 'Name',
         minWidthClass: 'min-w-[160px]',
-        render: (row) => <span className="font-medium">{row.name}</span>,
+        render: (row) => (
+          <span className="font-semibold text-[#181818]">{row.name}</span>
+        ),
       },
       {
         key: 'refChequeNo',
@@ -492,7 +528,9 @@ export function ReceiptsSummaryPage() {
         align: 'right',
         minWidthClass: 'min-w-[135px]',
         render: (row) => (
-          <span className="font-medium">{formatInr(row.amount)}</span>
+          <span className="font-semibold text-[#181818]">
+            {formatInr(row.amount)}
+          </span>
         ),
         renderFooter: () => formatInr(filteredBankTotal),
       },
@@ -568,20 +606,28 @@ export function ReceiptsSummaryPage() {
         key: 'dateStr',
         label: 'Date',
         minWidthClass: 'min-w-[120px]',
-        render: (row) => row.dateStr,
+        render: (row) => (
+          <span className="text-[12px] text-[#6d6d6d]">{row.dateStr}</span>
+        ),
       },
       {
         key: 'role',
         label: 'Role',
         minWidthClass: 'min-w-[140px]',
-        render: (row) => row.role,
+        render: (row) => (
+          <span className="text-[12px] font-medium text-[#6d6d6d]">
+            {row.role}
+          </span>
+        ),
       },
       {
         key: 'name',
         label: 'Name (Received From)',
         minWidthClass: 'min-w-[180px]',
         allowWrap: true,
-        render: (row) => <span className="font-medium">{row.name}</span>,
+        render: (row) => (
+          <span className="font-semibold text-[#181818]">{row.name}</span>
+        ),
       },
       {
         key: 'subHead',
@@ -603,7 +649,9 @@ export function ReceiptsSummaryPage() {
         align: 'right',
         minWidthClass: 'min-w-[135px]',
         render: (row) => (
-          <span className="font-medium">{formatInr(row.amount)}</span>
+          <span className="font-semibold text-[#181818]">
+            {formatInr(row.amount)}
+          </span>
         ),
         renderFooter: () => formatInr(filteredCashTotal),
       },
@@ -643,7 +691,7 @@ export function ReceiptsSummaryPage() {
               <span className="text-[12px] font-medium leading-[16px] text-[#6d6d6d]">
                 {card.label}
               </span>
-              <span className="text-[22px] font-bold leading-[28px] tabular-nums text-[#181818]">
+              <span className="text-[24px] font-bold leading-[30px] tabular-nums text-[#181818]">
                 {card.value}
               </span>
               <div className="flex items-center gap-[4px] text-[12px] leading-[16px]">
@@ -946,7 +994,7 @@ export function ReceiptsSummaryPage() {
                       }}
                       placeholder="Search name, ref or cheque..."
                       aria-label="Search bank receipts"
-                      className="h-[40px] w-full rounded-[8px] border border-[#e8e8e8] bg-white pl-[36px] pr-[12px] text-[14px] font-normal text-[#181818] placeholder:text-[#6d6d6d] focus:border-[#b23801] focus:outline-none"
+                      className="h-[38px] w-full rounded-[8px] border border-[#e8e8e8] bg-white pl-[36px] pr-[12px] text-[12px] font-normal text-[#181818] placeholder:text-[#6d6d6d] focus:border-[#b23801] focus:outline-none"
                     />
                   </div>
 
@@ -1052,7 +1100,7 @@ export function ReceiptsSummaryPage() {
                       }}
                       placeholder="Search name, sub head..."
                       aria-label="Search cash receipts"
-                      className="h-[40px] w-full rounded-[8px] border border-[#e8e8e8] bg-white pl-[36px] pr-[12px] text-[14px] font-normal text-[#181818] placeholder:text-[#6d6d6d] focus:border-[#b23801] focus:outline-none"
+                      className="h-[38px] w-full rounded-[8px] border border-[#e8e8e8] bg-white pl-[36px] pr-[12px] text-[12px] font-normal text-[#181818] placeholder:text-[#6d6d6d] focus:border-[#b23801] focus:outline-none"
                     />
                   </div>
 

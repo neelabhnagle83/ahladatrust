@@ -78,7 +78,7 @@ function PaginationBar({
   const startIndex = (currentPage - 1) * pageSize;
   return (
     <div className="flex flex-wrap items-center justify-between gap-[12px] rounded-b-[8px] border-t border-[#e8e8e8] bg-white px-[20px] py-[14px]">
-      <p className="text-[14px] font-normal text-[#6d6d6d]">
+      <p className="text-[12px] font-normal text-[#6d6d6d]">
         Showing{' '}
         <span className="font-medium text-[#181818]">
           {totalItems === 0 ? 0 : startIndex + 1} –{' '}
@@ -107,7 +107,7 @@ function PaginationBar({
               type="button"
               onClick={() => onPageChange(pageNum)}
               aria-current={isActive ? 'page' : undefined}
-              className={`flex size-[36px] cursor-pointer items-center justify-center rounded-[8px] text-[14px] font-medium transition-colors ${
+              className={`flex size-[34px] cursor-pointer items-center justify-center rounded-[8px] text-[12px] font-medium transition-colors ${
                 isActive
                   ? 'bg-[#b23801] text-white'
                   : 'border border-[#e8e8e8] bg-white text-[#181818] hover:bg-[#fff9f2]'
@@ -199,7 +199,9 @@ export function DonorsSummaryPage() {
         label: 'Financial Year',
         minWidthClass: 'min-w-[160px]',
         render: (row) => (
-          <span className="font-medium">{row.financialYear}</span>
+          <span className="font-semibold text-[#181818]">
+            {row.financialYear}
+          </span>
         ),
         renderFooter: () => yearWise.allYears.financialYear,
       },
@@ -225,7 +227,9 @@ export function DonorsSummaryPage() {
         align: 'right',
         minWidthClass: 'min-w-[150px]',
         render: (row) => (
-          <span className="font-medium">{formatInr(row.total)}</span>
+          <span className="font-semibold text-[#181818]">
+            {formatInr(row.total)}
+          </span>
         ),
         renderFooter: () => formatInr(yearWise.allYears.total),
       },
@@ -272,7 +276,9 @@ export function DonorsSummaryPage() {
         minWidthClass: 'w-[270px] min-w-[270px]',
         stickyClass: 'sticky left-0',
         isStickyDivider: true,
-        render: (row) => <span className="font-medium">{row.purpose}</span>,
+        render: (row) => (
+          <span className="font-semibold text-[#181818]">{row.purpose}</span>
+        ),
         renderFooter: () => 'Total',
       },
       {
@@ -317,7 +323,9 @@ export function DonorsSummaryPage() {
         align: 'right',
         minWidthClass: 'min-w-[140px]',
         render: (row) => (
-          <span className="font-medium">{formatInr(row.allYears)}</span>
+          <span className="font-semibold text-[#181818]">
+            {formatInr(row.allYears)}
+          </span>
         ),
         renderFooter: () => formatInr(purposeWise.totals.allYears),
       },
@@ -358,7 +366,7 @@ export function DonorsSummaryPage() {
         label: 'Month',
         minWidthClass: 'min-w-[180px]',
         render: (row) => (
-          <span className="font-medium">{row.monthLabel}</span>
+          <span className="font-semibold text-[#181818]">{row.monthLabel}</span>
         ),
         renderFooter: () => 'Total',
       },
@@ -384,7 +392,9 @@ export function DonorsSummaryPage() {
         align: 'right',
         minWidthClass: 'min-w-[150px]',
         render: (row) => (
-          <span className="font-medium">{formatInr(row.total)}</span>
+          <span className="font-semibold text-[#181818]">
+            {formatInr(row.total)}
+          </span>
         ),
         renderFooter: () => formatInr(monthWise.totals.total),
       },
@@ -474,7 +484,9 @@ export function DonorsSummaryPage() {
         minWidthClass: 'w-[275px] min-w-[275px]',
         stickyClass: 'sticky left-0',
         isStickyDivider: true,
-        render: (row) => <span className="font-medium">{row.donor}</span>,
+        render: (row) => (
+          <span className="font-semibold text-[#181818]">{row.donor}</span>
+        ),
         renderFooter: () => 'Total',
       },
       {
@@ -487,7 +499,11 @@ export function DonorsSummaryPage() {
         key: 'mode',
         label: 'Bank / Cash',
         minWidthClass: 'min-w-[115px]',
-        render: (row) => row.mode,
+        render: (row) => (
+          <span className="text-[12px] font-medium text-[#6d6d6d]">
+            {row.mode}
+          </span>
+        ),
       },
       {
         key: 'fy2023_24',
@@ -531,7 +547,9 @@ export function DonorsSummaryPage() {
         align: 'right',
         minWidthClass: 'min-w-[130px]',
         render: (row) => (
-          <span className="font-medium">{formatInr(row.total)}</span>
+          <span className="font-semibold text-[#181818]">
+            {formatInr(row.total)}
+          </span>
         ),
         renderFooter: () => formatInr(donorWiseTotals.total),
       },
@@ -547,13 +565,17 @@ export function DonorsSummaryPage() {
         key: 'firstDate',
         label: 'First Date',
         minWidthClass: 'min-w-[125px]',
-        render: (row) => row.firstDate,
+        render: (row) => (
+          <span className="text-[12px] text-[#6d6d6d]">{row.firstDate}</span>
+        ),
       },
       {
         key: 'lastDate',
         label: 'Last Date',
         minWidthClass: 'min-w-[125px]',
-        render: (row) => row.lastDate,
+        render: (row) => (
+          <span className="text-[12px] text-[#6d6d6d]">{row.lastDate}</span>
+        ),
       },
     ],
     [donorWiseTotals]
@@ -588,7 +610,7 @@ export function DonorsSummaryPage() {
               <span className="text-[12px] font-medium leading-[16px] text-[#6d6d6d]">
                 {card.label}
               </span>
-              <span className="text-[22px] font-bold leading-[28px] tabular-nums text-[#181818]">
+              <span className="text-[24px] font-bold leading-[30px] tabular-nums text-[#181818]">
                 {card.value}
               </span>
               <div className="flex items-center gap-[4px] text-[12px] leading-[16px]">
@@ -915,7 +937,7 @@ export function DonorsSummaryPage() {
                       }}
                       placeholder="Search donor or purpose..."
                       aria-label="Search donor or purpose"
-                      className="h-[40px] w-full rounded-[8px] border border-[#e8e8e8] bg-white pl-[36px] pr-[12px] text-[14px] font-normal text-[#181818] placeholder:text-[#6d6d6d] focus:border-[#b23801] focus:outline-none"
+                      className="h-[38px] w-full rounded-[8px] border border-[#e8e8e8] bg-white pl-[36px] pr-[12px] text-[12px] font-normal text-[#181818] placeholder:text-[#6d6d6d] focus:border-[#b23801] focus:outline-none"
                     />
                   </div>
 

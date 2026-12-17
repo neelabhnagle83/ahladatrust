@@ -30,7 +30,7 @@ const DropdownMenuItem = React.forwardRef<
   <DropdownMenuPrimitive.Item
     ref={ref}
     className={cn(
-      'flex w-full cursor-pointer select-none items-center gap-[10px] rounded-[6px] px-[12px] py-[9px] text-left text-[14px] font-medium leading-[20px] text-[#181818] outline-none transition-colors data-[highlighted]:bg-[#fff9f2] data-[highlighted]:text-[#b23801]',
+      'flex w-full cursor-pointer select-none items-center gap-[10px] rounded-[6px] px-[12px] py-[9px] text-left text-[12px] font-medium leading-[18px] text-[#181818] outline-none transition-colors data-[highlighted]:bg-[#fff9f2] data-[highlighted]:text-[#b23801]',
       className
     )}
     {...props}

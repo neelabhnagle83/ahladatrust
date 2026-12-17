@@ -76,7 +76,7 @@ function PaginationBar({
   const startIndex = (currentPage - 1) * pageSize;
   return (
     <div className="flex flex-wrap items-center justify-between gap-[12px] rounded-b-[8px] border-t border-[#e8e8e8] bg-white px-[20px] py-[14px]">
-      <p className="text-[14px] font-normal text-[#6d6d6d]">
+      <p className="text-[12px] font-normal text-[#6d6d6d]">
         Showing{' '}
         <span className="font-medium text-[#181818]">
           {totalItems === 0 ? 0 : startIndex + 1} –{' '}
@@ -105,7 +105,7 @@ function PaginationBar({
               type="button"
               onClick={() => onPageChange(pageNum)}
               aria-current={isActive ? 'page' : undefined}
-              className={`flex size-[36px] cursor-pointer items-center justify-center rounded-[8px] text-[14px] font-medium transition-colors ${
+              className={`flex size-[34px] cursor-pointer items-center justify-center rounded-[8px] text-[12px] font-medium transition-colors ${
                 isActive
                   ? 'bg-[#b23801] text-white'
                   : 'border border-[#e8e8e8] bg-white text-[#181818] hover:bg-[#fff9f2]'
@@ -211,7 +211,9 @@ function LedgerTabSection({
         key: 'dateStr',
         label: 'Date',
         minWidthClass: 'min-w-[120px]',
-        render: (row) => row.dateStr,
+        render: (row) => (
+          <span className="text-[12px] text-[#6d6d6d]">{row.dateStr}</span>
+        ),
       },
       {
         key: 'agencyOrName',
@@ -219,7 +221,9 @@ function LedgerTabSection({
         minWidthClass: 'min-w-[180px]',
         allowWrap: true,
         render: (row) => (
-          <span className="font-medium">{row.agencyOrName}</span>
+          <span className="font-semibold text-[#181818]">
+            {row.agencyOrName}
+          </span>
         ),
       },
       {
@@ -235,7 +239,9 @@ function LedgerTabSection({
         align: 'right',
         minWidthClass: 'min-w-[130px]',
         render: (row) => (
-          <span className="font-medium">{formatInr(row.amount)}</span>
+          <span className="font-semibold text-[#181818]">
+            {formatInr(row.amount)}
+          </span>
         ),
         renderFooter: () => formatInr(filteredTotal),
       },
@@ -268,7 +274,7 @@ function LedgerTabSection({
               }}
               placeholder={searchPlaceholder}
               aria-label={searchPlaceholder}
-              className="h-[40px] w-full rounded-[8px] border border-[#e8e8e8] bg-white pl-[36px] pr-[12px] text-[14px] font-normal text-[#181818] placeholder:text-[#6d6d6d] focus:border-[#b23801] focus:outline-none"
+              className="h-[38px] w-full rounded-[8px] border border-[#e8e8e8] bg-white pl-[36px] pr-[12px] text-[12px] font-normal text-[#181818] placeholder:text-[#6d6d6d] focus:border-[#b23801] focus:outline-none"
             />
           </div>
 
@@ -399,7 +405,9 @@ export function BankTransactionSummaryPage() {
         label: 'Head of Account',
         minWidthClass: 'min-w-[190px]',
         render: (row) => (
-          <span className="font-medium">{row.headOfAccount}</span>
+          <span className="font-semibold text-[#181818]">
+            {row.headOfAccount}
+          </span>
         ),
         renderFooter: () => 'Total',
       },
@@ -432,14 +440,18 @@ export function BankTransactionSummaryPage() {
         key: 'firstDate',
         label: 'First Date',
         minWidthClass: 'min-w-[125px]',
-        render: (row) => row.firstDate,
+        render: (row) => (
+          <span className="text-[12px] text-[#6d6d6d]">{row.firstDate}</span>
+        ),
         renderFooter: () => '—',
       },
       {
         key: 'lastDate',
         label: 'Last Date',
         minWidthClass: 'min-w-[125px]',
-        render: (row) => row.lastDate,
+        render: (row) => (
+          <span className="text-[12px] text-[#6d6d6d]">{row.lastDate}</span>
+        ),
         renderFooter: () => '—',
       },
     ],
@@ -453,7 +465,9 @@ export function BankTransactionSummaryPage() {
         key: 'name',
         label: 'Name',
         minWidthClass: 'min-w-[190px]',
-        render: (row) => <span className="font-medium">{row.name}</span>,
+        render: (row) => (
+          <span className="font-semibold text-[#181818]">{row.name}</span>
+        ),
         renderFooter: () => 'Total',
       },
       {
@@ -478,7 +492,9 @@ export function BankTransactionSummaryPage() {
         align: 'right',
         minWidthClass: 'min-w-[240px]',
         render: (row) => (
-          <span className="font-medium">{formatInr(row.balanceAdvance)}</span>
+          <span className="font-semibold text-[#181818]">
+            {formatInr(row.balanceAdvance)}
+          </span>
         ),
         renderFooter: () => formatInr(personAdvance.totals.balanceAdvance),
       },
@@ -560,7 +576,9 @@ export function BankTransactionSummaryPage() {
         key: 'dateStr',
         label: 'Date',
         minWidthClass: 'min-w-[120px]',
-        render: (row) => row.dateStr,
+        render: (row) => (
+          <span className="text-[12px] text-[#6d6d6d]">{row.dateStr}</span>
+        ),
       },
       {
         key: 'bankDescription',
@@ -568,7 +586,9 @@ export function BankTransactionSummaryPage() {
         minWidthClass: 'min-w-[260px]',
         allowWrap: true,
         render: (row) => (
-          <span className="font-medium">{row.bankDescription}</span>
+          <span className="font-semibold text-[#181818]">
+            {row.bankDescription}
+          </span>
         ),
       },
       {
@@ -600,7 +620,9 @@ export function BankTransactionSummaryPage() {
         align: 'right',
         minWidthClass: 'min-w-[120px]',
         render: (row) => (
-          <span className="font-medium">{formatInr(row.net)}</span>
+          <span className="font-semibold text-[#181818]">
+            {formatInr(row.net)}
+          </span>
         ),
         renderFooter: () => formatInr(filteredPenaltyTotals.net),
       },
@@ -616,7 +638,9 @@ export function BankTransactionSummaryPage() {
         label: 'Financial Year (April–March)',
         minWidthClass: 'min-w-[210px]',
         render: (row) => (
-          <span className="font-medium">{row.financialYear}</span>
+          <span className="font-semibold text-[#181818]">
+            {row.financialYear}
+          </span>
         ),
         renderFooter: () => 'Total',
       },
@@ -650,7 +674,9 @@ export function BankTransactionSummaryPage() {
         align: 'right',
         minWidthClass: 'min-w-[130px]',
         render: (row) => (
-          <span className="font-medium">{formatInr(row.net)}</span>
+          <span className="font-semibold text-[#181818]">
+            {formatInr(row.net)}
+          </span>
         ),
         renderFooter: () => formatInr(penaltyFy.totals.net),
       },
@@ -894,7 +920,7 @@ export function BankTransactionSummaryPage() {
                       }}
                       placeholder="Search description or sub head..."
                       aria-label="Search penalty charges"
-                      className="h-[40px] w-full rounded-[8px] border border-[#e8e8e8] bg-white pl-[36px] pr-[12px] text-[14px] font-normal text-[#181818] placeholder:text-[#6d6d6d] focus:border-[#b23801] focus:outline-none"
+                      className="h-[38px] w-full rounded-[8px] border border-[#e8e8e8] bg-white pl-[36px] pr-[12px] text-[12px] font-normal text-[#181818] placeholder:text-[#6d6d6d] focus:border-[#b23801] focus:outline-none"
                     />
                   </div>
 

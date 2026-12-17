@@ -68,7 +68,9 @@ export function ContributionPlanningPage() {
         key: 'period',
         label: 'Period',
         minWidthClass: 'min-w-[230px]',
-        render: (row) => <span className="font-medium">{row.period}</span>,
+        render: (row) => (
+          <span className="font-semibold text-[#181818]">{row.period}</span>
+        ),
         renderFooter: () => 'Total',
       },
       {
@@ -107,7 +109,9 @@ export function ContributionPlanningPage() {
         align: 'right',
         minWidthClass: 'min-w-[130px]',
         render: (row) => (
-          <span className="font-medium">{formatInr(row.total)}</span>
+          <span className="font-semibold text-[#181818]">
+            {formatInr(row.total)}
+          </span>
         ),
         renderFooter: () => formatInr(sumBy(visibleBudgets, (r) => r.total)),
       },
@@ -121,7 +125,11 @@ export function ContributionPlanningPage() {
         key: 'role',
         label: 'Role',
         minWidthClass: 'min-w-[170px]',
-        render: (row) => row.role,
+        render: (row) => (
+          <span className="text-[12px] font-medium text-[#6d6d6d]">
+            {row.role}
+          </span>
+        ),
         renderFooter: () => 'Total',
       },
       {
@@ -129,7 +137,9 @@ export function ContributionPlanningPage() {
         label: 'Name (as it appears in the bank statement)',
         minWidthClass: 'min-w-[310px]',
         render: (row) => (
-          <span className="font-medium">{row.bankStatementName}</span>
+          <span className="font-semibold text-[#181818]">
+            {row.bankStatementName}
+          </span>
         ),
       },
       {
@@ -163,14 +173,20 @@ export function ContributionPlanningPage() {
         key: 'role',
         label: 'Role',
         minWidthClass: 'min-w-[160px]',
-        render: (row) => row.role,
+        render: (row) => (
+          <span className="text-[12px] font-medium text-[#6d6d6d]">
+            {row.role}
+          </span>
+        ),
         renderFooter: () => 'Total',
       },
       {
         key: 'name',
         label: 'Name',
         minWidthClass: 'min-w-[210px]',
-        render: (row) => <span className="font-medium">{row.name}</span>,
+        render: (row) => (
+          <span className="font-semibold text-[#181818]">{row.name}</span>
+        ),
       },
       {
         key: 'bank',
@@ -194,7 +210,9 @@ export function ContributionPlanningPage() {
         align: 'right',
         minWidthClass: 'min-w-[140px]',
         render: (row) => (
-          <span className="font-medium">{formatInr(row.total)}</span>
+          <span className="font-semibold text-[#181818]">
+            {formatInr(row.total)}
+          </span>
         ),
         renderFooter: () => formatInr(sumBy(receiptRows, (r) => r.total)),
       },
@@ -214,7 +232,11 @@ export function ContributionPlanningPage() {
         label: 'Role',
         minWidthClass: 'w-[175px] min-w-[175px]',
         stickyClass: 'sticky left-0',
-        render: (row) => row.role,
+        render: (row) => (
+          <span className="text-[12px] font-medium text-[#6d6d6d]">
+            {row.role}
+          </span>
+        ),
         renderFooter: () => 'Total',
       },
       {
@@ -223,7 +245,9 @@ export function ContributionPlanningPage() {
         minWidthClass: 'w-[195px] min-w-[195px]',
         stickyClass: 'sticky left-[175px]',
         isStickyDivider: true,
-        render: (row) => <span className="font-medium">{row.name}</span>,
+        render: (row) => (
+          <span className="font-semibold text-[#181818]">{row.name}</span>
+        ),
       },
       {
         key: 'share',
@@ -270,7 +294,7 @@ export function ContributionPlanningPage() {
         align: 'right',
         minWidthClass: 'min-w-[220px]',
         render: (row) => (
-          <span className="font-medium">
+          <span className="font-semibold text-[#181818]">
             {formatInr(row.totalToBeContributed)}
           </span>
         ),
@@ -314,7 +338,7 @@ export function ContributionPlanningPage() {
         align: 'right',
         minWidthClass: 'min-w-[250px]',
         render: (row) => (
-          <span className="font-medium">
+          <span className="font-semibold text-[#181818]">
             {formatInr(row.finalBalanceCarriedForward)}
           </span>
         ),
@@ -333,14 +357,20 @@ export function ContributionPlanningPage() {
         key: 'role',
         label: 'Role',
         minWidthClass: 'min-w-[155px]',
-        render: (row) => row.role,
+        render: (row) => (
+          <span className="text-[12px] font-medium text-[#6d6d6d]">
+            {row.role}
+          </span>
+        ),
         renderFooter: () => 'Total',
       },
       {
         key: 'name',
         label: 'Name',
         minWidthClass: 'min-w-[190px]',
-        render: (row) => <span className="font-medium">{row.name}</span>,
+        render: (row) => (
+          <span className="font-semibold text-[#181818]">{row.name}</span>
+        ),
       },
       {
         key: 'shareOfBudgets',
@@ -377,7 +407,7 @@ export function ContributionPlanningPage() {
         align: 'right',
         minWidthClass: 'min-w-[205px]',
         render: (row) => (
-          <span className="font-medium">
+          <span className="font-semibold text-[#181818]">
             {formatInr(row.balanceToBeContributed)}
           </span>
         ),
@@ -397,7 +427,7 @@ export function ContributionPlanningPage() {
         <h1 className="font-heading-display text-[22px] font-bold leading-[28px] tracking-[-0.015em] text-[#181818] sm:text-[24px] sm:leading-[30px]">
           Founders &amp; Managing Trustees: Contribution Planning
         </h1>
-        <p className="text-[14px] font-normal leading-[20px] text-[#6d6d6d]">
+        <p className="text-[12px] font-medium leading-[18px] text-[#6d6d6d]">
           As on 21 November 2026
         </p>
       </div>
@@ -489,7 +519,7 @@ export function ContributionPlanningPage() {
                   value={contributionPlanPeriodId}
                   options={CONTRIBUTION_PLAN_PERIODS}
                   onChange={setContributionPlanPeriodId}
-                  className="w-full sm:w-[410px]"
+                  className="w-full sm:w-[440px]"
                 />
                 <ExportMenuButton
                   onExportExcel={() =>
