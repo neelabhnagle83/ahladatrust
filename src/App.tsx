@@ -8,6 +8,7 @@ import {
 import { BankTransactionSummaryPage } from './pages/BankTransactionSummaryPage';
 import { CalendarPage } from './pages/CalendarPage';
 import { ContributionPlanningPage } from './pages/ContributionPlanningPage';
+import { DashboardPage } from './pages/DashboardPage';
 import { DonationsByFinancialYearPage } from './pages/DonationsByFinancialYearPage';
 import { DonorsSummaryPage } from './pages/DonorsSummaryPage';
 import { PlaceholderPage } from './pages/PlaceholderPage';
@@ -55,6 +56,10 @@ export function App() {
   };
 
   const renderContent = () => {
+    if (activeSection === 'dashboard') {
+      return <DashboardPage onNavigate={handleSelectSection} />;
+    }
+
     if (activeSection === 'contribution-planning') {
       return <ContributionPlanningPage />;
     }
