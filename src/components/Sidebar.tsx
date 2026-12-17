@@ -66,13 +66,21 @@ export function Sidebar({
             : 'font-normal text-[#6d6d6d] hover:bg-[#fff9f2] hover:text-[#181818]'
         }`}
       >
-        <img
-          src={item.icon}
-          alt=""
+        <span
           aria-hidden="true"
-          className={`size-[17.143px] shrink-0 ${
-            isActive ? 'brightness-75 sepia saturate-200' : ''
+          className={`size-[17.143px] shrink-0 transition-colors ${
+            isActive ? 'bg-[#b23801]' : 'bg-[#6d6d6d]'
           }`}
+          style={{
+            WebkitMaskImage: `url(${item.icon})`,
+            maskImage: `url(${item.icon})`,
+            WebkitMaskRepeat: 'no-repeat',
+            maskRepeat: 'no-repeat',
+            WebkitMaskPosition: 'center',
+            maskPosition: 'center',
+            WebkitMaskSize: 'contain',
+            maskSize: 'contain',
+          }}
         />
         <span className="whitespace-nowrap text-[14px] leading-[20px]">
           {item.label}
@@ -149,13 +157,21 @@ export function Sidebar({
               }`}
             >
               <span className="flex items-center gap-[10px]">
-                <img
-                  src={documentIcon}
-                  alt=""
+                <span
                   aria-hidden="true"
-                  className={`size-[17.143px] shrink-0 ${
-                    isFinancialRecordsActive ? '' : 'grayscale opacity-75'
+                  className={`size-[17.143px] shrink-0 transition-colors ${
+                    isFinancialRecordsActive ? 'bg-[#b23801]' : 'bg-[#6d6d6d]'
                   }`}
+                  style={{
+                    WebkitMaskImage: `url(${documentIcon})`,
+                    maskImage: `url(${documentIcon})`,
+                    WebkitMaskRepeat: 'no-repeat',
+                    maskRepeat: 'no-repeat',
+                    WebkitMaskPosition: 'center',
+                    maskPosition: 'center',
+                    WebkitMaskSize: 'contain',
+                    maskSize: 'contain',
+                  }}
                 />
                 <span className="whitespace-nowrap text-[14px] leading-[20px]">
                   Financial Records
