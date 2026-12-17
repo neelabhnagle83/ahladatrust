@@ -716,7 +716,7 @@ export function BankTransactionSummaryPage() {
           >
             <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
               <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <h2 className="text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+                <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
                   Head-wise Summary
                 </h2>
                 <ExportMenuButton
@@ -755,7 +755,7 @@ export function BankTransactionSummaryPage() {
           >
             <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
               <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <h2 className="text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+                <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
                   Person-wise Advance Position
                 </h2>
                 <ExportMenuButton
@@ -963,7 +963,7 @@ export function BankTransactionSummaryPage() {
 
             <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
               <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <h2 className="text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+                <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
                   Penalty Charges – Financial Year-wise
                 </h2>
                 <ExportMenuButton

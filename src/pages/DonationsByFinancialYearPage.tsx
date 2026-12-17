@@ -260,7 +260,7 @@ export function DonationsByFinancialYearPage() {
         <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
           <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
             <div className="flex flex-col gap-[2px]">
-              <h2 className="text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+              <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
                 Financial Year Summary
               </h2>
               <p className="text-[12px] font-normal leading-[18px] text-[#6d6d6d]">
@@ -325,7 +325,7 @@ export function DonationsByFinancialYearPage() {
       <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
         <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
           <div className="flex flex-col gap-[2px]">
-            <h2 className="text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+            <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
               Monthly Donations
             </h2>
             <p className="text-[12px] font-normal leading-[18px] text-[#6d6d6d]">

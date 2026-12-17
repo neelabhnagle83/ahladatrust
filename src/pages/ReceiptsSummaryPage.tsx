@@ -688,7 +688,7 @@ export function ReceiptsSummaryPage() {
           >
             <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
               <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <h2 className="text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+                <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
                   Person-wise Receipts
                 </h2>
                 <ExportMenuButton
@@ -721,7 +721,7 @@ export function ReceiptsSummaryPage() {
 
             <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
               <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <h2 className="text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+                <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
                   Bank &amp; Cash Receipts by Person
                 </h2>
                 <ExportMenuButton
@@ -758,7 +758,7 @@ export function ReceiptsSummaryPage() {
           >
             <section className="rounded-[8px] border border-[#e8e8e8] bg-white lg:col-span-7">
               <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <h2 className="text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+                <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
                   Role-wise Total
                 </h2>
                 <ExportMenuButton
@@ -783,7 +783,7 @@ export function ReceiptsSummaryPage() {
 
             <section className="rounded-[8px] border border-[#e8e8e8] bg-white lg:col-span-5">
               <div className="flex items-center justify-between border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <h2 className="text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+                <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
                   Distribution by Role
                 </h2>
               </div>
@@ -807,7 +807,7 @@ export function ReceiptsSummaryPage() {
           >
             <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
               <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <h2 className="text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+                <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
                   Financial Year-wise Receipts
                 </h2>
                 <ExportMenuButton
@@ -832,7 +832,7 @@ export function ReceiptsSummaryPage() {
 
             <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
               <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <h2 className="text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+                <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
                   Bank &amp; Cash Receipts by Financial Year
                 </h2>
                 <ExportMenuButton
@@ -861,7 +861,7 @@ export function ReceiptsSummaryPage() {
           >
             <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
               <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <h2 className="text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+                <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
                   Financial Year-wise Person-wise
                 </h2>
                 <ExportMenuButton
@@ -894,7 +894,7 @@ export function ReceiptsSummaryPage() {
 
             <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
               <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <h2 className="text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+                <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
                   Person-wise Contributions Across Financial Years
                 </h2>
                 <ExportMenuButton
