@@ -112,11 +112,10 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
       {/* 2. Five Compact KPI Cards */}
       <div className="grid grid-cols-1 gap-[12px] sm:grid-cols-2 lg:grid-cols-5">
         {/* Card 1: Total Donations */}
-        <div className="flex h-full items-center gap-[10px] rounded-[8px] border border-[#e8e8e8] bg-white p-[10px]">
-          <Users
-            className="size-[20px] shrink-0 text-[#b23801]"
-            aria-hidden="true"
-          />
+        <div className="flex h-full items-start gap-[16px] rounded-[8px] border border-[#e8e8e8] bg-white px-[12px] py-[10px]">
+          <div className="flex h-[44px] shrink-0 items-center">
+            <Users className="size-[20px] text-[#b23801]" aria-hidden="true" />
+          </div>
           <div className="flex min-w-0 flex-col gap-[8px]">
             <span className="text-[12px] font-medium leading-[14px] text-[#5b5b5b]">
               Total Donations
@@ -135,11 +134,10 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
         </div>
 
         {/* Card 2: Total Expenses */}
-        <div className="flex h-full items-center gap-[10px] rounded-[8px] border border-[#e8e8e8] bg-white p-[10px]">
-          <Coins
-            className="size-[20px] shrink-0 text-[#b23801]"
-            aria-hidden="true"
-          />
+        <div className="flex h-full items-start gap-[16px] rounded-[8px] border border-[#e8e8e8] bg-white px-[12px] py-[10px]">
+          <div className="flex h-[44px] shrink-0 items-center">
+            <Coins className="size-[20px] text-[#b23801]" aria-hidden="true" />
+          </div>
           <div className="flex min-w-0 flex-col gap-[8px]">
             <span className="text-[12px] font-medium leading-[14px] text-[#5b5b5b]">
               Total Expenses
@@ -158,11 +156,13 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
         </div>
 
         {/* Card 3: Bank Balance */}
-        <div className="flex h-full items-center gap-[10px] rounded-[8px] border border-[#e8e8e8] bg-white p-[10px]">
-          <Landmark
-            className="size-[20px] shrink-0 text-[#b23801]"
-            aria-hidden="true"
-          />
+        <div className="flex h-full items-start gap-[16px] rounded-[8px] border border-[#e8e8e8] bg-white px-[12px] py-[10px]">
+          <div className="flex h-[44px] shrink-0 items-center">
+            <Landmark
+              className="size-[20px] text-[#b23801]"
+              aria-hidden="true"
+            />
+          </div>
           <div className="flex min-w-0 flex-col gap-[8px]">
             <span className="text-[12px] font-medium leading-[14px] text-[#5b5b5b]">
               Bank Balance
@@ -174,11 +174,10 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
         </div>
 
         {/* Card 4: Cash Balance */}
-        <div className="flex h-full items-center gap-[10px] rounded-[8px] border border-[#e8e8e8] bg-white p-[10px]">
-          <Wallet
-            className="size-[20px] shrink-0 text-[#b23801]"
-            aria-hidden="true"
-          />
+        <div className="flex h-full items-start gap-[16px] rounded-[8px] border border-[#e8e8e8] bg-white px-[12px] py-[10px]">
+          <div className="flex h-[44px] shrink-0 items-center">
+            <Wallet className="size-[20px] text-[#b23801]" aria-hidden="true" />
+          </div>
           <div className="flex min-w-0 flex-col gap-[8px]">
             <span className="text-[12px] font-medium leading-[14px] text-[#5b5b5b]">
               Cash Balance
@@ -190,11 +189,13 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
         </div>
 
         {/* Card 5: Total Events */}
-        <div className="flex h-full items-center gap-[10px] rounded-[8px] border border-[#e8e8e8] bg-white p-[10px]">
-          <Calendar
-            className="size-[20px] shrink-0 text-[#b23801]"
-            aria-hidden="true"
-          />
+        <div className="flex h-full items-start gap-[16px] rounded-[8px] border border-[#e8e8e8] bg-white px-[12px] py-[10px]">
+          <div className="flex h-[44px] shrink-0 items-center">
+            <Calendar
+              className="size-[20px] text-[#b23801]"
+              aria-hidden="true"
+            />
+          </div>
           <div className="flex min-w-0 flex-col gap-[8px]">
             <span className="text-[12px] font-medium leading-[14px] text-[#5b5b5b]">
               Total Events
