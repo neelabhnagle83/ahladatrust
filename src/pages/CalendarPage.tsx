@@ -376,14 +376,14 @@ export function CalendarPage() {
                           {event ? (
                             <span
                               title={event.description}
-                              className={`inline-flex max-w-full items-center justify-center truncate rounded-[999px] px-[10px] py-[4px] text-[12px] font-semibold leading-[16px] ${getBadgeVariantClasses(
+                              className={`inline-flex max-w-full items-center justify-center truncate rounded-[999px] px-[8px] py-[3px] text-[10px] font-semibold leading-[14px] ${getBadgeVariantClasses(
                                 event.variant
                               )}`}
                             >
                               {event.badgeLabel}
                             </span>
                           ) : (
-                            <span className="inline-flex items-center justify-center rounded-[999px] bg-[#f4f3f1] px-[12px] py-[4px] text-[12px] font-medium leading-[16px] text-[#3b332f]">
+                            <span className="inline-flex items-center justify-center rounded-[999px] bg-[#f4f3f1] px-[10px] py-[3px] text-[10px] font-medium leading-[14px] text-[#3b332f]">
                               2 Meals
                             </span>
                           )}
@@ -431,14 +431,14 @@ export function CalendarPage() {
                         <div className="mt-[12px] flex w-full justify-center">
                           {event ? (
                             <span
-                              className={`inline-flex max-w-full items-center justify-center truncate rounded-[999px] px-[10px] py-[4px] text-[12px] font-semibold leading-[16px] ${getBadgeVariantClasses(
+                              className={`inline-flex max-w-full items-center justify-center truncate rounded-[999px] px-[8px] py-[3px] text-[10px] font-semibold leading-[14px] ${getBadgeVariantClasses(
                                 event.variant
                               )}`}
                             >
                               {event.badgeLabel}
                             </span>
                           ) : (
-                            <span className="inline-flex items-center justify-center rounded-[999px] bg-[#f4f3f1] px-[12px] py-[4px] text-[12px] font-medium leading-[16px] text-[#3b332f]">
+                            <span className="inline-flex items-center justify-center rounded-[999px] bg-[#f4f3f1] px-[10px] py-[3px] text-[10px] font-medium leading-[14px] text-[#3b332f]">
                               2 Meals
                             </span>
                           )}
@@ -486,17 +486,17 @@ export function CalendarPage() {
                   className="flex w-full cursor-pointer items-center gap-[12px] rounded-[8px] border border-[#e8e8e8] bg-white p-[12px] text-left transition-colors hover:bg-[#fffbfa]"
                 >
                   <div className="flex size-[44px] shrink-0 flex-col items-center justify-center rounded-[8px] bg-[#f4f3f1]">
-                    <span className="text-[14px] font-bold leading-[18px] tabular-nums text-[#181818]">
+                    <span className="text-[14px] font-bold leading-[16px] tabular-nums text-[#181818]">
                       {dayStr}
                     </span>
-                    <span className="text-[12px] font-medium leading-[14px] text-[#6d6d6d]">
+                    <span className="text-[10px] font-medium leading-[12px] text-[#6d6d6d]">
                       {monthStr}
                     </span>
                   </div>
 
                   <div className="flex min-w-0 flex-1 flex-col gap-[4px]">
                     <span
-                      className={`inline-flex w-fit items-center rounded-[999px] px-[10px] py-[2px] text-[12px] font-semibold leading-[16px] ${getBadgeVariantClasses(
+                      className={`inline-flex w-fit items-center rounded-[999px] px-[8px] py-[2px] text-[10px] font-semibold leading-[14px] ${getBadgeVariantClasses(
                         evt.variant
                       )}`}
                     >
