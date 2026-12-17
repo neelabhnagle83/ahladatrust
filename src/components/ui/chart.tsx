@@ -128,17 +128,17 @@ const ChartTooltipContent = React.forwardRef<
       <div
         ref={ref}
         className={cn(
-          'min-w-[175px] rounded-[8px] border border-[#e0dcd7] bg-white px-[12px] py-[9px] text-[12px] shadow-[0_10px_24px_-6px_rgba(24,24,24,0.14)]',
+          'min-w-[175px] rounded-[8px] border border-[#e0dcd7] bg-white px-[0.75rem] py-[0.5625rem] text-[0.75rem] shadow-[0_10px_24px_-6px_rgba(24,24,24,0.14)]',
           className
         )}
       >
         {!hideLabel && resolvedLabel !== undefined ? (
-          <div className="mb-[6px] font-semibold text-[#181818]">
+          <div className="mb-[0.375rem] font-semibold text-[#181818]">
             {resolvedLabel}
           </div>
         ) : null}
 
-        <div className="flex flex-col gap-[4px]">
+        <div className="flex flex-col gap-[0.25rem]">
           {payload.map((item, idx) => {
             const key = String(item.dataKey ?? item.name ?? idx);
             const itemConfig = config[key];
@@ -151,9 +151,9 @@ const ChartTooltipContent = React.forwardRef<
             return (
               <div
                 key={key}
-                className="flex items-center justify-between gap-[16px]"
+                className="flex items-center justify-between gap-[1rem]"
               >
-                <span className="flex items-center gap-[6px] text-[#6d6d6d]">
+                <span className="flex items-center gap-[0.375rem] text-[#6d6d6d]">
                   <span
                     className="inline-block size-[8px] shrink-0 rounded-[2px]"
                     style={{ backgroundColor: indicatorColor }}
@@ -169,7 +169,7 @@ const ChartTooltipContent = React.forwardRef<
         </div>
 
         {footerContent ? (
-          <div className="mt-[6px] border-t border-[#f0ece8] pt-[6px]">
+          <div className="mt-[0.375rem] border-t border-[#f0ece8] pt-[0.375rem]">
             {footerContent(payload)}
           </div>
         ) : null}
@@ -203,7 +203,7 @@ const ChartLegendContent = React.forwardRef<
     <div
       ref={ref}
       className={cn(
-        'flex flex-wrap items-center justify-end gap-[18px]',
+        'flex flex-wrap items-center justify-end gap-[1.125rem]',
         className
       )}
     >
@@ -215,7 +215,7 @@ const ChartLegendContent = React.forwardRef<
         return (
           <div
             key={key}
-            className="flex items-center gap-[6px] text-[12px] font-medium text-[#181818]"
+            className="flex items-center gap-[0.375rem] text-[0.75rem] font-medium text-[#181818]"
           >
             <span
               className="inline-block size-[10px] shrink-0 rounded-[2px]"

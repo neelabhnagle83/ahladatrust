@@ -169,7 +169,7 @@ export function DonationsByFinancialYearPage() {
           <button
             type="button"
             onClick={() => handleOpenYearDetail(row.yearId)}
-            className="cursor-pointer text-[14px] font-semibold text-[#2563eb] transition-colors hover:text-[#1d4ed8] hover:underline focus:outline-none"
+            className="cursor-pointer text-[0.875rem] font-semibold text-[#2563eb] transition-colors hover:text-[#1d4ed8] hover:underline focus:outline-none"
           >
             View
           </button>
@@ -178,7 +178,7 @@ export function DonationsByFinancialYearPage() {
           <button
             type="button"
             onClick={() => handleOpenYearDetail('all-years')}
-            className="cursor-pointer text-[14px] font-semibold text-[#2563eb] transition-colors hover:text-[#1d4ed8] hover:underline focus:outline-none"
+            className="cursor-pointer text-[0.875rem] font-semibold text-[#2563eb] transition-colors hover:text-[#1d4ed8] hover:underline focus:outline-none"
           >
             View
           </button>
@@ -255,23 +255,23 @@ export function DonationsByFinancialYearPage() {
   // Summary Landing View
   if (selectedYear === null) {
     return (
-      <div className="flex w-full flex-col gap-[20px]">
-        <div className="flex flex-col gap-[4px]">
-          <h1 className="font-heading-display text-[22px] font-bold leading-[28px] tracking-[-0.015em] text-[#181818] sm:text-[24px] sm:leading-[30px]">
+      <div className="flex w-full flex-col gap-[1.25rem]">
+        <div className="flex flex-col gap-[0.25rem]">
+          <h1 className="font-heading-display text-[1.375rem] font-bold leading-[1.75rem] tracking-[-0.015em] text-[#181818] sm:text-[1.5rem] sm:leading-[1.875rem]">
             Donations by Financial Year
           </h1>
-          <p className="text-[14px] font-normal leading-[20px] text-[#6d6d6d]">
+          <p className="text-[0.875rem] font-normal leading-[1.25rem] text-[#6d6d6d]">
             Donation records organised by financial year, purpose and donor.
           </p>
         </div>
 
         <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
-          <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
+          <div className="flex flex-wrap items-center justify-between gap-[0.75rem] border-b border-[#e8e8e8] px-[1.25rem] py-[1rem]">
             <div className="flex flex-col gap-[2px]">
-              <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+              <h2 className="font-heading-display text-[1.125rem] font-semibold leading-[1.5rem] tracking-[-0.01em] text-[#181818]">
                 Financial Year Summary
               </h2>
-              <p className="text-[12px] font-normal leading-[18px] text-[#6d6d6d]">
+              <p className="text-[0.75rem] font-normal leading-[1.125rem] text-[#6d6d6d]">
                 Quick comparison across all available financial years
               </p>
             </div>
@@ -301,19 +301,19 @@ export function DonationsByFinancialYearPage() {
 
   // Detail Page View (opened when View is clicked)
   return (
-    <div className="flex w-full flex-col gap-[20px]">
+    <div className="flex w-full flex-col gap-[1.25rem]">
       {/* Detail Page Header: Back + Financial Year Heading + Year Switcher Dropdown */}
-      <div className="flex flex-col gap-[12px] sm:flex-row sm:items-center sm:justify-between">
-        <div className="flex flex-col gap-[6px]">
+      <div className="flex flex-col gap-[0.75rem] sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex flex-col gap-[0.375rem]">
           <button
             type="button"
             onClick={() => setSelectedYear(null)}
-            className="inline-flex w-fit cursor-pointer items-center gap-[6px] text-[14px] font-medium text-[#6d6d6d] transition-colors hover:text-[#b23801]"
+            className="inline-flex w-fit cursor-pointer items-center gap-[0.375rem] text-[0.875rem] font-medium text-[#6d6d6d] transition-colors hover:text-[#b23801]"
           >
             <ArrowLeft className="size-[16px]" />
             <span>Back</span>
           </button>
-          <h1 className="font-heading-display text-[22px] font-bold leading-[28px] tracking-[-0.015em] text-[#181818] sm:text-[24px] sm:leading-[30px]">
+          <h1 className="font-heading-display text-[1.375rem] font-bold leading-[1.75rem] tracking-[-0.015em] text-[#181818] sm:text-[1.5rem] sm:leading-[1.875rem]">
             {detailPageHeading}
           </h1>
         </div>
@@ -331,12 +331,12 @@ export function DonationsByFinancialYearPage() {
 
       {/* Section 01 — Monthly Donations Bar Chart (Summary at bottom) */}
       <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
-        <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
+        <div className="flex flex-wrap items-center justify-between gap-[0.75rem] border-b border-[#e8e8e8] px-[1.25rem] py-[1rem]">
           <div className="flex flex-col gap-[2px]">
-            <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+            <h2 className="font-heading-display text-[1.125rem] font-semibold leading-[1.5rem] tracking-[-0.01em] text-[#181818]">
               Monthly Donations
             </h2>
-            <p className="text-[12px] font-normal leading-[18px] text-[#6d6d6d]">
+            <p className="text-[0.75rem] font-normal leading-[1.125rem] text-[#6d6d6d]">
               {isAllYears
                 ? 'All Years Consolidated (FY 2023–2024 to FY 2026–2027) · Aggregated by calendar month (April – March)'
                 : `${selectionDisplayLabel} · Bank vs Cash monthly donations`}
@@ -370,32 +370,32 @@ export function DonationsByFinancialYearPage() {
           />
         </div>
 
-        <div className="px-[20px] pb-[18px] pt-[18px]">
+        <div className="px-[1.25rem] pb-[1.125rem] pt-[1.125rem]">
           <MonthlyDonationsChart points={monthlySeries.points} />
 
           {/* Summary Totals Placed at Bottom of Graph */}
-          <div className="mt-[16px] flex flex-wrap items-center gap-x-[32px] gap-y-[10px] border-t border-[#f0ece8] pt-[14px]">
+          <div className="mt-[1rem] flex flex-wrap items-center gap-x-[2rem] gap-y-[0.625rem] border-t border-[#f0ece8] pt-[0.875rem]">
             <div className="flex flex-col gap-[2px]">
-              <span className="text-[12px] font-normal text-[#6d6d6d]">
+              <span className="text-[0.75rem] font-normal text-[#6d6d6d]">
                 Total Donations
               </span>
-              <span className="text-[16px] font-bold tabular-nums text-[#b23801]">
+              <span className="text-[1rem] font-bold tabular-nums text-[#b23801]">
                 ₹ {formatInr(monthlySeries.totalDonations)}
               </span>
             </div>
             <div className="flex flex-col gap-[2px]">
-              <span className="text-[12px] font-normal text-[#6d6d6d]">
+              <span className="text-[0.75rem] font-normal text-[#6d6d6d]">
                 Bank Donations
               </span>
-              <span className="text-[16px] font-semibold tabular-nums text-[#181818]">
+              <span className="text-[1rem] font-semibold tabular-nums text-[#181818]">
                 ₹ {formatInr(monthlySeries.totalBank)}
               </span>
             </div>
             <div className="flex flex-col gap-[2px]">
-              <span className="text-[12px] font-normal text-[#6d6d6d]">
+              <span className="text-[0.75rem] font-normal text-[#6d6d6d]">
                 Cash Donations
               </span>
-              <span className="text-[16px] font-semibold tabular-nums text-[#181818]">
+              <span className="text-[1rem] font-semibold tabular-nums text-[#181818]">
                 ₹ {formatInr(monthlySeries.totalCash)}
               </span>
             </div>
@@ -405,17 +405,17 @@ export function DonationsByFinancialYearPage() {
 
       {/* Section 02 — Merged Purpose × Month & Donor × Month Internal Tabs */}
       <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
-        <div className="flex flex-wrap items-end justify-between gap-[12px] border-b border-[#e8e8e8] pr-[20px]">
+        <div className="flex flex-wrap items-end justify-between gap-[0.75rem] border-b border-[#e8e8e8] pr-[1.25rem]">
           <div className="min-w-0 flex-1">
             <UnderlineTabs
               tabs={BREAKDOWN_TABS}
               activeTab={activeBreakdownTab}
               onChange={setActiveBreakdownTab}
               ariaLabel="Monthly donation breakdown tables"
-              className="border-b-0 pt-[16px]"
+              className="border-b-0 pt-[1rem]"
             />
           </div>
-          <div className="py-[10px]">
+          <div className="py-[0.625rem]">
             <ExportMenuButton
               onExportExcel={() => {
                 if (activeBreakdownTab === 'purpose-by-month') {
@@ -497,8 +497,8 @@ export function DonationsByFinancialYearPage() {
             />
 
             {/* Pagination Bar */}
-            <div className="flex flex-wrap items-center justify-between gap-[12px] rounded-b-[8px] border-t border-[#e8e8e8] bg-white px-[20px] py-[14px]">
-              <p className="text-[12px] font-normal text-[#6d6d6d]">
+            <div className="flex flex-wrap items-center justify-between gap-[0.75rem] rounded-b-[8px] border-t border-[#e8e8e8] bg-white px-[1.25rem] py-[0.875rem]">
+              <p className="text-[0.75rem] font-normal text-[#6d6d6d]">
                 Showing{' '}
                 <span className="font-medium text-[#181818]">
                   {totalDonorRows === 0 ? 0 : donorStartIndex + 1} –{' '}
@@ -511,7 +511,7 @@ export function DonationsByFinancialYearPage() {
                 donors
               </p>
 
-              <div className="flex items-center gap-[6px]">
+              <div className="flex items-center gap-[0.375rem]">
                 <button
                   type="button"
                   onClick={() => setDonorPage((p) => Math.max(1, p - 1))}
@@ -531,7 +531,7 @@ export function DonationsByFinancialYearPage() {
                         type="button"
                         onClick={() => setDonorPage(pageNum)}
                         aria-current={isActive ? 'page' : undefined}
-                        className={`flex size-[34px] cursor-pointer items-center justify-center rounded-[8px] text-[12px] font-medium transition-colors ${
+                        className={`flex size-[34px] cursor-pointer items-center justify-center rounded-[8px] text-[0.75rem] font-medium transition-colors ${
                           isActive
                             ? 'bg-[#b23801] text-white'
                             : 'border border-[#e8e8e8] bg-white text-[#181818] hover:bg-[#fff9f2]'

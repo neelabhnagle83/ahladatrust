@@ -7,7 +7,7 @@ interface TopBarProps {
 
 export function TopBar({ onOpenMobileMenu }: TopBarProps) {
   return (
-    <header className="flex h-[80px] w-full shrink-0 items-center justify-between border-b border-[#e8e8e8] bg-white px-[20px] lg:justify-end lg:pl-[24px] lg:pr-[28px]">
+    <header className="flex h-[80px] w-full shrink-0 items-center justify-between border-b border-[#e8e8e8] bg-white px-[1.25rem] lg:justify-end lg:pl-[1.5rem] lg:pr-[1.75rem]">
       <button
         type="button"
         onClick={onOpenMobileMenu}

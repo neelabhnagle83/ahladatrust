@@ -45,19 +45,19 @@ export function MonthlyDonationsChart({ points }: MonthlyDonationsChartProps) {
   return (
     <div className="w-full">
       {/* Header strip: Y-axis unit note & Legend */}
-      <div className="mb-[12px] flex flex-wrap items-center justify-between gap-[12px]">
-        <span className="text-[12px] font-normal text-[#6d6d6d]">
+      <div className="mb-[0.75rem] flex flex-wrap items-center justify-between gap-[0.75rem]">
+        <span className="text-[0.75rem] font-normal text-[#6d6d6d]">
           Donation amount (Rs.) · April to March
         </span>
-        <div className="flex items-center gap-[18px]">
-          <span className="inline-flex items-center gap-[6px] text-[12px] font-medium text-[#181818]">
+        <div className="flex items-center gap-[1.125rem]">
+          <span className="inline-flex items-center gap-[0.375rem] text-[0.75rem] font-medium text-[#181818]">
             <span
               className="inline-block size-[10px] rounded-[2px] bg-[#b23801]"
               aria-hidden="true"
             />
             Bank
           </span>
-          <span className="inline-flex items-center gap-[6px] text-[12px] font-medium text-[#181818]">
+          <span className="inline-flex items-center gap-[0.375rem] text-[0.75rem] font-medium text-[#181818]">
             <span
               className="inline-block size-[10px] rounded-[2px] bg-[#e5984b]"
               aria-hidden="true"
@@ -117,7 +117,7 @@ export function MonthlyDonationsChart({ points }: MonthlyDonationsChartProps) {
                       | undefined;
                     if (!row) return null;
                     return (
-                      <div className="flex items-center justify-between gap-[16px]">
+                      <div className="flex items-center justify-between gap-[1rem]">
                         <span className="font-semibold text-[#b23801]">
                           Total
                         </span>

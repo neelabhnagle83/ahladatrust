@@ -75,8 +75,8 @@ function PaginationBar({
 }: PaginationBarProps) {
   const startIndex = (currentPage - 1) * pageSize;
   return (
-    <div className="flex flex-wrap items-center justify-between gap-[12px] rounded-b-[8px] border-t border-[#e8e8e8] bg-white px-[20px] py-[14px]">
-      <p className="text-[12px] font-normal text-[#6d6d6d]">
+    <div className="flex flex-wrap items-center justify-between gap-[0.75rem] rounded-b-[8px] border-t border-[#e8e8e8] bg-white px-[1.25rem] py-[0.875rem]">
+      <p className="text-[0.75rem] font-normal text-[#6d6d6d]">
         Showing{' '}
         <span className="font-medium text-[#181818]">
           {totalItems === 0 ? 0 : startIndex + 1} –{' '}
@@ -86,7 +86,7 @@ function PaginationBar({
         {itemLabel}
       </p>
 
-      <div className="flex items-center gap-[6px]">
+      <div className="flex items-center gap-[0.375rem]">
         <button
           type="button"
           onClick={() => onPageChange(Math.max(1, currentPage - 1))}
@@ -105,7 +105,7 @@ function PaginationBar({
               type="button"
               onClick={() => onPageChange(pageNum)}
               aria-current={isActive ? 'page' : undefined}
-              className={`flex size-[34px] cursor-pointer items-center justify-center rounded-[8px] text-[12px] font-medium transition-colors ${
+              className={`flex size-[34px] cursor-pointer items-center justify-center rounded-[8px] text-[0.75rem] font-medium transition-colors ${
                 isActive
                   ? 'bg-[#b23801] text-white'
                   : 'border border-[#e8e8e8] bg-white text-[#181818] hover:bg-[#fff9f2]'
@@ -212,7 +212,7 @@ function LedgerTabSection({
         label: 'Date',
         minWidthClass: 'min-w-[120px]',
         render: (row) => (
-          <span className="text-[12px] text-[#6d6d6d]">{row.dateStr}</span>
+          <span className="text-[0.75rem] text-[#6d6d6d]">{row.dateStr}</span>
         ),
       },
       {
@@ -258,12 +258,12 @@ function LedgerTabSection({
 
   return (
     <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
-      <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-        <div className="flex flex-1 flex-wrap items-center gap-[10px]">
+      <div className="flex flex-wrap items-center justify-between gap-[0.75rem] border-b border-[#e8e8e8] px-[1.25rem] py-[1rem]">
+        <div className="flex flex-1 flex-wrap items-center gap-[0.625rem]">
           <div className="relative min-w-[210px] flex-1 sm:max-w-[270px]">
             <Search
               aria-hidden="true"
-              className="pointer-events-none absolute left-[12px] top-1/2 size-[15px] -translate-y-1/2 text-[#6d6d6d]"
+              className="pointer-events-none absolute left-[0.75rem] top-1/2 size-[15px] -translate-y-1/2 text-[#6d6d6d]"
             />
             <input
               type="text"
@@ -274,7 +274,7 @@ function LedgerTabSection({
               }}
               placeholder={searchPlaceholder}
               aria-label={searchPlaceholder}
-              className="h-[38px] w-full rounded-[8px] border border-[#e8e8e8] bg-white pl-[36px] pr-[12px] text-[12px] font-normal text-[#181818] placeholder:text-[#6d6d6d] focus:border-[#b23801] focus:outline-none"
+              className="h-[38px] w-full rounded-[8px] border border-[#e8e8e8] bg-white pl-[2.25rem] pr-[0.75rem] text-[0.75rem] font-normal text-[#181818] placeholder:text-[#6d6d6d] focus:border-[#b23801] focus:outline-none"
             />
           </div>
 
@@ -441,7 +441,7 @@ export function BankTransactionSummaryPage() {
         label: 'First Date',
         minWidthClass: 'min-w-[125px]',
         render: (row) => (
-          <span className="text-[12px] text-[#6d6d6d]">{row.firstDate}</span>
+          <span className="text-[0.75rem] text-[#6d6d6d]">{row.firstDate}</span>
         ),
         renderFooter: () => '—',
       },
@@ -450,7 +450,7 @@ export function BankTransactionSummaryPage() {
         label: 'Last Date',
         minWidthClass: 'min-w-[125px]',
         render: (row) => (
-          <span className="text-[12px] text-[#6d6d6d]">{row.lastDate}</span>
+          <span className="text-[0.75rem] text-[#6d6d6d]">{row.lastDate}</span>
         ),
         renderFooter: () => '—',
       },
@@ -577,7 +577,7 @@ export function BankTransactionSummaryPage() {
         label: 'Date',
         minWidthClass: 'min-w-[120px]',
         render: (row) => (
-          <span className="text-[12px] text-[#6d6d6d]">{row.dateStr}</span>
+          <span className="text-[0.75rem] text-[#6d6d6d]">{row.dateStr}</span>
         ),
       },
       {
@@ -685,35 +685,35 @@ export function BankTransactionSummaryPage() {
   );
 
   return (
-    <div className="flex w-full flex-col gap-[20px]">
+    <div className="flex w-full flex-col gap-[1.25rem]">
       {/* Page Heading + Subtitle + As-of Date */}
-      <div className="flex flex-col gap-[4px]">
-        <h1 className="font-heading-display text-[22px] font-bold leading-[28px] tracking-[-0.015em] text-[#181818] sm:text-[24px] sm:leading-[30px]">
+      <div className="flex flex-col gap-[0.25rem]">
+        <h1 className="font-heading-display text-[1.375rem] font-bold leading-[1.75rem] tracking-[-0.015em] text-[#181818] sm:text-[1.5rem] sm:leading-[1.875rem]">
           Cash, Advance &amp; Penalty Charges Summary
         </h1>
-        <p className="text-[14px] font-normal leading-[20px] text-[#6d6d6d]">
+        <p className="text-[0.875rem] font-normal leading-[1.25rem] text-[#6d6d6d]">
           Overview of cash deposits, withdrawals, advances, returns and penalty
           charges.
         </p>
-        <p className="text-[12px] font-normal leading-[18px] text-[#6d6d6d]">
+        <p className="text-[0.75rem] font-normal leading-[1.125rem] text-[#6d6d6d]">
           As on 21 November 2026
         </p>
       </div>
 
       {/* Six Compact KPI Cards */}
-      <div className="grid grid-cols-1 gap-[12px] sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
+      <div className="grid grid-cols-1 gap-[0.75rem] sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
         {kpiCards.map((card) => (
           <div
             key={card.label}
-            className="flex flex-col justify-between gap-[6px] rounded-[8px] border border-[#e8e8e8] bg-white px-[16px] py-[14px]"
+            className="flex flex-col justify-between gap-[0.375rem] rounded-[8px] border border-[#e8e8e8] bg-white px-[1rem] py-[0.875rem]"
           >
-            <span className="text-[12px] font-medium leading-[16px] text-[#6d6d6d]">
+            <span className="text-[0.75rem] font-medium leading-[1rem] text-[#6d6d6d]">
               {card.label}
             </span>
-            <span className="text-[20px] font-bold leading-[26px] tabular-nums text-[#181818]">
+            <span className="text-[1.25rem] font-bold leading-[1.625rem] tabular-nums text-[#181818]">
               {card.value}
             </span>
-            <span className="text-[12px] font-normal leading-[16px] text-[#6d6d6d]">
+            <span className="text-[0.75rem] font-normal leading-[1rem] text-[#6d6d6d]">
               {card.subtext}
             </span>
           </div>
@@ -721,14 +721,14 @@ export function BankTransactionSummaryPage() {
       </div>
 
       {/* Seven Internal Tabs + Active Tab Content */}
-      <div className="flex w-full flex-col gap-[18px]">
+      <div className="flex w-full flex-col gap-[1.125rem]">
         <div className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
           <UnderlineTabs
             tabs={BANK_SUMMARY_TABS}
             activeTab={activeTab}
             onChange={setActiveTab}
             ariaLabel="Cash, Advance and Penalty Charges sections"
-            className="rounded-t-[8px] border-b-0 pt-[18px]"
+            className="rounded-t-[8px] border-b-0 pt-[1.125rem]"
           />
         </div>
 
@@ -741,8 +741,8 @@ export function BankTransactionSummaryPage() {
             className="w-full"
           >
             <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
-              <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+              <div className="flex flex-wrap items-center justify-between gap-[0.75rem] border-b border-[#e8e8e8] px-[1.25rem] py-[1rem]">
+                <h2 className="font-heading-display text-[1.125rem] font-semibold leading-[1.5rem] tracking-[-0.01em] text-[#181818]">
                   Head-wise Summary
                 </h2>
                 <ExportMenuButton
@@ -780,8 +780,8 @@ export function BankTransactionSummaryPage() {
             className="w-full"
           >
             <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
-              <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+              <div className="flex flex-wrap items-center justify-between gap-[0.75rem] border-b border-[#e8e8e8] px-[1.25rem] py-[1rem]">
+                <h2 className="font-heading-display text-[1.125rem] font-semibold leading-[1.5rem] tracking-[-0.01em] text-[#181818]">
                   Person-wise Advance Position
                 </h2>
                 <ExportMenuButton
@@ -808,8 +808,8 @@ export function BankTransactionSummaryPage() {
                 embedded
                 tableAriaLabel="Person-wise Advance Position table"
               />
-              <div className="rounded-b-[8px] border-t border-[#e8e8e8] bg-white px-[20px] py-[12px]">
-                <p className="text-[12px] font-normal leading-[18px] text-[#6d6d6d]">
+              <div className="rounded-b-[8px] border-t border-[#e8e8e8] bg-white px-[1.25rem] py-[0.75rem]">
+                <p className="text-[0.75rem] font-normal leading-[1.125rem] text-[#6d6d6d]">
                   Balance Advance = Amount still to be accounted for by the
                   person through bills or return to bank. Cash withdrawn is
                   shown separately, as it is spent through the cash book.
@@ -901,15 +901,15 @@ export function BankTransactionSummaryPage() {
             id="panel-penalty-charges"
             role="tabpanel"
             aria-labelledby="tab-penalty-charges"
-            className="flex w-full flex-col gap-[18px]"
+            className="flex w-full flex-col gap-[1.125rem]"
           >
             <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
-              <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <div className="flex flex-1 flex-wrap items-center gap-[10px]">
+              <div className="flex flex-wrap items-center justify-between gap-[0.75rem] border-b border-[#e8e8e8] px-[1.25rem] py-[1rem]">
+                <div className="flex flex-1 flex-wrap items-center gap-[0.625rem]">
                   <div className="relative min-w-[210px] flex-1 sm:max-w-[260px]">
                     <Search
                       aria-hidden="true"
-                      className="pointer-events-none absolute left-[12px] top-1/2 size-[15px] -translate-y-1/2 text-[#6d6d6d]"
+                      className="pointer-events-none absolute left-[0.75rem] top-1/2 size-[15px] -translate-y-1/2 text-[#6d6d6d]"
                     />
                     <input
                       type="text"
@@ -920,7 +920,7 @@ export function BankTransactionSummaryPage() {
                       }}
                       placeholder="Search description or sub head..."
                       aria-label="Search penalty charges"
-                      className="h-[38px] w-full rounded-[8px] border border-[#e8e8e8] bg-white pl-[36px] pr-[12px] text-[12px] font-normal text-[#181818] placeholder:text-[#6d6d6d] focus:border-[#b23801] focus:outline-none"
+                      className="h-[38px] w-full rounded-[8px] border border-[#e8e8e8] bg-white pl-[2.25rem] pr-[0.75rem] text-[0.75rem] font-normal text-[#181818] placeholder:text-[#6d6d6d] focus:border-[#b23801] focus:outline-none"
                     />
                   </div>
 
@@ -988,8 +988,8 @@ export function BankTransactionSummaryPage() {
             </section>
 
             <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
-              <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+              <div className="flex flex-wrap items-center justify-between gap-[0.75rem] border-b border-[#e8e8e8] px-[1.25rem] py-[1rem]">
+                <h2 className="font-heading-display text-[1.125rem] font-semibold leading-[1.5rem] tracking-[-0.01em] text-[#181818]">
                   Penalty Charges – Financial Year-wise
                 </h2>
                 <ExportMenuButton

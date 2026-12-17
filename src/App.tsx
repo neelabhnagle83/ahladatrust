@@ -109,7 +109,7 @@ export function App() {
       <div className="flex min-w-0 flex-1 flex-col">
         <TopBar onOpenMobileMenu={() => setMobileMenuOpen(true)} />
 
-        <main className="flex-1 px-[16px] pb-[40px] pt-[18px] sm:px-[20px]">
+        <main className="flex-1 px-[1rem] pb-[2.5rem] pt-[1.125rem] sm:px-[1.25rem]">
           {renderContent()}
         </main>
       </div>

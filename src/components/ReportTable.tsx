@@ -100,7 +100,7 @@ export function ReportTable<T>({
                   <TableHead
                     key={col.key}
                     scope="col"
-                    className={`whitespace-nowrap px-[20px] py-[12px] align-middle text-[12px] font-semibold leading-[16px] tracking-[0.01em] text-[#5b5b5b] first:pl-[24px] last:pr-[24px] ${alignClass} ${col.minWidthClass ?? ''} ${stickyHeaderClasses} ${getDividerClass(col)}`}
+                    className={`whitespace-nowrap px-[1.25rem] py-[0.75rem] align-middle text-[0.75rem] font-semibold leading-[1rem] tracking-[0.01em] text-[#5b5b5b] first:pl-[1.5rem] last:pr-[1.5rem] ${alignClass} ${col.minWidthClass ?? ''} ${stickyHeaderClasses} ${getDividerClass(col)}`}
                   >
                     {col.label}
                   </TableHead>
@@ -113,7 +113,7 @@ export function ReportTable<T>({
               <TableRow>
                 <TableCell colSpan={columns.length} className="p-0">
                   <div
-                    className="sticky left-0 flex items-center justify-center px-[16px] py-[42px] text-center text-[14px] font-normal leading-[20px] text-[#6d6d6d]"
+                    className="sticky left-0 flex items-center justify-center px-[1rem] py-[2.625rem] text-center text-[0.875rem] font-normal leading-[1.25rem] text-[#6d6d6d]"
                     style={
                       viewportWidth && hasHorizontalScroll
                         ? { width: `${viewportWidth}px` }
@@ -140,7 +140,7 @@ export function ReportTable<T>({
                     return (
                       <TableCell
                         key={col.key}
-                        className={`${col.allowWrap ? 'whitespace-normal break-words' : 'whitespace-nowrap'} px-[20px] py-[14px] align-middle text-[14px] font-normal leading-[20px] tabular-nums text-[#4a4a4a] first:pl-[24px] last:pr-[24px] ${alignClass} ${col.minWidthClass ?? ''} ${stickyCellClasses} ${getDividerClass(col)}`}
+                        className={`${col.allowWrap ? 'whitespace-normal break-words' : 'whitespace-nowrap'} px-[1.25rem] py-[0.875rem] align-middle text-[0.875rem] font-normal leading-[1.25rem] tabular-nums text-[#4a4a4a] first:pl-[1.5rem] last:pr-[1.5rem] ${alignClass} ${col.minWidthClass ?? ''} ${stickyCellClasses} ${getDividerClass(col)}`}
                       >
                         {col.render ? col.render(row) : '—'}
                       </TableCell>
@@ -163,7 +163,7 @@ export function ReportTable<T>({
                   return (
                     <TableCell
                       key={col.key}
-                      className={`whitespace-nowrap px-[20px] py-[14px] align-middle text-[14px] font-bold leading-[20px] tabular-nums text-[#b23801] first:pl-[24px] last:pr-[24px] ${alignClass} ${col.minWidthClass ?? ''} ${stickyFooterClasses} ${getDividerClass(col)}`}
+                      className={`whitespace-nowrap px-[1.25rem] py-[0.875rem] align-middle text-[0.875rem] font-bold leading-[1.25rem] tabular-nums text-[#b23801] first:pl-[1.5rem] last:pr-[1.5rem] ${alignClass} ${col.minWidthClass ?? ''} ${stickyFooterClasses} ${getDividerClass(col)}`}
                     >
                       {col.renderFooter ? col.renderFooter() : ''}
                     </TableCell>

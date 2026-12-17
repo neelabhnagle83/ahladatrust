@@ -80,13 +80,13 @@ export function PeriodSelect({
         aria-haspopup="listbox"
         aria-expanded={open}
         onClick={() => setOpen((prev) => !prev)}
-        className={`flex h-[38px] w-full cursor-pointer items-center justify-between gap-[10px] rounded-[8px] border bg-white px-[14px] text-left text-[12px] font-medium leading-[18px] text-[#181818] transition-colors focus:outline-none ${
+        className={`flex h-[38px] w-full cursor-pointer items-center justify-between gap-[0.625rem] rounded-[8px] border bg-white px-[0.875rem] text-left text-[0.75rem] font-medium leading-[1.125rem] text-[#181818] transition-colors focus:outline-none ${
           open
             ? 'border-[#b23801] ring-2 ring-[#b23801]/10'
             : 'border-[#e8e8e8] hover:border-[#d5d5d5]'
         }`}
       >
-        <span className="flex min-w-0 items-center gap-[10px]">
+        <span className="flex min-w-0 items-center gap-[0.625rem]">
           {showCalendarIcon ? (
             <img
               src={calendarTopbarIcon}
@@ -112,7 +112,7 @@ export function PeriodSelect({
           role="listbox"
           aria-label={ariaLabel}
           onMouseLeave={() => setHoveredIndex(null)}
-          className="absolute left-0 right-0 top-full z-30 mt-[6px] max-h-[280px] overflow-y-auto rounded-[8px] border border-[#e0dcd7] bg-white p-[6px] shadow-[0_12px_30px_-6px_rgba(24,24,24,0.14),0_2px_8px_-2px_rgba(24,24,24,0.06)]"
+          className="absolute left-0 right-0 top-full z-30 mt-[0.375rem] max-h-[280px] overflow-y-auto rounded-[8px] border border-[#e0dcd7] bg-white p-[0.375rem] shadow-[0_12px_30px_-6px_rgba(24,24,24,0.14),0_2px_8px_-2px_rgba(24,24,24,0.06)]"
         >
           {options.map((option, index) => {
             const isSelected = option.id === value;
@@ -133,7 +133,7 @@ export function PeriodSelect({
                     onChange(option.id);
                     setOpen(false);
                   }}
-                  className={`flex w-full cursor-pointer items-center justify-between gap-[12px] rounded-[6px] px-[12px] py-[9px] text-left text-[12px] leading-[18px] transition-colors ${
+                  className={`flex w-full cursor-pointer items-center justify-between gap-[0.75rem] rounded-[6px] px-[0.75rem] py-[0.5625rem] text-left text-[0.75rem] leading-[1.125rem] transition-colors ${
                     isSelected
                       ? 'bg-[#fedfbb3d] font-semibold text-[#b23801]'
                       : 'font-normal text-[#181818] hover:bg-[#fff9f2] hover:text-[#b23801]'

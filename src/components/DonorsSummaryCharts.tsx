@@ -61,15 +61,15 @@ function formatCompactInr(val: number): string {
 
 function BankCashLegend() {
   return (
-    <div className="flex items-center gap-[18px]">
-      <span className="inline-flex items-center gap-[6px] text-[12px] font-medium text-[#181818]">
+    <div className="flex items-center gap-[1.125rem]">
+      <span className="inline-flex items-center gap-[0.375rem] text-[0.75rem] font-medium text-[#181818]">
         <span
           className="inline-block size-[10px] rounded-[2px] bg-[#b23801]"
           aria-hidden="true"
         />
         Bank
       </span>
-      <span className="inline-flex items-center gap-[6px] text-[12px] font-medium text-[#181818]">
+      <span className="inline-flex items-center gap-[0.375rem] text-[0.75rem] font-medium text-[#181818]">
         <span
           className="inline-block size-[10px] rounded-[2px] bg-[#e5984b]"
           aria-hidden="true"
@@ -90,8 +90,8 @@ export function YearWiseGroupedChart({
 }) {
   return (
     <div className="w-full">
-      <div className="mb-[12px] flex flex-wrap items-center justify-between gap-[12px]">
-        <span className="text-[12px] font-normal text-[#6d6d6d]">
+      <div className="mb-[0.75rem] flex flex-wrap items-center justify-between gap-[0.75rem]">
+        <span className="text-[0.75rem] font-normal text-[#6d6d6d]">
           Donation Amount (Rs.) by Financial Year
         </span>
         <BankCashLegend />
@@ -146,7 +146,7 @@ export function YearWiseGroupedChart({
                       | undefined;
                     if (!row) return null;
                     return (
-                      <div className="flex items-center justify-between gap-[16px]">
+                      <div className="flex items-center justify-between gap-[1rem]">
                         <span className="font-semibold text-[#b23801]">
                           Total
                         </span>
@@ -190,8 +190,8 @@ export function PurposeHorizontalChart({
 
   return (
     <div className="w-full">
-      <div className="mb-[12px] flex flex-wrap items-center justify-between gap-[12px]">
-        <span className="text-[12px] font-normal text-[#6d6d6d]">
+      <div className="mb-[0.75rem] flex flex-wrap items-center justify-between gap-[0.75rem]">
+        <span className="text-[0.75rem] font-normal text-[#6d6d6d]">
           Total Donation Amount (Rs.) across all years · Highest to lowest
         </span>
       </div>
@@ -247,7 +247,7 @@ export function PurposeHorizontalChart({
                       | undefined;
                     if (!row) return null;
                     return (
-                      <div className="flex items-center justify-between gap-[16px]">
+                      <div className="flex items-center justify-between gap-[1rem]">
                         <span className="text-[#6d6d6d]">Contributions</span>
                         <span className="font-semibold tabular-nums text-[#181818]">
                           {row.count}
@@ -283,14 +283,14 @@ export function MonthWiseGroupedChart({
 
   return (
     <div className="w-full">
-      <div className="mb-[12px] flex flex-wrap items-center justify-between gap-[12px]">
-        <span className="text-[12px] font-normal text-[#6d6d6d]">
+      <div className="mb-[0.75rem] flex flex-wrap items-center justify-between gap-[0.75rem]">
+        <span className="text-[0.75rem] font-normal text-[#6d6d6d]">
           Chronological Month-wise Donations (Rs.) · Scroll horizontally for full timeline
         </span>
         <BankCashLegend />
       </div>
 
-      <div className="w-full overflow-x-auto pb-[4px]">
+      <div className="w-full overflow-x-auto pb-[0.25rem]">
         <ChartContainer
           config={BANK_CASH_CONFIG}
           style={{ minWidth: `${minChartWidth}px` }}
@@ -342,7 +342,7 @@ export function MonthWiseGroupedChart({
                     if (!row) return null;
                     return (
                       <div className="flex flex-col gap-[3px]">
-                        <div className="flex items-center justify-between gap-[16px]">
+                        <div className="flex items-center justify-between gap-[1rem]">
                           <span className="font-semibold text-[#b23801]">
                             Total
                           </span>
@@ -350,7 +350,7 @@ export function MonthWiseGroupedChart({
                             ₹ {formatInr(row.total)}
                           </span>
                         </div>
-                        <div className="flex items-center justify-between gap-[16px]">
+                        <div className="flex items-center justify-between gap-[1rem]">
                           <span className="text-[#6d6d6d]">Contributions</span>
                           <span className="font-medium tabular-nums text-[#181818]">
                             {row.count}
@@ -389,8 +389,8 @@ export function Top15DonorsChart({ rows }: { rows: TopDonorRow[] }) {
 
   return (
     <div className="w-full">
-      <div className="mb-[12px] flex flex-wrap items-center justify-between gap-[12px]">
-        <span className="text-[12px] font-normal text-[#6d6d6d]">
+      <div className="mb-[0.75rem] flex flex-wrap items-center justify-between gap-[0.75rem]">
+        <span className="text-[0.75rem] font-normal text-[#6d6d6d]">
           Total Donation Amount (Rs.) across all years · Ranked highest to lowest
         </span>
       </div>
@@ -447,19 +447,19 @@ export function Top15DonorsChart({ rows }: { rows: TopDonorRow[] }) {
                     if (!row) return null;
                     return (
                       <div className="flex flex-col gap-[3px]">
-                        <div className="flex items-center justify-between gap-[16px]">
+                        <div className="flex items-center justify-between gap-[1rem]">
                           <span className="text-[#6d6d6d]">Bank</span>
                           <span className="font-medium tabular-nums text-[#181818]">
                             ₹ {formatInr(row.bank)}
                           </span>
                         </div>
-                        <div className="flex items-center justify-between gap-[16px]">
+                        <div className="flex items-center justify-between gap-[1rem]">
                           <span className="text-[#6d6d6d]">Cash</span>
                           <span className="font-medium tabular-nums text-[#181818]">
                             ₹ {formatInr(row.cash)}
                           </span>
                         </div>
-                        <div className="flex items-center justify-between gap-[16px]">
+                        <div className="flex items-center justify-between gap-[1rem]">
                           <span className="text-[#6d6d6d]">Contributions</span>
                           <span className="font-semibold tabular-nums text-[#181818]">
                             {row.count}

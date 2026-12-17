@@ -63,15 +63,15 @@ function formatCompactInr(val: number): string {
 
 function BankCashLegend() {
   return (
-    <div className="flex items-center gap-[18px]">
-      <span className="inline-flex items-center gap-[6px] text-[12px] font-medium text-[#181818]">
+    <div className="flex items-center gap-[1.125rem]">
+      <span className="inline-flex items-center gap-[0.375rem] text-[0.75rem] font-medium text-[#181818]">
         <span
           className="inline-block size-[10px] rounded-[2px] bg-[#b23801]"
           aria-hidden="true"
         />
         Bank
       </span>
-      <span className="inline-flex items-center gap-[6px] text-[12px] font-medium text-[#181818]">
+      <span className="inline-flex items-center gap-[0.375rem] text-[0.75rem] font-medium text-[#181818]">
         <span
           className="inline-block size-[10px] rounded-[2px] bg-[#e5984b]"
           aria-hidden="true"
@@ -94,8 +94,8 @@ export function PersonWiseStackedChart({
 
   return (
     <div className="w-full">
-      <div className="mb-[12px] flex flex-wrap items-center justify-between gap-[12px]">
-        <span className="text-[12px] font-normal text-[#6d6d6d]">
+      <div className="mb-[0.75rem] flex flex-wrap items-center justify-between gap-[0.75rem]">
+        <span className="text-[0.75rem] font-normal text-[#6d6d6d]">
           Amount Received (Rs.) · Stacked Bank and Cash contributions
         </span>
         <BankCashLegend />
@@ -151,7 +151,7 @@ export function PersonWiseStackedChart({
                       | undefined;
                     if (!row) return null;
                     return (
-                      <div className="flex items-center justify-between gap-[16px]">
+                      <div className="flex items-center justify-between gap-[1rem]">
                         <span className="font-semibold text-[#b23801]">
                           Combined Total
                         </span>
@@ -201,7 +201,7 @@ export function RoleWiseDonutChart({
   };
 
   return (
-    <div className="flex flex-col items-center gap-[14px]">
+    <div className="flex flex-col items-center gap-[0.875rem]">
       <div className="relative h-[240px] w-full max-w-[300px]">
         <ChartContainer config={donutConfig} className="h-full w-full">
           <PieChart>
@@ -249,21 +249,21 @@ export function RoleWiseDonutChart({
 
         {/* Overall total centered inside donut */}
         <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center text-center">
-          <span className="text-[12px] font-medium text-[#6d6d6d]">Total</span>
-          <span className="text-[14px] font-bold tabular-nums text-[#181818]">
+          <span className="text-[0.75rem] font-medium text-[#6d6d6d]">Total</span>
+          <span className="text-[0.875rem] font-bold tabular-nums text-[#181818]">
             ₹ {formatInr(overallTotal)}
           </span>
         </div>
       </div>
 
       {/* Role Legend with Amounts */}
-      <div className="flex w-full flex-col gap-[8px] border-t border-[#f0ece8] pt-[12px]">
+      <div className="flex w-full flex-col gap-[0.5rem] border-t border-[#f0ece8] pt-[0.75rem]">
         {rows.map((row) => (
           <div
             key={row.role}
-            className="flex items-center justify-between gap-[12px] text-[14px]"
+            className="flex items-center justify-between gap-[0.75rem] text-[0.875rem]"
           >
-            <span className="inline-flex items-center gap-[8px] font-medium text-[#181818]">
+            <span className="inline-flex items-center gap-[0.5rem] font-medium text-[#181818]">
               <span
                 className="inline-block size-[10px] shrink-0 rounded-[2px]"
                 style={{
@@ -293,8 +293,8 @@ export function FyWiseStackedChart({
 }) {
   return (
     <div className="w-full">
-      <div className="mb-[12px] flex flex-wrap items-center justify-between gap-[12px]">
-        <span className="text-[12px] font-normal text-[#6d6d6d]">
+      <div className="mb-[0.75rem] flex flex-wrap items-center justify-between gap-[0.75rem]">
+        <span className="text-[0.75rem] font-normal text-[#6d6d6d]">
           Amount Received (Rs.) · Stacked Bank and Cash by Financial Year
         </span>
         <BankCashLegend />
@@ -348,7 +348,7 @@ export function FyWiseStackedChart({
                       | undefined;
                     if (!row) return null;
                     return (
-                      <div className="flex items-center justify-between gap-[16px]">
+                      <div className="flex items-center justify-between gap-[1rem]">
                         <span className="font-semibold text-[#b23801]">
                           Combined Total
                         </span>
@@ -400,15 +400,15 @@ export function PersonWiseFyGroupedChart({
 
   return (
     <div className="w-full">
-      <div className="mb-[14px] flex flex-wrap items-center justify-between gap-[12px]">
-        <span className="text-[12px] font-normal text-[#6d6d6d]">
+      <div className="mb-[0.875rem] flex flex-wrap items-center justify-between gap-[0.75rem]">
+        <span className="text-[0.75rem] font-normal text-[#6d6d6d]">
           Amount Received (Rs.) · Person-wise comparison across Financial Years
         </span>
-        <div className="flex flex-wrap items-center gap-x-[16px] gap-y-[8px]">
+        <div className="flex flex-wrap items-center gap-x-[1rem] gap-y-[0.5rem]">
           {RECEIPT_PEOPLE.map((person, idx) => (
             <span
               key={person.id}
-              className="inline-flex items-center gap-[6px] text-[12px] font-medium text-[#181818]"
+              className="inline-flex items-center gap-[0.375rem] text-[0.75rem] font-medium text-[#181818]"
             >
               <span
                 className="inline-block size-[10px] shrink-0 rounded-[2px]"

@@ -36,7 +36,7 @@ export function ExportMenuButton({
       <DropdownMenuTrigger asChild>
         <button
           type="button"
-          className="flex h-[38px] shrink-0 cursor-pointer items-center justify-center gap-[8px] rounded-[8px] border border-[#b23801] bg-white px-[14px] text-[12px] font-semibold leading-[18px] text-[#b23801] transition-colors hover:bg-[#fff9f2] focus:outline-none"
+          className="flex h-[38px] shrink-0 cursor-pointer items-center justify-center gap-[0.5rem] rounded-[8px] border border-[#b23801] bg-white px-[0.875rem] text-[0.75rem] font-semibold leading-[1.125rem] text-[#b23801] transition-colors hover:bg-[#fff9f2] focus:outline-none"
         >
           <img
             src={exportIcon}

@@ -80,8 +80,8 @@ function PaginationBar({
 }: PaginationBarProps) {
   const startIndex = (currentPage - 1) * pageSize;
   return (
-    <div className="flex flex-wrap items-center justify-between gap-[12px] rounded-b-[8px] border-t border-[#e8e8e8] bg-white px-[20px] py-[14px]">
-      <p className="text-[12px] font-normal text-[#6d6d6d]">
+    <div className="flex flex-wrap items-center justify-between gap-[0.75rem] rounded-b-[8px] border-t border-[#e8e8e8] bg-white px-[1.25rem] py-[0.875rem]">
+      <p className="text-[0.75rem] font-normal text-[#6d6d6d]">
         Showing{' '}
         <span className="font-medium text-[#181818]">
           {totalItems === 0 ? 0 : startIndex + 1} –{' '}
@@ -91,7 +91,7 @@ function PaginationBar({
         {itemLabel}
       </p>
 
-      <div className="flex items-center gap-[6px]">
+      <div className="flex items-center gap-[0.375rem]">
         <button
           type="button"
           onClick={() => onPageChange(Math.max(1, currentPage - 1))}
@@ -110,7 +110,7 @@ function PaginationBar({
               type="button"
               onClick={() => onPageChange(pageNum)}
               aria-current={isActive ? 'page' : undefined}
-              className={`flex size-[34px] cursor-pointer items-center justify-center rounded-[8px] text-[12px] font-medium transition-colors ${
+              className={`flex size-[34px] cursor-pointer items-center justify-center rounded-[8px] text-[0.75rem] font-medium transition-colors ${
                 isActive
                   ? 'bg-[#b23801] text-white'
                   : 'border border-[#e8e8e8] bg-white text-[#181818] hover:bg-[#fff9f2]'
@@ -199,7 +199,7 @@ export function ReceiptsSummaryPage() {
         label: 'Role',
         minWidthClass: 'min-w-[145px]',
         render: (row) => (
-          <span className="text-[12px] font-medium text-[#6d6d6d]">
+          <span className="text-[0.75rem] font-medium text-[#6d6d6d]">
             {row.role}
           </span>
         ),
@@ -254,7 +254,7 @@ export function ReceiptsSummaryPage() {
         label: 'First Date',
         minWidthClass: 'min-w-[120px]',
         render: (row) => (
-          <span className="text-[12px] text-[#6d6d6d]">{row.firstDate}</span>
+          <span className="text-[0.75rem] text-[#6d6d6d]">{row.firstDate}</span>
         ),
         renderFooter: () => '',
       },
@@ -263,7 +263,7 @@ export function ReceiptsSummaryPage() {
         label: 'Last Date',
         minWidthClass: 'min-w-[120px]',
         render: (row) => (
-          <span className="text-[12px] text-[#6d6d6d]">{row.lastDate}</span>
+          <span className="text-[0.75rem] text-[#6d6d6d]">{row.lastDate}</span>
         ),
         renderFooter: () => '',
       },
@@ -369,7 +369,7 @@ export function ReceiptsSummaryPage() {
         label: 'Role',
         minWidthClass: 'min-w-[145px]',
         render: (row) => (
-          <span className="text-[12px] font-medium text-[#6d6d6d]">
+          <span className="text-[0.75rem] font-medium text-[#6d6d6d]">
             {row.role}
           </span>
         ),
@@ -494,7 +494,7 @@ export function ReceiptsSummaryPage() {
         label: 'Date',
         minWidthClass: 'min-w-[120px]',
         render: (row) => (
-          <span className="text-[12px] text-[#6d6d6d]">{row.dateStr}</span>
+          <span className="text-[0.75rem] text-[#6d6d6d]">{row.dateStr}</span>
         ),
       },
       {
@@ -502,7 +502,7 @@ export function ReceiptsSummaryPage() {
         label: 'Role',
         minWidthClass: 'min-w-[140px]',
         render: (row) => (
-          <span className="text-[12px] font-medium text-[#6d6d6d]">
+          <span className="text-[0.75rem] font-medium text-[#6d6d6d]">
             {row.role}
           </span>
         ),
@@ -607,7 +607,7 @@ export function ReceiptsSummaryPage() {
         label: 'Date',
         minWidthClass: 'min-w-[120px]',
         render: (row) => (
-          <span className="text-[12px] text-[#6d6d6d]">{row.dateStr}</span>
+          <span className="text-[0.75rem] text-[#6d6d6d]">{row.dateStr}</span>
         ),
       },
       {
@@ -615,7 +615,7 @@ export function ReceiptsSummaryPage() {
         label: 'Role',
         minWidthClass: 'min-w-[140px]',
         render: (row) => (
-          <span className="text-[12px] font-medium text-[#6d6d6d]">
+          <span className="text-[0.75rem] font-medium text-[#6d6d6d]">
             {row.role}
           </span>
         ),
@@ -660,23 +660,23 @@ export function ReceiptsSummaryPage() {
   );
 
   return (
-    <div className="flex w-full flex-col gap-[20px]">
+    <div className="flex w-full flex-col gap-[1.25rem]">
       {/* Page Heading + Subtitle + As-of Date */}
-      <div className="flex flex-col gap-[4px]">
-        <h1 className="font-heading-display text-[22px] font-bold leading-[28px] tracking-[-0.015em] text-[#181818] sm:text-[24px] sm:leading-[30px]">
+      <div className="flex flex-col gap-[0.25rem]">
+        <h1 className="font-heading-display text-[1.375rem] font-bold leading-[1.75rem] tracking-[-0.015em] text-[#181818] sm:text-[1.5rem] sm:leading-[1.875rem]">
           Founders &amp; Managing Trustees – Receipts Summary
         </h1>
-        <p className="text-[14px] font-normal leading-[20px] text-[#6d6d6d]">
+        <p className="text-[0.875rem] font-normal leading-[1.25rem] text-[#6d6d6d]">
           Consolidated record of receipts received through bank and cash
           contributions.
         </p>
-        <p className="text-[12px] font-normal leading-[18px] text-[#6d6d6d]">
+        <p className="text-[0.75rem] font-normal leading-[1.125rem] text-[#6d6d6d]">
           As on 21 November 2026
         </p>
       </div>
 
       {/* Five Compact KPI Cards */}
-      <div className="grid grid-cols-1 gap-[12px] sm:grid-cols-2 lg:grid-cols-5">
+      <div className="grid grid-cols-1 gap-[0.75rem] sm:grid-cols-2 lg:grid-cols-5">
         {kpiCards.map((card) => {
           const isNegative = card.percent < 0;
           const percentText = isNegative
@@ -686,15 +686,15 @@ export function ReceiptsSummaryPage() {
           return (
             <div
               key={card.label}
-              className="flex flex-col justify-between gap-[8px] rounded-[8px] border border-[#e8e8e8] bg-white px-[18px] py-[16px]"
+              className="flex flex-col justify-between gap-[0.5rem] rounded-[8px] border border-[#e8e8e8] bg-white px-[1.125rem] py-[1rem]"
             >
-              <span className="text-[12px] font-medium leading-[16px] text-[#6d6d6d]">
+              <span className="text-[0.75rem] font-medium leading-[1rem] text-[#6d6d6d]">
                 {card.label}
               </span>
-              <span className="text-[24px] font-bold leading-[30px] tabular-nums text-[#181818]">
+              <span className="text-[1.5rem] font-bold leading-[1.875rem] tabular-nums text-[#181818]">
                 {card.value}
               </span>
-              <div className="flex items-center gap-[4px] text-[12px] leading-[16px]">
+              <div className="flex items-center gap-[0.25rem] text-[0.75rem] leading-[1rem]">
                 <span
                   className={`inline-flex items-center gap-[3px] font-semibold tabular-nums ${
                     isNegative ? 'text-[#d00416]' : 'text-[#117348]'
@@ -715,14 +715,14 @@ export function ReceiptsSummaryPage() {
       </div>
 
       {/* Six Horizontal Internal Tabs + Active Tab Content */}
-      <div className="flex w-full flex-col gap-[18px]">
+      <div className="flex w-full flex-col gap-[1.125rem]">
         <div className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
           <UnderlineTabs
             tabs={RECEIPTS_TABS}
             activeTab={activeTab}
             onChange={setActiveTab}
             ariaLabel="Receipts Summary sections"
-            className="rounded-t-[8px] border-b-0 pt-[18px]"
+            className="rounded-t-[8px] border-b-0 pt-[1.125rem]"
           />
         </div>
 
@@ -732,11 +732,11 @@ export function ReceiptsSummaryPage() {
             id="panel-person-wise-receipts"
             role="tabpanel"
             aria-labelledby="tab-person-wise-receipts"
-            className="flex w-full flex-col gap-[18px]"
+            className="flex w-full flex-col gap-[1.125rem]"
           >
             <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
-              <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+              <div className="flex flex-wrap items-center justify-between gap-[0.75rem] border-b border-[#e8e8e8] px-[1.25rem] py-[1rem]">
+                <h2 className="font-heading-display text-[1.125rem] font-semibold leading-[1.5rem] tracking-[-0.01em] text-[#181818]">
                   Person-wise Receipts
                 </h2>
                 <ExportMenuButton
@@ -768,8 +768,8 @@ export function ReceiptsSummaryPage() {
             </section>
 
             <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
-              <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+              <div className="flex flex-wrap items-center justify-between gap-[0.75rem] border-b border-[#e8e8e8] px-[1.25rem] py-[1rem]">
+                <h2 className="font-heading-display text-[1.125rem] font-semibold leading-[1.5rem] tracking-[-0.01em] text-[#181818]">
                   Bank &amp; Cash Receipts by Person
                 </h2>
                 <ExportMenuButton
@@ -789,7 +789,7 @@ export function ReceiptsSummaryPage() {
                   }
                 />
               </div>
-              <div className="px-[20px] py-[18px]">
+              <div className="px-[1.25rem] py-[1.125rem]">
                 <PersonWiseStackedChart rows={personWise.rows} />
               </div>
             </section>
@@ -802,11 +802,11 @@ export function ReceiptsSummaryPage() {
             id="panel-role-wise-total"
             role="tabpanel"
             aria-labelledby="tab-role-wise-total"
-            className="grid w-full grid-cols-1 gap-[18px] lg:grid-cols-12"
+            className="grid w-full grid-cols-1 gap-[1.125rem] lg:grid-cols-12"
           >
             <section className="rounded-[8px] border border-[#e8e8e8] bg-white lg:col-span-7">
-              <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+              <div className="flex flex-wrap items-center justify-between gap-[0.75rem] border-b border-[#e8e8e8] px-[1.25rem] py-[1rem]">
+                <h2 className="font-heading-display text-[1.125rem] font-semibold leading-[1.5rem] tracking-[-0.01em] text-[#181818]">
                   Role-wise Total
                 </h2>
                 <ExportMenuButton
@@ -830,12 +830,12 @@ export function ReceiptsSummaryPage() {
             </section>
 
             <section className="rounded-[8px] border border-[#e8e8e8] bg-white lg:col-span-5">
-              <div className="flex items-center justify-between border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+              <div className="flex items-center justify-between border-b border-[#e8e8e8] px-[1.25rem] py-[1rem]">
+                <h2 className="font-heading-display text-[1.125rem] font-semibold leading-[1.5rem] tracking-[-0.01em] text-[#181818]">
                   Distribution by Role
                 </h2>
               </div>
-              <div className="px-[20px] py-[18px]">
+              <div className="px-[1.25rem] py-[1.125rem]">
                 <RoleWiseDonutChart
                   rows={roleWise.rows}
                   overallTotal={roleWise.total.totalReceived}
@@ -851,11 +851,11 @@ export function ReceiptsSummaryPage() {
             id="panel-financial-year-wise"
             role="tabpanel"
             aria-labelledby="tab-financial-year-wise"
-            className="flex w-full flex-col gap-[18px]"
+            className="flex w-full flex-col gap-[1.125rem]"
           >
             <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
-              <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+              <div className="flex flex-wrap items-center justify-between gap-[0.75rem] border-b border-[#e8e8e8] px-[1.25rem] py-[1rem]">
+                <h2 className="font-heading-display text-[1.125rem] font-semibold leading-[1.5rem] tracking-[-0.01em] text-[#181818]">
                   Financial Year-wise Receipts
                 </h2>
                 <ExportMenuButton
@@ -879,8 +879,8 @@ export function ReceiptsSummaryPage() {
             </section>
 
             <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
-              <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+              <div className="flex flex-wrap items-center justify-between gap-[0.75rem] border-b border-[#e8e8e8] px-[1.25rem] py-[1rem]">
+                <h2 className="font-heading-display text-[1.125rem] font-semibold leading-[1.5rem] tracking-[-0.01em] text-[#181818]">
                   Bank &amp; Cash Receipts by Financial Year
                 </h2>
                 <ExportMenuButton
@@ -892,7 +892,7 @@ export function ReceiptsSummaryPage() {
                   }
                 />
               </div>
-              <div className="px-[20px] py-[18px]">
+              <div className="px-[1.25rem] py-[1.125rem]">
                 <FyWiseStackedChart rows={fyWise.rows} />
               </div>
             </section>
@@ -905,11 +905,11 @@ export function ReceiptsSummaryPage() {
             id="panel-financial-year-wise-person-wise"
             role="tabpanel"
             aria-labelledby="tab-financial-year-wise-person-wise"
-            className="flex w-full flex-col gap-[18px]"
+            className="flex w-full flex-col gap-[1.125rem]"
           >
             <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
-              <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+              <div className="flex flex-wrap items-center justify-between gap-[0.75rem] border-b border-[#e8e8e8] px-[1.25rem] py-[1rem]">
+                <h2 className="font-heading-display text-[1.125rem] font-semibold leading-[1.5rem] tracking-[-0.01em] text-[#181818]">
                   Financial Year-wise Person-wise
                 </h2>
                 <ExportMenuButton
@@ -941,8 +941,8 @@ export function ReceiptsSummaryPage() {
             </section>
 
             <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
-              <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+              <div className="flex flex-wrap items-center justify-between gap-[0.75rem] border-b border-[#e8e8e8] px-[1.25rem] py-[1rem]">
+                <h2 className="font-heading-display text-[1.125rem] font-semibold leading-[1.5rem] tracking-[-0.01em] text-[#181818]">
                   Person-wise Contributions Across Financial Years
                 </h2>
                 <ExportMenuButton
@@ -962,7 +962,7 @@ export function ReceiptsSummaryPage() {
                   }
                 />
               </div>
-              <div className="px-[20px] py-[18px]">
+              <div className="px-[1.25rem] py-[1.125rem]">
                 <PersonWiseFyGroupedChart data={personFyWise.chartData} />
               </div>
             </section>
@@ -978,12 +978,12 @@ export function ReceiptsSummaryPage() {
             className="w-full"
           >
             <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
-              <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <div className="flex flex-1 flex-wrap items-center gap-[10px]">
+              <div className="flex flex-wrap items-center justify-between gap-[0.75rem] border-b border-[#e8e8e8] px-[1.25rem] py-[1rem]">
+                <div className="flex flex-1 flex-wrap items-center gap-[0.625rem]">
                   <div className="relative min-w-[200px] flex-1 sm:max-w-[250px]">
                     <Search
                       aria-hidden="true"
-                      className="pointer-events-none absolute left-[12px] top-1/2 size-[15px] -translate-y-1/2 text-[#6d6d6d]"
+                      className="pointer-events-none absolute left-[0.75rem] top-1/2 size-[15px] -translate-y-1/2 text-[#6d6d6d]"
                     />
                     <input
                       type="text"
@@ -994,7 +994,7 @@ export function ReceiptsSummaryPage() {
                       }}
                       placeholder="Search name, ref or cheque..."
                       aria-label="Search bank receipts"
-                      className="h-[38px] w-full rounded-[8px] border border-[#e8e8e8] bg-white pl-[36px] pr-[12px] text-[12px] font-normal text-[#181818] placeholder:text-[#6d6d6d] focus:border-[#b23801] focus:outline-none"
+                      className="h-[38px] w-full rounded-[8px] border border-[#e8e8e8] bg-white pl-[2.25rem] pr-[0.75rem] text-[0.75rem] font-normal text-[#181818] placeholder:text-[#6d6d6d] focus:border-[#b23801] focus:outline-none"
                     />
                   </div>
 
@@ -1084,12 +1084,12 @@ export function ReceiptsSummaryPage() {
             className="w-full"
           >
             <section className="w-full rounded-[8px] border border-[#e8e8e8] bg-white">
-              <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[16px]">
-                <div className="flex flex-1 flex-wrap items-center gap-[10px]">
+              <div className="flex flex-wrap items-center justify-between gap-[0.75rem] border-b border-[#e8e8e8] px-[1.25rem] py-[1rem]">
+                <div className="flex flex-1 flex-wrap items-center gap-[0.625rem]">
                   <div className="relative min-w-[200px] flex-1 sm:max-w-[230px]">
                     <Search
                       aria-hidden="true"
-                      className="pointer-events-none absolute left-[12px] top-1/2 size-[15px] -translate-y-1/2 text-[#6d6d6d]"
+                      className="pointer-events-none absolute left-[0.75rem] top-1/2 size-[15px] -translate-y-1/2 text-[#6d6d6d]"
                     />
                     <input
                       type="text"
@@ -1100,7 +1100,7 @@ export function ReceiptsSummaryPage() {
                       }}
                       placeholder="Search name, sub head..."
                       aria-label="Search cash receipts"
-                      className="h-[38px] w-full rounded-[8px] border border-[#e8e8e8] bg-white pl-[36px] pr-[12px] text-[12px] font-normal text-[#181818] placeholder:text-[#6d6d6d] focus:border-[#b23801] focus:outline-none"
+                      className="h-[38px] w-full rounded-[8px] border border-[#e8e8e8] bg-white pl-[2.25rem] pr-[0.75rem] text-[0.75rem] font-normal text-[#181818] placeholder:text-[#6d6d6d] focus:border-[#b23801] focus:outline-none"
                     />
                   </div>
 

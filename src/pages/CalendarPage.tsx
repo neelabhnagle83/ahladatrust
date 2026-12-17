@@ -241,14 +241,14 @@ export function CalendarPage() {
   };
 
   return (
-    <div className="flex w-full flex-col gap-[20px]">
+    <div className="flex w-full flex-col gap-[1.25rem]">
       {/* Page Header */}
-      <div className="flex flex-wrap items-center justify-between gap-[12px]">
-        <div className="flex flex-col gap-[4px]">
-          <h1 className="font-heading-display text-[22px] font-bold leading-[28px] tracking-[-0.015em] text-[#181818] sm:text-[24px] sm:leading-[30px]">
+      <div className="flex flex-wrap items-center justify-between gap-[0.75rem]">
+        <div className="flex flex-col gap-[0.25rem]">
+          <h1 className="font-heading-display text-[1.375rem] font-bold leading-[1.75rem] tracking-[-0.015em] text-[#181818] sm:text-[1.5rem] sm:leading-[1.875rem]">
             Calendar
           </h1>
-          <p className="text-[14px] font-normal leading-[20px] text-[#6d6d6d]">
+          <p className="text-[0.875rem] font-normal leading-[1.25rem] text-[#6d6d6d]">
             Manage meals, special meals and events.
           </p>
         </div>
@@ -260,7 +260,7 @@ export function CalendarPage() {
               formatDateIso(viewedYear, viewedMonth, cursorDate.getDate())
             )
           }
-          className="inline-flex h-[38px] cursor-pointer items-center gap-[8px] rounded-[8px] border border-[#b23801] bg-white px-[16px] text-[12px] font-semibold leading-[18px] text-[#b23801] transition-colors hover:bg-[#fff9f2]"
+          className="inline-flex h-[38px] cursor-pointer items-center gap-[0.5rem] rounded-[8px] border border-[#b23801] bg-white px-[1rem] text-[0.75rem] font-semibold leading-[1.125rem] text-[#b23801] transition-colors hover:bg-[#fff9f2]"
         >
           <Plus className="size-[16px]" />
           <span>Add Event</span>
@@ -268,12 +268,12 @@ export function CalendarPage() {
       </div>
 
       {/* Main Grid: Calendar (Left) + Upcoming Events & Activities (Right) */}
-      <div className="grid grid-cols-1 items-start gap-[16px] xl:grid-cols-12">
+      <div className="grid grid-cols-1 items-start gap-[1rem] xl:grid-cols-12">
         {/* Calendar Card */}
-        <section className="rounded-[8px] border border-[#e8e8e8] bg-white p-[12px] xl:col-span-8">
+        <section className="rounded-[8px] border border-[#e8e8e8] bg-white p-[0.75rem] xl:col-span-8">
           {/* Calendar Toolbar */}
-          <div className="mb-[12px] flex flex-wrap items-center justify-between gap-[12px]">
-            <div className="flex items-center gap-[10px]">
+          <div className="mb-[0.75rem] flex flex-wrap items-center justify-between gap-[0.75rem]">
+            <div className="flex items-center gap-[0.625rem]">
               <button
                 type="button"
                 onClick={handlePrev}
@@ -284,7 +284,7 @@ export function CalendarPage() {
               >
                 <ChevronLeft className="size-[16px]" />
               </button>
-              <h2 className="font-heading-display min-w-[155px] text-center text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+              <h2 className="font-heading-display min-w-[155px] text-center text-[1.125rem] font-semibold leading-[1.5rem] tracking-[-0.01em] text-[#181818]">
                 {headerTitle}
               </h2>
               <button
@@ -305,7 +305,7 @@ export function CalendarPage() {
               <button
                 type="button"
                 onClick={() => setViewMode('month')}
-                className={`cursor-pointer rounded-[6px] px-[14px] py-[6px] text-[12px] leading-[16px] transition-colors ${
+                className={`cursor-pointer rounded-[6px] px-[0.875rem] py-[0.375rem] text-[0.75rem] leading-[1rem] transition-colors ${
                   viewMode === 'month'
                     ? 'bg-[#b23801] font-semibold text-white'
                     : 'font-medium text-[#5b5b5b] hover:text-[#181818]'
@@ -316,7 +316,7 @@ export function CalendarPage() {
               <button
                 type="button"
                 onClick={() => setViewMode('week')}
-                className={`cursor-pointer rounded-[6px] px-[14px] py-[6px] text-[12px] leading-[16px] transition-colors ${
+                className={`cursor-pointer rounded-[6px] px-[0.875rem] py-[0.375rem] text-[0.75rem] leading-[1rem] transition-colors ${
                   viewMode === 'week'
                     ? 'bg-[#b23801] font-semibold text-white'
                     : 'font-medium text-[#5b5b5b] hover:text-[#181818]'
@@ -335,7 +335,7 @@ export function CalendarPage() {
                 {WEEKDAYS.map((day) => (
                   <div
                     key={day}
-                    className="py-[10px] text-center text-[12px] font-semibold leading-[16px] text-[#181818]"
+                    className="py-[0.625rem] text-center text-[0.75rem] font-semibold leading-[1rem] text-[#181818]"
                   >
                     {day}
                   </div>
@@ -356,12 +356,12 @@ export function CalendarPage() {
                         key={cell.dateIso}
                         type="button"
                         onClick={() => openModalForDate(cell.dateIso)}
-                        className={`flex min-h-[100px] cursor-pointer flex-col justify-between bg-white p-[10px] text-left transition-colors hover:bg-[#fffbfa] ${
+                        className={`flex min-h-[100px] cursor-pointer flex-col justify-between bg-white p-[0.625rem] text-left transition-colors hover:bg-[#fffbfa] ${
                           !isLastCol ? 'border-r border-[#e8e8e8]' : ''
                         } ${!isLastRow ? 'border-b border-[#e8e8e8]' : ''}`}
                       >
                         <span
-                          className={`text-[12px] leading-[16px] tabular-nums ${
+                          className={`text-[0.75rem] leading-[1rem] tabular-nums ${
                             isHighlightDay
                               ? 'font-bold text-[#b23801]'
                               : cell.inCurrentMonth
@@ -372,18 +372,18 @@ export function CalendarPage() {
                           {cell.dayNumber}
                         </span>
 
-                        <div className="mt-[8px] flex w-full justify-center">
+                        <div className="mt-[0.5rem] flex w-full justify-center">
                           {event ? (
                             <span
                               title={event.description}
-                              className={`inline-flex max-w-full items-center justify-center truncate rounded-[999px] px-[8px] py-[3px] text-[10px] font-semibold leading-[14px] ${getBadgeVariantClasses(
+                              className={`inline-flex max-w-full items-center justify-center truncate rounded-[999px] px-[0.5rem] py-[3px] text-[0.625rem] font-semibold leading-[0.875rem] ${getBadgeVariantClasses(
                                 event.variant
                               )}`}
                             >
                               {event.badgeLabel}
                             </span>
                           ) : (
-                            <span className="inline-flex items-center justify-center rounded-[999px] bg-[#f4f3f1] px-[10px] py-[3px] text-[10px] font-medium leading-[14px] text-[#3b332f]">
+                            <span className="inline-flex items-center justify-center rounded-[999px] bg-[#f4f3f1] px-[0.625rem] py-[3px] text-[0.625rem] font-medium leading-[0.875rem] text-[#3b332f]">
                               2 Meals
                             </span>
                           )}
@@ -403,13 +403,13 @@ export function CalendarPage() {
                         key={cell.dateIso}
                         type="button"
                         onClick={() => openModalForDate(cell.dateIso)}
-                        className={`flex min-h-[180px] cursor-pointer flex-col justify-between bg-white p-[12px] text-left transition-colors hover:bg-[#fffbfa] ${
+                        className={`flex min-h-[180px] cursor-pointer flex-col justify-between bg-white p-[0.75rem] text-left transition-colors hover:bg-[#fffbfa] ${
                           !isLastCol ? 'border-r border-[#e8e8e8]' : ''
                         }`}
                       >
-                        <div className="flex flex-col gap-[6px]">
+                        <div className="flex flex-col gap-[0.375rem]">
                           <span
-                            className={`text-[14px] font-semibold leading-[20px] tabular-nums ${
+                            className={`text-[0.875rem] font-semibold leading-[1.25rem] tabular-nums ${
                               cell.inCurrentMonth
                                 ? 'text-[#181818]'
                                 : 'text-[#9b9b9b]'
@@ -418,27 +418,27 @@ export function CalendarPage() {
                             {cell.dayNumber}
                           </span>
                           {event ? (
-                            <p className="text-[12px] font-normal leading-[18px] text-[#6d6d6d]">
+                            <p className="text-[0.75rem] font-normal leading-[1.125rem] text-[#6d6d6d]">
                               {event.description}
                             </p>
                           ) : (
-                            <p className="text-[12px] font-normal leading-[18px] text-[#6d6d6d]">
+                            <p className="text-[0.75rem] font-normal leading-[1.125rem] text-[#6d6d6d]">
                               Regular daily lunch &amp; dinner service
                             </p>
                           )}
                         </div>
 
-                        <div className="mt-[12px] flex w-full justify-center">
+                        <div className="mt-[0.75rem] flex w-full justify-center">
                           {event ? (
                             <span
-                              className={`inline-flex max-w-full items-center justify-center truncate rounded-[999px] px-[8px] py-[3px] text-[10px] font-semibold leading-[14px] ${getBadgeVariantClasses(
+                              className={`inline-flex max-w-full items-center justify-center truncate rounded-[999px] px-[0.5rem] py-[3px] text-[0.625rem] font-semibold leading-[0.875rem] ${getBadgeVariantClasses(
                                 event.variant
                               )}`}
                             >
                               {event.badgeLabel}
                             </span>
                           ) : (
-                            <span className="inline-flex items-center justify-center rounded-[999px] bg-[#f4f3f1] px-[10px] py-[3px] text-[10px] font-medium leading-[14px] text-[#3b332f]">
+                            <span className="inline-flex items-center justify-center rounded-[999px] bg-[#f4f3f1] px-[0.625rem] py-[3px] text-[0.625rem] font-medium leading-[0.875rem] text-[#3b332f]">
                               2 Meals
                             </span>
                           )}
@@ -453,22 +453,22 @@ export function CalendarPage() {
         </section>
 
         {/* Right Panel: Upcoming Events & Activities */}
-        <aside className="rounded-[8px] border border-[#e8e8e8] bg-white p-[12px] xl:col-span-4">
-          <div className="mb-[12px] flex items-center justify-between gap-[10px]">
-            <h2 className="font-heading-display text-[18px] font-semibold leading-[24px] tracking-[-0.01em] text-[#181818]">
+        <aside className="rounded-[8px] border border-[#e8e8e8] bg-white p-[0.75rem] xl:col-span-4">
+          <div className="mb-[0.75rem] flex items-center justify-between gap-[0.625rem]">
+            <h2 className="font-heading-display text-[1.125rem] font-semibold leading-[1.5rem] tracking-[-0.01em] text-[#181818]">
               Upcoming Events &amp; Activities
             </h2>
             <button
               type="button"
               onClick={() => setShowAllUpcoming((prev) => !prev)}
-              className="inline-flex shrink-0 cursor-pointer items-center gap-[4px] text-[12px] font-semibold text-[#b23801] transition-colors hover:underline"
+              className="inline-flex shrink-0 cursor-pointer items-center gap-[0.25rem] text-[0.75rem] font-semibold text-[#b23801] transition-colors hover:underline"
             >
               <span>{showAllUpcoming ? 'Show month' : 'View all'}</span>
               <ArrowRight className="size-[14px]" />
             </button>
           </div>
 
-          <div className="flex flex-col gap-[8px]">
+          <div className="flex flex-col gap-[0.5rem]">
             {upcomingEvents.map((evt) => {
               const [y, m, d] = evt.dateIso.split('-').map(Number);
               const dayStr = String(d).padStart(2, '0');
@@ -483,26 +483,26 @@ export function CalendarPage() {
                       setCursorDate(new Date(y, m - 1, d));
                     }
                   }}
-                  className="flex w-full cursor-pointer items-center gap-[10px] rounded-[8px] border border-[#e8e8e8] bg-white p-[10px] text-left transition-colors hover:bg-[#fffbfa]"
+                  className="flex w-full cursor-pointer items-center gap-[0.625rem] rounded-[8px] border border-[#e8e8e8] bg-white p-[0.625rem] text-left transition-colors hover:bg-[#fffbfa]"
                 >
                   <div className="flex size-[44px] shrink-0 flex-col items-center justify-center rounded-[8px] bg-[#f4f3f1]">
-                    <span className="text-[14px] font-bold leading-[16px] tabular-nums text-[#181818]">
+                    <span className="text-[0.875rem] font-bold leading-[1rem] tabular-nums text-[#181818]">
                       {dayStr}
                     </span>
-                    <span className="text-[10px] font-medium leading-[12px] text-[#6d6d6d]">
+                    <span className="text-[0.625rem] font-medium leading-[0.75rem] text-[#6d6d6d]">
                       {monthStr}
                     </span>
                   </div>
 
-                  <div className="flex min-w-0 flex-1 flex-col gap-[4px]">
+                  <div className="flex min-w-0 flex-1 flex-col gap-[0.25rem]">
                     <span
-                      className={`inline-flex w-fit items-center rounded-[999px] px-[8px] py-[2px] text-[10px] font-semibold leading-[14px] ${getBadgeVariantClasses(
+                      className={`inline-flex w-fit items-center rounded-[999px] px-[0.5rem] py-[2px] text-[0.625rem] font-semibold leading-[0.875rem] ${getBadgeVariantClasses(
                         evt.variant
                       )}`}
                     >
                       {evt.badgeLabel}
                     </span>
-                    <p className="truncate text-[12px] font-normal leading-[18px] text-[#5b5b5b]">
+                    <p className="truncate text-[0.75rem] font-normal leading-[1.125rem] text-[#5b5b5b]">
                       {evt.description}
                     </p>
                   </div>
@@ -519,13 +519,13 @@ export function CalendarPage() {
           role="dialog"
           aria-modal="true"
           aria-labelledby="calendar-event-modal-title"
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/30 p-[16px]"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/30 p-[1rem]"
         >
-          <div className="w-full max-w-[440px] rounded-[8px] border border-[#e8e8e8] bg-white p-[20px] shadow-xl">
-            <div className="mb-[16px] flex items-center justify-between">
+          <div className="w-full max-w-[440px] rounded-[8px] border border-[#e8e8e8] bg-white p-[1.25rem] shadow-xl">
+            <div className="mb-[1rem] flex items-center justify-between">
               <h2
                 id="calendar-event-modal-title"
-                className="font-heading-display text-[18px] font-semibold leading-[24px] text-[#181818]"
+                className="font-heading-display text-[1.125rem] font-semibold leading-[1.5rem] text-[#181818]"
               >
                 {eventsByDate.has(draftDate)
                   ? 'Update Special Meal / Event'
@@ -535,17 +535,17 @@ export function CalendarPage() {
                 type="button"
                 onClick={() => setModalOpen(false)}
                 aria-label="Close modal"
-                className="cursor-pointer rounded-[6px] p-[4px] text-[#6d6d6d] hover:bg-[#fff9f2] hover:text-[#181818]"
+                className="cursor-pointer rounded-[6px] p-[0.25rem] text-[#6d6d6d] hover:bg-[#fff9f2] hover:text-[#181818]"
               >
                 <X className="size-[18px]" />
               </button>
             </div>
 
-            <form onSubmit={handleSaveEvent} className="flex flex-col gap-[14px]">
-              <div className="flex flex-col gap-[6px]">
+            <form onSubmit={handleSaveEvent} className="flex flex-col gap-[0.875rem]">
+              <div className="flex flex-col gap-[0.375rem]">
                 <label
                   htmlFor="event-date"
-                  className="text-[12px] font-semibold text-[#5b5b5b]"
+                  className="text-[0.75rem] font-semibold text-[#5b5b5b]"
                 >
                   Date
                 </label>
@@ -555,14 +555,14 @@ export function CalendarPage() {
                   value={draftDate}
                   onChange={(e) => setDraftDate(e.target.value)}
                   required
-                  className="h-[38px] rounded-[8px] border border-[#e8e8e8] px-[12px] text-[14px] text-[#181818] focus:border-[#b23801] focus:outline-none"
+                  className="h-[38px] rounded-[8px] border border-[#e8e8e8] px-[0.75rem] text-[0.875rem] text-[#181818] focus:border-[#b23801] focus:outline-none"
                 />
               </div>
 
-              <div className="flex flex-col gap-[6px]">
+              <div className="flex flex-col gap-[0.375rem]">
                 <label
                   htmlFor="event-preset"
-                  className="text-[12px] font-semibold text-[#5b5b5b]"
+                  className="text-[0.75rem] font-semibold text-[#5b5b5b]"
                 >
                   Event / Special Day Type
                 </label>
@@ -578,7 +578,7 @@ export function CalendarPage() {
                       handlePresetChange(e.target.value);
                     }
                   }}
-                  className="h-[38px] rounded-[8px] border border-[#e8e8e8] bg-white px-[12px] text-[14px] text-[#181818] focus:border-[#b23801] focus:outline-none"
+                  className="h-[38px] rounded-[8px] border border-[#e8e8e8] bg-white px-[0.75rem] text-[0.875rem] text-[#181818] focus:border-[#b23801] focus:outline-none"
                 >
                   {EVENT_TYPE_PRESETS.map((p) => (
                     <option key={p.label} value={p.label}>
@@ -589,10 +589,10 @@ export function CalendarPage() {
                 </select>
               </div>
 
-              <div className="flex flex-col gap-[6px]">
+              <div className="flex flex-col gap-[0.375rem]">
                 <label
                   htmlFor="event-label"
-                  className="text-[12px] font-semibold text-[#5b5b5b]"
+                  className="text-[0.75rem] font-semibold text-[#5b5b5b]"
                 >
                   Badge Title
                 </label>
@@ -603,14 +603,14 @@ export function CalendarPage() {
                   onChange={(e) => setDraftLabel(e.target.value)}
                   placeholder="e.g. Special Meal, Birthday"
                   required
-                  className="h-[38px] rounded-[8px] border border-[#e8e8e8] px-[12px] text-[14px] text-[#181818] focus:border-[#b23801] focus:outline-none"
+                  className="h-[38px] rounded-[8px] border border-[#e8e8e8] px-[0.75rem] text-[0.875rem] text-[#181818] focus:border-[#b23801] focus:outline-none"
                 />
               </div>
 
-              <div className="flex flex-col gap-[6px]">
+              <div className="flex flex-col gap-[0.375rem]">
                 <label
                   htmlFor="event-description"
-                  className="text-[12px] font-semibold text-[#5b5b5b]"
+                  className="text-[0.75rem] font-semibold text-[#5b5b5b]"
                 >
                   Details
                 </label>
@@ -620,16 +620,16 @@ export function CalendarPage() {
                   value={draftDescription}
                   onChange={(e) => setDraftDescription(e.target.value)}
                   placeholder="e.g. Special meal sponsored by well-wisher"
-                  className="h-[38px] rounded-[8px] border border-[#e8e8e8] px-[12px] text-[14px] text-[#181818] focus:border-[#b23801] focus:outline-none"
+                  className="h-[38px] rounded-[8px] border border-[#e8e8e8] px-[0.75rem] text-[0.875rem] text-[#181818] focus:border-[#b23801] focus:outline-none"
                 />
               </div>
 
-              <div className="mt-[4px] flex items-center justify-between gap-[10px]">
+              <div className="mt-[0.25rem] flex items-center justify-between gap-[0.625rem]">
                 {eventsByDate.has(draftDate) ? (
                   <button
                     type="button"
                     onClick={() => handleRemoveEvent(draftDate)}
-                    className="cursor-pointer rounded-[8px] border border-[#e8e8e8] px-[12px] py-[8px] text-[12px] font-semibold text-[#d00416] hover:bg-[#fff5f5]"
+                    className="cursor-pointer rounded-[8px] border border-[#e8e8e8] px-[0.75rem] py-[0.5rem] text-[0.75rem] font-semibold text-[#d00416] hover:bg-[#fff5f5]"
                   >
                     Revert to 2 Meals
                   </button>
@@ -637,17 +637,17 @@ export function CalendarPage() {
                   <span />
                 )}
 
-                <div className="flex items-center gap-[8px]">
+                <div className="flex items-center gap-[0.5rem]">
                   <button
                     type="button"
                     onClick={() => setModalOpen(false)}
-                    className="cursor-pointer rounded-[8px] border border-[#e8e8e8] bg-white px-[14px] py-[8px] text-[12px] font-semibold text-[#5b5b5b] hover:bg-[#fff9f2]"
+                    className="cursor-pointer rounded-[8px] border border-[#e8e8e8] bg-white px-[0.875rem] py-[0.5rem] text-[0.75rem] font-semibold text-[#5b5b5b] hover:bg-[#fff9f2]"
                   >
                     Cancel
                   </button>
                   <button
                     type="submit"
-                    className="cursor-pointer rounded-[8px] bg-[#b23801] px-[16px] py-[8px] text-[12px] font-semibold text-white hover:bg-[#962e00]"
+                    className="cursor-pointer rounded-[8px] bg-[#b23801] px-[1rem] py-[0.5rem] text-[0.75rem] font-semibold text-white hover:bg-[#962e00]"
                   >
                     Save Event
                   </button>

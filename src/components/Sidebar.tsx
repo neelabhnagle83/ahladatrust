@@ -64,7 +64,7 @@ export function Sidebar({
         key={item.id}
         type="button"
         onClick={() => handleSelect(item.id)}
-        className={`flex w-full cursor-pointer items-center gap-[10px] rounded-[8.571px] px-[12px] py-[13px] text-left transition-colors ${
+        className={`flex w-full cursor-pointer items-center gap-[0.625rem] rounded-[8.571px] px-[0.75rem] py-[0.8125rem] text-left transition-colors ${
           isActive
             ? 'bg-[#fedfbb3d] font-semibold text-[#b23801]'
             : 'font-normal text-[#6d6d6d] hover:bg-[#fff9f2] hover:text-[#181818]'
@@ -77,7 +77,7 @@ export function Sidebar({
           className="size-[17.143px] shrink-0"
           style={isActive ? { filter: ACTIVE_BRAND_ICON_FILTER } : undefined}
         />
-        <span className="whitespace-nowrap text-[14px] leading-[20px]">
+        <span className="whitespace-nowrap text-[0.875rem] leading-[1.25rem]">
           {item.label}
         </span>
       </button>
@@ -101,8 +101,8 @@ export function Sidebar({
         }`}
       >
         {/* Trust logo area */}
-        <div className="flex h-[80px] w-full shrink-0 items-center justify-between border-b border-[#e8e8e8] px-[18px]">
-          <div className="flex items-center gap-[13px] overflow-hidden">
+        <div className="flex h-[80px] w-full shrink-0 items-center justify-between border-b border-[#e8e8e8] px-[1.125rem]">
+          <div className="flex items-center gap-[0.8125rem] overflow-hidden">
             <div className="relative size-[40px] shrink-0">
               <div className="pointer-events-none absolute inset-0 overflow-hidden">
                 <img
@@ -113,10 +113,10 @@ export function Sidebar({
               </div>
             </div>
             <div className="flex flex-col items-start whitespace-nowrap">
-              <p className="text-[18px] font-medium leading-[27px] text-[#181818]">
+              <p className="text-[1.125rem] font-medium leading-[1.6875rem] text-[#181818]">
                 Aapannahastham
               </p>
-              <p className="text-[14px] font-medium leading-[20.9px] text-[#5b5b5b]">
+              <p className="text-[0.875rem] font-medium leading-[1.30625rem] text-[#5b5b5b]">
                 Trust Admin
               </p>
             </div>
@@ -126,7 +126,7 @@ export function Sidebar({
             type="button"
             onClick={onCloseMobile}
             aria-label="Close navigation menu"
-            className="rounded-[8px] p-[6px] text-[#6d6d6d] hover:bg-[#fff9f2] hover:text-[#181818] lg:hidden"
+            className="rounded-[8px] p-[0.375rem] text-[#6d6d6d] hover:bg-[#fff9f2] hover:text-[#181818] lg:hidden"
           >
             <X className="size-[18px]" />
           </button>
@@ -135,23 +135,23 @@ export function Sidebar({
         {/* Primary navigation */}
         <nav
           aria-label="Admin Panel navigation"
-          className="flex flex-1 flex-col gap-[8px] overflow-y-auto border-r border-[#2424241a] px-[12px] pb-[24px] pt-[16px]"
+          className="flex flex-1 flex-col gap-[0.5rem] overflow-y-auto border-r border-[#2424241a] px-[0.75rem] pb-[1.5rem] pt-[1rem]"
         >
           {TOP_NAV_ITEMS.map(renderSimpleItem)}
 
           {/* Financial Records with 5 expandable subtabs */}
-          <div className="flex flex-col gap-[6px]">
+          <div className="flex flex-col gap-[0.375rem]">
             <button
               type="button"
               onClick={onToggleFinance}
               aria-expanded={financeExpanded}
-              className={`flex w-full cursor-pointer items-center justify-between rounded-[8.571px] px-[12px] py-[13px] text-left transition-colors ${
+              className={`flex w-full cursor-pointer items-center justify-between rounded-[8.571px] px-[0.75rem] py-[0.8125rem] text-left transition-colors ${
                 isFinancialRecordsActive
                   ? 'bg-[#fff9f2] font-semibold text-[#b23801]'
                   : 'font-normal text-[#6d6d6d] hover:bg-[#fff9f2] hover:text-[#181818]'
               }`}
             >
-              <span className="flex items-center gap-[10px]">
+              <span className="flex items-center gap-[0.625rem]">
                 <img
                   src={documentIcon}
                   alt=""
@@ -160,7 +160,7 @@ export function Sidebar({
                     isFinancialRecordsActive ? '' : 'grayscale opacity-75'
                   }`}
                 />
-                <span className="whitespace-nowrap text-[14px] leading-[20px]">
+                <span className="whitespace-nowrap text-[0.875rem] leading-[1.25rem]">
                   Financial Records
                 </span>
               </span>
@@ -177,7 +177,7 @@ export function Sidebar({
               <div
                 role="group"
                 aria-label="Financial Records subtabs"
-                className="ml-[16px] flex flex-col gap-[4px] border-l border-[#e8e8e8] pl-[10px]"
+                className="ml-[1rem] flex flex-col gap-[0.25rem] border-l border-[#e8e8e8] pl-[0.625rem]"
               >
                 {FINANCE_SUBTABS.map((subtab) => {
                   const isSubtabActive = activeSection === subtab.id;
@@ -186,7 +186,7 @@ export function Sidebar({
                       key={subtab.id}
                       type="button"
                       onClick={() => handleSelect(subtab.id)}
-                      className={`w-full cursor-pointer rounded-[8.571px] px-[10px] py-[9px] text-left text-[12px] leading-[18px] transition-colors ${
+                      className={`w-full cursor-pointer rounded-[8.571px] px-[0.625rem] py-[0.5625rem] text-left text-[0.75rem] leading-[1.125rem] transition-colors ${
                         isSubtabActive
                           ? 'bg-[#fedfbb3d] font-semibold text-[#b23801]'
                           : 'font-medium text-[#6d6d6d] hover:bg-[#fff9f2] hover:text-[#181818]'

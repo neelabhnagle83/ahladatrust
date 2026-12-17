@@ -126,7 +126,7 @@ export function ContributionPlanningPage() {
         label: 'Role',
         minWidthClass: 'min-w-[170px]',
         render: (row) => (
-          <span className="text-[12px] font-medium text-[#6d6d6d]">
+          <span className="text-[0.75rem] font-medium text-[#6d6d6d]">
             {row.role}
           </span>
         ),
@@ -174,7 +174,7 @@ export function ContributionPlanningPage() {
         label: 'Role',
         minWidthClass: 'min-w-[160px]',
         render: (row) => (
-          <span className="text-[12px] font-medium text-[#6d6d6d]">
+          <span className="text-[0.75rem] font-medium text-[#6d6d6d]">
             {row.role}
           </span>
         ),
@@ -233,7 +233,7 @@ export function ContributionPlanningPage() {
         minWidthClass: 'w-[175px] min-w-[175px]',
         stickyClass: 'sticky left-0',
         render: (row) => (
-          <span className="text-[12px] font-medium text-[#6d6d6d]">
+          <span className="text-[0.75rem] font-medium text-[#6d6d6d]">
             {row.role}
           </span>
         ),
@@ -358,7 +358,7 @@ export function ContributionPlanningPage() {
         label: 'Role',
         minWidthClass: 'min-w-[155px]',
         render: (row) => (
-          <span className="text-[12px] font-medium text-[#6d6d6d]">
+          <span className="text-[0.75rem] font-medium text-[#6d6d6d]">
             {row.role}
           </span>
         ),
@@ -421,13 +421,13 @@ export function ContributionPlanningPage() {
   );
 
   return (
-    <div className="flex w-full flex-col gap-[20px]">
+    <div className="flex w-full flex-col gap-[1.25rem]">
       {/* Page Heading & Subtitle */}
-      <div className="flex flex-col gap-[4px]">
-        <h1 className="font-heading-display text-[22px] font-bold leading-[28px] tracking-[-0.015em] text-[#181818] sm:text-[24px] sm:leading-[30px]">
+      <div className="flex flex-col gap-[0.25rem]">
+        <h1 className="font-heading-display text-[1.375rem] font-bold leading-[1.75rem] tracking-[-0.015em] text-[#181818] sm:text-[1.5rem] sm:leading-[1.875rem]">
           Founders &amp; Managing Trustees: Contribution Planning
         </h1>
-        <p className="text-[12px] font-medium leading-[18px] text-[#6d6d6d]">
+        <p className="text-[0.75rem] font-medium leading-[1.125rem] text-[#6d6d6d]">
           As on 21 November 2026
         </p>
       </div>
@@ -439,7 +439,7 @@ export function ContributionPlanningPage() {
           activeTab={activeTab}
           onChange={setActiveTab}
           ariaLabel="Contribution Planning sections"
-          className="rounded-t-[8px] pt-[18px]"
+          className="rounded-t-[8px] pt-[1.125rem]"
         />
 
         <div
@@ -450,7 +450,7 @@ export function ContributionPlanningPage() {
         >
           {activeTab === 'budget-by-period' ? (
             <>
-              <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[20px]">
+              <div className="flex flex-wrap items-center justify-between gap-[0.75rem] border-b border-[#e8e8e8] px-[1.25rem] py-[1.25rem]">
                 <PeriodSelect
                   id="budget-period-select"
                   ariaLabel="Select Period"
@@ -487,7 +487,7 @@ export function ContributionPlanningPage() {
 
           {activeTab === 'receipts-by-period' ? (
             <>
-              <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[20px]">
+              <div className="flex flex-wrap items-center justify-between gap-[0.75rem] border-b border-[#e8e8e8] px-[1.25rem] py-[1.25rem]">
                 <PeriodSelect
                   id="receipts-period-select"
                   ariaLabel="Reporting Period"
@@ -512,7 +512,7 @@ export function ContributionPlanningPage() {
 
           {activeTab === 'contribution-plan' ? (
             <>
-              <div className="flex flex-wrap items-center justify-between gap-[12px] border-b border-[#e8e8e8] px-[20px] py-[20px]">
+              <div className="flex flex-wrap items-center justify-between gap-[0.75rem] border-b border-[#e8e8e8] px-[1.25rem] py-[1.25rem]">
                 <PeriodSelect
                   id="contribution-plan-period-select"
                   ariaLabel="Select Contribution Period"
@@ -558,8 +558,8 @@ export function ContributionPlanningPage() {
                 embedded
                 tableAriaLabel="Position as on Today consolidated table"
               />
-              <div className="rounded-b-[8px] border-t border-[#e8e8e8] bg-white px-[20px] py-[12px]">
-                <p className="text-[12px] font-normal leading-[18px] text-[#6d6d6d]">
+              <div className="rounded-b-[8px] border-t border-[#e8e8e8] bg-white px-[1.25rem] py-[0.75rem]">
+                <p className="text-[0.75rem] font-normal leading-[1.125rem] text-[#6d6d6d]">
                   Positive balance = still to contribute. Negative balance =
                   contributed more than the share.
                 </p>
