@@ -100,7 +100,7 @@ export function ReportTable<T>({
                   <TableHead
                     key={col.key}
                     scope="col"
-                    className={`whitespace-nowrap px-[14px] py-[11px] align-middle text-[12px] font-semibold leading-[16px] tracking-[0.01em] text-[#181818] first:pl-[20px] last:pr-[20px] ${alignClass} ${col.minWidthClass ?? ''} ${stickyHeaderClasses} ${getDividerClass(col)}`}
+                    className={`whitespace-nowrap px-[20px] py-[12px] align-middle text-[12px] font-semibold leading-[16px] tracking-[0.01em] text-[#181818] first:pl-[24px] last:pr-[24px] ${alignClass} ${col.minWidthClass ?? ''} ${stickyHeaderClasses} ${getDividerClass(col)}`}
                   >
                     {col.label}
                   </TableHead>
@@ -140,7 +140,7 @@ export function ReportTable<T>({
                     return (
                       <TableCell
                         key={col.key}
-                        className={`${col.allowWrap ? 'whitespace-normal break-words' : 'whitespace-nowrap'} px-[14px] py-[13px] align-middle text-[14px] font-normal leading-[20px] tabular-nums text-[#2b2b2b] first:pl-[20px] last:pr-[20px] ${alignClass} ${col.minWidthClass ?? ''} ${stickyCellClasses} ${getDividerClass(col)}`}
+                        className={`${col.allowWrap ? 'whitespace-normal break-words' : 'whitespace-nowrap'} px-[20px] py-[14px] align-middle text-[14px] font-normal leading-[20px] tabular-nums text-[#2b2b2b] first:pl-[24px] last:pr-[24px] ${alignClass} ${col.minWidthClass ?? ''} ${stickyCellClasses} ${getDividerClass(col)}`}
                       >
                         {col.render ? col.render(row) : '—'}
                       </TableCell>
@@ -163,7 +163,7 @@ export function ReportTable<T>({
                   return (
                     <TableCell
                       key={col.key}
-                      className={`whitespace-nowrap px-[14px] py-[13px] align-middle text-[14px] font-bold leading-[20px] tabular-nums text-[#b23801] first:pl-[20px] last:pr-[20px] ${alignClass} ${col.minWidthClass ?? ''} ${stickyFooterClasses} ${getDividerClass(col)}`}
+                      className={`whitespace-nowrap px-[20px] py-[14px] align-middle text-[14px] font-bold leading-[20px] tabular-nums text-[#b23801] first:pl-[24px] last:pr-[24px] ${alignClass} ${col.minWidthClass ?? ''} ${stickyFooterClasses} ${getDividerClass(col)}`}
                     >
                       {col.renderFooter ? col.renderFooter() : ''}
                     </TableCell>

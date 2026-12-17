@@ -193,7 +193,7 @@ export function DonationsByFinancialYearPage() {
     {
       key: firstKey,
       label: firstLabel,
-      minWidthClass: 'w-[215px] min-w-[215px]',
+      minWidthClass: 'w-[240px] min-w-[240px]',
       stickyClass: 'sticky left-0',
       isStickyDivider: true,
       render: (row) => <span className="font-medium">{row.label}</span>,
@@ -203,7 +203,7 @@ export function DonationsByFinancialYearPage() {
       key: `month-${m.shortLabel.toLowerCase()}`,
       label: m.shortLabel,
       align: 'right' as const,
-      minWidthClass: 'min-w-[96px]',
+      minWidthClass: 'min-w-[106px]',
       render: (row: MonthlyMatrixRow) =>
         row.months[m.index] === 0 ? '—' : formatInr(row.months[m.index]),
       renderFooter: () => formatInr(columnTotals[m.index] ?? 0),

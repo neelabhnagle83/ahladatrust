@@ -269,7 +269,7 @@ export function DonorsSummaryPage() {
       {
         key: 'purpose',
         label: 'Purpose',
-        minWidthClass: 'w-[240px] min-w-[240px]',
+        minWidthClass: 'w-[270px] min-w-[270px]',
         stickyClass: 'sticky left-0',
         isStickyDivider: true,
         render: (row) => <span className="font-medium">{row.purpose}</span>,
@@ -471,7 +471,7 @@ export function DonorsSummaryPage() {
       {
         key: 'donor',
         label: 'Donor',
-        minWidthClass: 'w-[220px] min-w-[220px]',
+        minWidthClass: 'w-[275px] min-w-[275px]',
         stickyClass: 'sticky left-0',
         isStickyDivider: true,
         render: (row) => <span className="font-medium">{row.donor}</span>,

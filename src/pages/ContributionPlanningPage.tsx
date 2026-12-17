@@ -212,7 +212,7 @@ export function ContributionPlanningPage() {
       {
         key: 'role',
         label: 'Role',
-        minWidthClass: 'w-[135px] min-w-[135px]',
+        minWidthClass: 'w-[175px] min-w-[175px]',
         stickyClass: 'sticky left-0',
         render: (row) => row.role,
         renderFooter: () => 'Total',
@@ -220,8 +220,8 @@ export function ContributionPlanningPage() {
       {
         key: 'name',
         label: 'Name',
-        minWidthClass: 'w-[165px] min-w-[165px]',
-        stickyClass: 'sticky left-[135px]',
+        minWidthClass: 'w-[195px] min-w-[195px]',
+        stickyClass: 'sticky left-[175px]',
         isStickyDivider: true,
         render: (row) => <span className="font-medium">{row.name}</span>,
       },
@@ -229,7 +229,7 @@ export function ContributionPlanningPage() {
         key: 'share',
         label: 'Share',
         align: 'right',
-        minWidthClass: 'min-w-[90px]',
+        minWidthClass: 'min-w-[115px]',
         render: (row) => row.share,
         renderFooter: () => '100.00%',
       },
@@ -237,7 +237,7 @@ export function ContributionPlanningPage() {
         key: 'previousBalance',
         label: 'Previous Balance (Rs.)',
         align: 'right',
-        minWidthClass: 'min-w-[165px]',
+        minWidthClass: 'min-w-[185px]',
         render: (row) => formatInr(row.previousBalance),
         renderFooter: () =>
           formatInr(sumBy(contributionPlanRows, (r) => r.previousBalance)),
@@ -246,7 +246,7 @@ export function ContributionPlanningPage() {
         key: 'capitalExpenditureShare',
         label: 'Capital Expenditure Share (Rs.)',
         align: 'right',
-        minWidthClass: 'min-w-[205px]',
+        minWidthClass: 'min-w-[230px]',
         render: (row) => formatInr(row.capitalExpenditureShare),
         renderFooter: () =>
           formatInr(
@@ -257,7 +257,7 @@ export function ContributionPlanningPage() {
         key: 'mealsDistributionShare',
         label: 'Meals Distribution Share (Rs.)',
         align: 'right',
-        minWidthClass: 'min-w-[195px]',
+        minWidthClass: 'min-w-[220px]',
         render: (row) => formatInr(row.mealsDistributionShare),
         renderFooter: () =>
           formatInr(
@@ -268,7 +268,7 @@ export function ContributionPlanningPage() {
         key: 'totalToBeContributed',
         label: 'Total to be Contributed (Rs.)',
         align: 'right',
-        minWidthClass: 'min-w-[195px]',
+        minWidthClass: 'min-w-[220px]',
         render: (row) => (
           <span className="font-medium">
             {formatInr(row.totalToBeContributed)}
@@ -283,7 +283,7 @@ export function ContributionPlanningPage() {
         key: 'contributed',
         label: 'Contributed (Rs.)',
         align: 'right',
-        minWidthClass: 'min-w-[140px]',
+        minWidthClass: 'min-w-[160px]',
         render: (row) => formatInr(row.contributed),
         renderFooter: () =>
           formatInr(sumBy(contributionPlanRows, (r) => r.contributed)),
@@ -292,7 +292,7 @@ export function ContributionPlanningPage() {
         key: 'balance',
         label: 'Balance (Rs.)',
         align: 'right',
-        minWidthClass: 'min-w-[120px]',
+        minWidthClass: 'min-w-[140px]',
         render: (row) => formatInr(row.balance),
         renderFooter: () =>
           formatInr(sumBy(contributionPlanRows, (r) => r.balance)),
@@ -301,7 +301,7 @@ export function ContributionPlanningPage() {
         key: 'adjustedBetweenMembers',
         label: 'Adjusted Between Members (Rs.)',
         align: 'right',
-        minWidthClass: 'min-w-[215px]',
+        minWidthClass: 'min-w-[240px]',
         render: (row) => formatInr(row.adjustedBetweenMembers),
         renderFooter: () =>
           formatInr(
@@ -312,7 +312,7 @@ export function ContributionPlanningPage() {
         key: 'finalBalanceCarriedForward',
         label: 'Final Balance Carried Forward (Rs.)',
         align: 'right',
-        minWidthClass: 'min-w-[225px]',
+        minWidthClass: 'min-w-[250px]',
         render: (row) => (
           <span className="font-medium">
             {formatInr(row.finalBalanceCarriedForward)}
