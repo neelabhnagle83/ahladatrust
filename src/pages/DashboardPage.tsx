@@ -448,11 +448,11 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
         </section>
       </div>
 
-      {/* 4. Bottom Content — Three Columns */}
-      <div className="grid grid-cols-1 gap-[14px] lg:grid-cols-12">
+      {/* 4. Bottom Content — Three Columns (equal height matched to Quick Actions) */}
+      <div className="grid grid-cols-1 gap-[14px] lg:grid-cols-12 lg:items-stretch">
         {/* Recent Receipts */}
-        <section className="rounded-[8px] border border-[#e8e8e8] bg-white p-[12px] lg:col-span-4">
-          <div className="mb-[16px] flex items-center justify-between gap-[10px]">
+        <section className="flex flex-col rounded-[8px] border border-[#e8e8e8] bg-white p-[12px] lg:col-span-4 lg:h-[230px]">
+          <div className="mb-[16px] flex shrink-0 items-center justify-between gap-[10px]">
             <h2 className="font-heading-display text-[16px] font-semibold leading-[22px] tracking-[-0.01em] text-[#181818]">
               Recent Receipts
             </h2>
@@ -466,9 +466,9 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
             </button>
           </div>
 
-          <div className="w-full overflow-x-auto">
+          <div className="min-h-0 w-full flex-1 overflow-auto">
             <table className="w-full border-collapse text-left">
-              <thead>
+              <thead className="sticky top-0 z-10 bg-[#fff9f2]">
                 <tr className="border-y border-[#e8e8e8] bg-[#fff9f2]">
                   <th className="py-[10px] pl-[10px] pr-[8px] text-[12px] font-semibold text-[#181818]">
                     Date
@@ -504,8 +504,8 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
         </section>
 
         {/* Upcoming Events */}
-        <section className="rounded-[8px] border border-[#e8e8e8] bg-white p-[12px] lg:col-span-5">
-          <div className="mb-[16px] flex items-center justify-between gap-[10px]">
+        <section className="flex flex-col rounded-[8px] border border-[#e8e8e8] bg-white p-[12px] lg:col-span-5 lg:h-[230px]">
+          <div className="mb-[16px] flex shrink-0 items-center justify-between gap-[10px]">
             <h2 className="font-heading-display text-[16px] font-semibold leading-[22px] tracking-[-0.01em] text-[#181818]">
               Upcoming Events
             </h2>
@@ -519,7 +519,7 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
             </button>
           </div>
 
-          <div className="flex flex-col gap-[8px]">
+          <div className="flex min-h-0 flex-1 flex-col gap-[8px] overflow-y-auto pr-[2px]">
             {overview.upcomingEvents.map((evt) => {
               const [, m, d] = evt.dateIso.split('-').map(Number);
               const dayStr = String(d ?? 1).padStart(2, '0');
@@ -530,7 +530,7 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
                   key={evt.id}
                   type="button"
                   onClick={() => navigateTo('calendar')}
-                  className="flex w-full cursor-pointer items-center gap-[12px] rounded-[8px] border border-[#e8e8e8] bg-white p-[10px] text-left transition-colors hover:bg-[#fff9f2]"
+                  className="flex w-full shrink-0 cursor-pointer items-center gap-[12px] rounded-[8px] border border-[#e8e8e8] bg-white p-[10px] text-left transition-colors hover:bg-[#fff9f2]"
                 >
                   <div className="flex size-[42px] shrink-0 flex-col items-center justify-center rounded-[8px] bg-[#f4f3f1]">
                     <span className="text-[14px] font-bold leading-[16px] tabular-nums text-[#181818]">
@@ -556,12 +556,12 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
         </section>
 
         {/* Quick Actions */}
-        <section className="rounded-[8px] border border-[#e8e8e8] bg-white p-[12px] lg:col-span-3">
-          <h2 className="font-heading-display mb-[16px] text-[16px] font-semibold leading-[22px] tracking-[-0.01em] text-[#181818]">
+        <section className="flex flex-col rounded-[8px] border border-[#e8e8e8] bg-white p-[12px] lg:col-span-3 lg:h-[230px]">
+          <h2 className="font-heading-display mb-[16px] shrink-0 text-[16px] font-semibold leading-[22px] tracking-[-0.01em] text-[#181818]">
             Quick Actions
           </h2>
 
-          <div className="grid grid-cols-2 gap-[10px]">
+          <div className="grid flex-1 grid-cols-2 gap-[10px]">
             <button
               type="button"
               onClick={() => navigateTo('receipts-summary')}
