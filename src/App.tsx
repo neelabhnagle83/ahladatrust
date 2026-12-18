@@ -11,6 +11,7 @@ import { ContributionPlanningPage } from './pages/ContributionPlanningPage';
 import { DashboardPage } from './pages/DashboardPage';
 import { DonationsByFinancialYearPage } from './pages/DonationsByFinancialYearPage';
 import { DonorsSummaryPage } from './pages/DonorsSummaryPage';
+import { MealManagementPage } from './pages/MealManagementPage';
 import { PlaceholderPage } from './pages/PlaceholderPage';
 import { ReceiptsSummaryPage } from './pages/ReceiptsSummaryPage';
 
@@ -78,6 +79,10 @@ export function App() {
 
     if (activeSection === 'bank-transaction-summary') {
       return <BankTransactionSummaryPage />;
+    }
+
+    if (activeSection === 'meal-management') {
+      return <MealManagementPage />;
     }
 
     if (activeSection === 'calendar') {

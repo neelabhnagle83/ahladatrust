@@ -1,7 +1,6 @@
 import {
   ArrowLeftRight,
   ArrowRight,
-  ArrowUp,
   Calendar,
   CalendarPlus,
   Coins,
@@ -12,6 +11,7 @@ import {
 } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { Bar, BarChart, CartesianGrid, XAxis, YAxis } from 'recharts';
+import { KpiCard } from '../components/KpiCard';
 import {
   ChartContainer,
   ChartTooltip,
@@ -111,100 +111,41 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
 
       {/* 2. Five Compact KPI Cards */}
       <div className="grid grid-cols-1 gap-[0.75rem] sm:grid-cols-2 lg:grid-cols-5">
-        {/* Card 1: Total Donations */}
-        <div className="flex h-full items-start gap-[1rem] rounded-[8px] border border-[#e8e8e8] bg-white px-[0.75rem] py-[0.625rem]">
-          <div className="flex h-[44px] shrink-0 items-center">
-            <Users className="size-[20px] text-[#b23801]" aria-hidden="true" />
-          </div>
-          <div className="flex min-w-0 flex-col gap-[0.5rem]">
-            <span className="text-[0.75rem] font-medium leading-[0.875rem] text-[#5b5b5b]">
-              Total Donations
-            </span>
-            <span className="text-[1.125rem] font-bold leading-[1.375rem] tabular-nums text-[#181818] xl:text-[1.25rem]">
-              ₹ {formatInr(overview.totalDonations)}
-            </span>
-            <div className="flex items-center gap-[0.25rem] text-[0.75rem] leading-[0.875rem]">
-              <span className="inline-flex items-center gap-[2px] font-semibold tabular-nums text-[#117348]">
-                <ArrowUp className="size-[12px]" aria-hidden="true" />+
-                {overview.donationsChangePercent}%
-              </span>
-              <span className="text-[#6d6d6d]">vs last FY</span>
-            </div>
-          </div>
-        </div>
-
-        {/* Card 2: Total Expenses */}
-        <div className="flex h-full items-start gap-[1rem] rounded-[8px] border border-[#e8e8e8] bg-white px-[0.75rem] py-[0.625rem]">
-          <div className="flex h-[44px] shrink-0 items-center">
-            <Coins className="size-[20px] text-[#b23801]" aria-hidden="true" />
-          </div>
-          <div className="flex min-w-0 flex-col gap-[0.5rem]">
-            <span className="text-[0.75rem] font-medium leading-[0.875rem] text-[#5b5b5b]">
-              Total Expenses
-            </span>
-            <span className="text-[1.125rem] font-bold leading-[1.375rem] tabular-nums text-[#181818] xl:text-[1.25rem]">
-              ₹ {formatInr(overview.totalExpenses)}
-            </span>
-            <div className="flex items-center gap-[0.25rem] text-[0.75rem] leading-[0.875rem]">
-              <span className="inline-flex items-center gap-[2px] font-semibold tabular-nums text-[#d00416]">
-                <ArrowUp className="size-[12px]" aria-hidden="true" />+
-                {overview.expensesChangePercent}%
-              </span>
-              <span className="text-[#6d6d6d]">vs last FY</span>
-            </div>
-          </div>
-        </div>
-
-        {/* Card 3: Bank Balance */}
-        <div className="flex h-full items-start gap-[1rem] rounded-[8px] border border-[#e8e8e8] bg-white px-[0.75rem] py-[0.625rem]">
-          <div className="flex h-[44px] shrink-0 items-center">
-            <Landmark
-              className="size-[20px] text-[#b23801]"
-              aria-hidden="true"
-            />
-          </div>
-          <div className="flex min-w-0 flex-col gap-[0.5rem]">
-            <span className="text-[0.75rem] font-medium leading-[0.875rem] text-[#5b5b5b]">
-              Bank Balance
-            </span>
-            <span className="text-[1.125rem] font-bold leading-[1.375rem] tabular-nums text-[#181818] xl:text-[1.25rem]">
-              ₹ {formatInr(overview.bankBalance)}
-            </span>
-          </div>
-        </div>
-
-        {/* Card 4: Cash Balance */}
-        <div className="flex h-full items-start gap-[1rem] rounded-[8px] border border-[#e8e8e8] bg-white px-[0.75rem] py-[0.625rem]">
-          <div className="flex h-[44px] shrink-0 items-center">
-            <Wallet className="size-[20px] text-[#b23801]" aria-hidden="true" />
-          </div>
-          <div className="flex min-w-0 flex-col gap-[0.5rem]">
-            <span className="text-[0.75rem] font-medium leading-[0.875rem] text-[#5b5b5b]">
-              Cash Balance
-            </span>
-            <span className="text-[1.125rem] font-bold leading-[1.375rem] tabular-nums text-[#181818] xl:text-[1.25rem]">
-              ₹ {formatInr(overview.cashBalance)}
-            </span>
-          </div>
-        </div>
-
-        {/* Card 5: Total Events */}
-        <div className="flex h-full items-start gap-[1rem] rounded-[8px] border border-[#e8e8e8] bg-white px-[0.75rem] py-[0.625rem]">
-          <div className="flex h-[44px] shrink-0 items-center">
-            <Calendar
-              className="size-[20px] text-[#b23801]"
-              aria-hidden="true"
-            />
-          </div>
-          <div className="flex min-w-0 flex-col gap-[0.5rem]">
-            <span className="text-[0.75rem] font-medium leading-[0.875rem] text-[#5b5b5b]">
-              Total Events
-            </span>
-            <span className="text-[1.125rem] font-bold leading-[1.375rem] tabular-nums text-[#181818] xl:text-[1.25rem]">
-              {overview.totalEvents}
-            </span>
-          </div>
-        </div>
+        <KpiCard
+          label="Total Donations"
+          value={`₹ ${formatInr(overview.totalDonations)}`}
+          icon={Users}
+          trend={{
+            percent: overview.donationsChangePercent,
+            label: 'vs last FY',
+            tone: 'positive',
+          }}
+        />
+        <KpiCard
+          label="Total Expenses"
+          value={`₹ ${formatInr(overview.totalExpenses)}`}
+          icon={Coins}
+          trend={{
+            percent: overview.expensesChangePercent,
+            label: 'vs last FY',
+            tone: 'negative',
+          }}
+        />
+        <KpiCard
+          label="Bank Balance"
+          value={`₹ ${formatInr(overview.bankBalance)}`}
+          icon={Landmark}
+        />
+        <KpiCard
+          label="Cash Balance"
+          value={`₹ ${formatInr(overview.cashBalance)}`}
+          icon={Wallet}
+        />
+        <KpiCard
+          label="Total Events"
+          value={String(overview.totalEvents)}
+          icon={Calendar}
+        />
       </div>
 
       {/* 3. Main Content — Two Columns */}

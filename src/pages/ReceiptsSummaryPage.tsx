@@ -1,6 +1,16 @@
-import { ArrowDown, ArrowUp, ChevronLeft, ChevronRight, Search } from 'lucide-react';
+import {
+  ChevronLeft,
+  ChevronRight,
+  FileSpreadsheet,
+  Landmark,
+  Receipt,
+  Search,
+  Users,
+  Wallet,
+} from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { ExportMenuButton } from '../components/ExportMenuButton';
+import { KpiCard } from '../components/KpiCard';
 import { PeriodSelect } from '../components/PeriodSelect';
 import {
   FyWiseStackedChart,
@@ -165,26 +175,31 @@ export function ReceiptsSummaryPage() {
       {
         label: 'Total Receipts',
         value: `₹ ${formatInr(kpi.totalReceipts)}`,
+        icon: Receipt,
         percent: kpi.trends.totalReceipts,
       },
       {
         label: 'Bank Receipts',
         value: `₹ ${formatInr(kpi.bankReceipts)}`,
+        icon: Landmark,
         percent: kpi.trends.bankReceipts,
       },
       {
         label: 'Cash Receipts',
         value: `₹ ${formatInr(kpi.cashReceipts)}`,
+        icon: Wallet,
         percent: kpi.trends.cashReceipts,
       },
       {
         label: 'Total Entries',
         value: String(kpi.totalEntries),
+        icon: FileSpreadsheet,
         percent: kpi.trends.totalEntries,
       },
       {
         label: 'People Contributed',
         value: String(kpi.peopleContributed),
+        icon: Users,
         percent: kpi.trends.peopleContributed,
       },
     ],
@@ -677,41 +692,18 @@ export function ReceiptsSummaryPage() {
 
       {/* Five Compact KPI Cards */}
       <div className="grid grid-cols-1 gap-[0.75rem] sm:grid-cols-2 lg:grid-cols-5">
-        {kpiCards.map((card) => {
-          const isNegative = card.percent < 0;
-          const percentText = isNegative
-            ? `${card.percent}%`
-            : `+${card.percent}%`;
-
-          return (
-            <div
-              key={card.label}
-              className="flex flex-col justify-between gap-[0.5rem] rounded-[8px] border border-[#e8e8e8] bg-white px-[1.125rem] py-[1rem]"
-            >
-              <span className="text-[0.75rem] font-medium leading-[1rem] text-[#6d6d6d]">
-                {card.label}
-              </span>
-              <span className="text-[1.5rem] font-bold leading-[1.875rem] tabular-nums text-[#181818]">
-                {card.value}
-              </span>
-              <div className="flex items-center gap-[0.25rem] text-[0.75rem] leading-[1rem]">
-                <span
-                  className={`inline-flex items-center gap-[3px] font-semibold tabular-nums ${
-                    isNegative ? 'text-[#d00416]' : 'text-[#117348]'
-                  }`}
-                >
-                  {isNegative ? (
-                    <ArrowDown aria-hidden="true" className="size-[13px]" />
-                  ) : (
-                    <ArrowUp aria-hidden="true" className="size-[13px]" />
-                  )}
-                  {percentText}
-                </span>
-                <span className="text-[#6d6d6d]">from last month</span>
-              </div>
-            </div>
-          );
-        })}
+        {kpiCards.map((card) => (
+          <KpiCard
+            key={card.label}
+            label={card.label}
+            value={card.value}
+            icon={card.icon}
+            trend={{
+              percent: card.percent,
+              label: 'from last month',
+            }}
+          />
+        ))}
       </div>
 
       {/* Six Horizontal Internal Tabs + Active Tab Content */}

@@ -1,6 +1,17 @@
-import { ChevronLeft, ChevronRight, Search } from 'lucide-react';
+import {
+  AlertCircle,
+  ArrowDownToLine,
+  ArrowUpFromLine,
+  ChevronLeft,
+  ChevronRight,
+  Clock,
+  HandCoins,
+  RotateCcw,
+  Search,
+} from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { ExportMenuButton } from '../components/ExportMenuButton';
+import { KpiCard } from '../components/KpiCard';
 import { PeriodSelect } from '../components/PeriodSelect';
 import { ReportTable, type TableColumn } from '../components/ReportTable';
 import { UnderlineTabs } from '../components/UnderlineTabs';
@@ -366,31 +377,37 @@ export function BankTransactionSummaryPage() {
       {
         label: 'Total Cash Deposits',
         value: `₹ ${formatInr(kpis.totalCashDeposits)}`,
+        icon: ArrowDownToLine,
         subtext: `${kpis.counts.cashDeposits} entries`,
       },
       {
         label: 'Total Cash Withdrawals',
         value: `₹ ${formatInr(kpis.totalCashWithdrawals)}`,
+        icon: ArrowUpFromLine,
         subtext: `${kpis.counts.cashWithdrawals} entries`,
       },
       {
         label: 'Advance Paid',
         value: `₹ ${formatInr(kpis.advancePaid)}`,
+        icon: HandCoins,
         subtext: `${kpis.counts.advancePaid} entries`,
       },
       {
         label: 'Advance Returned',
         value: `₹ ${formatInr(kpis.advanceReturned)}`,
+        icon: RotateCcw,
         subtext: `${kpis.counts.advanceReturned} entries`,
       },
       {
         label: 'Outstanding Advance',
         value: `₹ ${formatInr(kpis.outstandingAdvance)}`,
+        icon: Clock,
         subtext: 'Paid − Returned',
       },
       {
         label: 'Net Penalty Charges',
         value: `₹ ${formatInr(kpis.netPenaltyCharges)}`,
+        icon: AlertCircle,
         subtext: 'Charged − Credited',
       },
     ],
@@ -703,20 +720,14 @@ export function BankTransactionSummaryPage() {
       {/* Six Compact KPI Cards */}
       <div className="grid grid-cols-1 gap-[0.75rem] sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
         {kpiCards.map((card) => (
-          <div
+          <KpiCard
             key={card.label}
-            className="flex flex-col justify-between gap-[0.375rem] rounded-[8px] border border-[#e8e8e8] bg-white px-[1rem] py-[0.875rem]"
-          >
-            <span className="text-[0.75rem] font-medium leading-[1rem] text-[#6d6d6d]">
-              {card.label}
-            </span>
-            <span className="text-[1.25rem] font-bold leading-[1.625rem] tabular-nums text-[#181818]">
-              {card.value}
-            </span>
-            <span className="text-[0.75rem] font-normal leading-[1rem] text-[#6d6d6d]">
-              {card.subtext}
-            </span>
-          </div>
+            label={card.label}
+            value={card.value}
+            icon={card.icon}
+            subtext={card.subtext}
+            compactValue
+          />
         ))}
       </div>
 

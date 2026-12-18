@@ -1,4 +1,13 @@
-import { ArrowDown, ArrowUp, ChevronLeft, ChevronRight, Search } from 'lucide-react';
+import {
+  ChevronLeft,
+  ChevronRight,
+  HandCoins,
+  Landmark,
+  Receipt,
+  Search,
+  Users,
+  Wallet,
+} from 'lucide-react';
 import { useMemo, useState } from 'react';
 import {
   MonthWiseGroupedChart,
@@ -7,6 +16,7 @@ import {
   YearWiseGroupedChart,
 } from '../components/DonorsSummaryCharts';
 import { ExportMenuButton } from '../components/ExportMenuButton';
+import { KpiCard } from '../components/KpiCard';
 import { PeriodSelect } from '../components/PeriodSelect';
 import { ReportTable, type TableColumn } from '../components/ReportTable';
 import { UnderlineTabs } from '../components/UnderlineTabs';
@@ -165,26 +175,31 @@ export function DonorsSummaryPage() {
       {
         label: 'Total Donations',
         value: `₹ ${formatInr(kpi.totalDonations)}`,
+        icon: HandCoins,
         trend: kpi.trends.totalDonations,
       },
       {
         label: 'Bank Donations',
         value: `₹ ${formatInr(kpi.bankDonations)}`,
+        icon: Landmark,
         trend: kpi.trends.bankDonations,
       },
       {
         label: 'Cash Donations',
         value: `₹ ${formatInr(kpi.cashDonations)}`,
+        icon: Wallet,
         trend: kpi.trends.cashDonations,
       },
       {
         label: 'Total Donors',
         value: String(kpi.totalDonors),
+        icon: Users,
         trend: kpi.trends.totalDonors,
       },
       {
         label: 'Total Contributions',
         value: String(kpi.totalContributions),
+        icon: Receipt,
         trend: kpi.trends.totalContributions,
       },
     ],
@@ -596,41 +611,15 @@ export function DonorsSummaryPage() {
 
       {/* Five Compact KPI Cards */}
       <div className="grid grid-cols-1 gap-[0.75rem] sm:grid-cols-2 lg:grid-cols-5">
-        {kpiCards.map((card) => {
-          const isNegative = card.trend.percent < 0;
-          const percentText = isNegative
-            ? `${card.trend.percent}%`
-            : `+${card.trend.percent}%`;
-
-          return (
-            <div
-              key={card.label}
-              className="flex flex-col justify-between gap-[0.5rem] rounded-[8px] border border-[#e8e8e8] bg-white px-[1.125rem] py-[1rem]"
-            >
-              <span className="text-[0.75rem] font-medium leading-[1rem] text-[#6d6d6d]">
-                {card.label}
-              </span>
-              <span className="text-[1.5rem] font-bold leading-[1.875rem] tabular-nums text-[#181818]">
-                {card.value}
-              </span>
-              <div className="flex items-center gap-[0.25rem] text-[0.75rem] leading-[1rem]">
-                <span
-                  className={`inline-flex items-center gap-[3px] font-semibold tabular-nums ${
-                    isNegative ? 'text-[#d00416]' : 'text-[#117348]'
-                  }`}
-                >
-                  {isNegative ? (
-                    <ArrowDown aria-hidden="true" className="size-[13px]" />
-                  ) : (
-                    <ArrowUp aria-hidden="true" className="size-[13px]" />
-                  )}
-                  {percentText}
-                </span>
-                <span className="text-[#6d6d6d]">{card.trend.label}</span>
-              </div>
-            </div>
-          );
-        })}
+        {kpiCards.map((card) => (
+          <KpiCard
+            key={card.label}
+            label={card.label}
+            value={card.value}
+            icon={card.icon}
+            trend={card.trend}
+          />
+        ))}
       </div>
 
       {/* Five Horizontal Internal Tabs + Selected Tab Content */}
